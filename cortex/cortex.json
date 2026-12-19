@@ -1,33 +1,6 @@
 {
-  "schema": "personal-cortex.candidate.v3",
-  "edition": "agent-edition-06",
   "root": "person.jason",
   "view": "fellowship-interviewer",
-  "traversal": {
-    "entry": "Any node ID or a direct question in the visiting agent’s own console.",
-    "rootMeaning": "Jason Hearne is the master Frame and owns the purpose of the collection. The root identifies the subject without prescribing an entry point.",
-    "acrossIdeas": "Follow the specific related binding relevant to the question. Collection membership alone establishes neither contribution nor support.",
-    "lookup": {
-      "outgoing": "Match from and read relation.",
-      "incoming": "Match to and read inverse.",
-      "identity": "Use the same binding ID in either direction.",
-      "qualifiers": [
-        "scope",
-        "fromVersion",
-        "toVersion",
-        "source"
-      ],
-      "versionRule": "Follow the endpoint versions and scope recorded on each relationship."
-    }
-  },
-  "ask": {
-    "console": "visiting agent",
-    "inputs": [
-      "direct question",
-      "any node ID"
-    ],
-    "sourceAccess": "Read the passage in context. Distinguish Jason’s account, joint credit, fictional examples and unrun research. Name evidence gaps."
-  },
   "facets": [
     "WHY",
     "WHAT",
@@ -38,8 +11,6 @@
     "WHEN",
     "SEEN"
   ],
-  "revision": 6,
-  "asOf": "2026-12-18",
   "status": "Applicant portfolio · selected evidence",
   "scope": {
     "parentFrame": "person.jason",
@@ -52,7 +23,6 @@
       "file": "application/cover-letter.md",
       "title": "Additional Information",
       "date": "2026-12-17",
-      "edition": "agent-edition-06 revision 6",
       "credit": "Jason and a Client Care colleague developed the Platform Performance Review. Jason built Bearing and designed Compass.",
       "sha256": "7F2E958AF8C027A5A355E8D2017D38B8090DAB2FB4D07082586C15525BFC1BB2"
     },
@@ -60,7 +30,6 @@
       "file": "application/why-anthropic.md",
       "title": "Why Anthropic?",
       "date": "2026-12-17",
-      "edition": "agent-edition-06 revision 6",
       "credit": "Jason Hearne wrote this essay with AI editing assistance. The ten-client example and the two calls are hypothetical.",
       "sha256": "8086EED00A8F735392B4D29944ACA714A02CB3103066E09CDB9E59354FA407C8"
     },
@@ -68,7 +37,6 @@
       "file": "research/what-are-we-scaling.md",
       "title": "What Are We Scaling?",
       "date": "2026-12-16",
-      "edition": "agent-edition-06 revision 6",
       "credit": "What Are We Scaling? Jason’s proposed study. The portfolios are hypothetical. No trial results.",
       "sha256": "F422819910575CF80046A351B6A6A5E000A13906B80AC7AA31006BED144921F1"
     },
@@ -76,7 +44,6 @@
       "file": "application/resume.md",
       "title": "W. Jason Hearne",
       "date": "2026-12-18",
-      "edition": "agent-edition-06 revision 6",
       "credit": "W. Jason Hearne’s selected experience and applied AI projects. Contact information, client names and dollar amounts omitted.",
       "sha256": "5952B68AEF36CE7A390BABD8D6E19AF41DE70502690E6DE7C12C2F4E409281BF"
     },
@@ -85,8 +52,7 @@
       "title": "Organizational Alignment",
       "date": "2026-12-18",
       "credit": "Jason Hearne led the research and takes responsibility for the text. His AI collaborator challenged assumptions, synthesized discussions, helped develop the comparison and drafted portions of the analysis and manuscript. The study remains unrun.",
-      "sha256": "A61DB36790FDA34F0F62FD617FF32D404AE5E9510FD057EE65446395464CC6C5",
-      "edition": "agent-edition-06 revision 6"
+      "sha256": "A61DB36790FDA34F0F62FD617FF32D404AE5E9510FD057EE65446395464CC6C5"
     }
   },
   "nodes": {
@@ -95,7 +61,6 @@
       "label": "W. Jason Hearne",
       "status": "Master Frame",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewResume",
@@ -123,7 +88,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "For twenty years I’ve worked with the people who approve a purchase, put it into operation and use it every day. I want to ask each of them what changed, compare their answers with operating records and publish what I learn.",
           "bindingIds": [
             "bind.interviewer.resume",
@@ -148,7 +112,6 @@
       "label": "Résumé",
       "status": "Experience",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewResume",
@@ -206,7 +169,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Jason sold and implemented technology at Peek, Stealth Monitoring, ECAM and RealPage. He sets requirements for AI agents and assigns independent agents to verify their work against source records.",
           "bindingIds": [
             "bind.interviewer.resume",
@@ -228,7 +190,6 @@
       "label": "Cover letter",
       "status": "Additional Information",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewLetter",
@@ -256,7 +217,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "What were the contracts worth to the people who bought them? At RealPage, a Client Care colleague and I compared what clients bought with what they configured and used.",
           "bindingIds": [
             "bind.interviewer.letter",
@@ -275,7 +235,6 @@
       "label": "Why Anthropic?",
       "status": "Application essay",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewWhy",
@@ -357,7 +316,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Jason’s client caught the missing communities. In his hypothetical example, six extra minutes of checking by each of ten clients offset the hour he saves. He proposes testing whether linking conclusions to their sources helps teams resolve more cases correctly without asking clients to repeat themselves. The two calls are imagined.",
           "bindingIds": [
             "bind.interviewer.why",
@@ -374,7 +332,6 @@
       "label": "What Are We Scaling?",
       "status": "Companion research",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -402,7 +359,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Follow the client across the organization. Ask whether more clients can be served to the same standard without requiring them to validate a greater share of the work.",
           "bindingIds": [
             "bind.interviewer.essay",
@@ -420,7 +376,6 @@
       "label": "One more question",
       "status": "Practice",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewLetter",
@@ -442,7 +397,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "At RealPage, Jason had more than 100 products to choose from. He started with what the client needed to change and checked whether a product the client already owned could do the job.",
           "bindingIds": [
             "bind.interviewer.method.sales",
@@ -457,7 +411,6 @@
       "label": "Platform Performance Review",
       "status": "Joint work",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewLetter",
@@ -485,7 +438,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Jason and a Client Care colleague compared what clients bought, configured and used. When a fee went uncollected, they asked whether the client intended to waive it. The small and midsize business division adopted the review.",
           "bindingIds": [
             "bind.interviewer.realpage.credit",
@@ -505,7 +457,6 @@
       "label": "The missing communities",
       "status": "Workbook review",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewWhy",
@@ -527,7 +478,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Jason accepted Claude’s assurance and sent the list. His client pointed out that he had accounted for only half the communities.",
           "bindingIds": [
             "bind.interviewer.omission.account",
@@ -547,7 +497,6 @@
       "label": "Dragnet",
       "status": "Workbook review",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewWhy",
@@ -581,7 +530,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Identify every place a community can appear in the original workbook. List the communities, record which sources you checked and flag unresolved entries. A second agent searches the original workbook for communities missing from the list.",
           "bindingIds": [
             "bind.interviewer.omission.coverage",
@@ -598,7 +546,6 @@
       "label": "Who realized the value?",
       "status": "Research question",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewLetter",
@@ -626,7 +573,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Quota measures the commercial result for the seller. The same purchase can look different to the person who approved it, the person who implemented it and the person who uses it.",
           "bindingIds": [
             "bind.interviewer.sales.value",
@@ -645,7 +591,6 @@
       "label": "Who performed the validation?",
       "status": "Research question",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewWhy",
@@ -667,7 +612,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "The client caught the missing communities by comparing Jason’s list with the workbook. To measure the cost of that check, ask how many minutes the client spent finding and correcting the omissions.",
           "bindingIds": [
             "bind.interviewer.value.check",
@@ -686,7 +630,6 @@
       "label": "Whose work are we scaling?",
       "status": "Research question",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -756,7 +699,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Suppose I save an hour preparing reports for ten clients. If each spends six extra minutes checking my work, I’ve shifted the entire hour to them.",
           "bindingIds": [
             "bind.interviewer.attention.question",
@@ -778,7 +720,6 @@
       "label": "“After” or “because”?",
       "status": "Peer comparison",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewLetter",
@@ -800,7 +741,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Jason would ask his colleague what else changed and compare lead volume and closing rates with peers before and after adoption.",
           "bindingIds": [
             "bind.interviewer.seller.credit",
@@ -817,7 +757,6 @@
       "label": "Organizational alignment",
       "status": "Method",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -851,7 +790,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Sales owns the contract. The people implementing and using the product can tell you whether it delivered the agreed result. Ask each of them what changed and compare their answers with operating records.",
           "bindingIds": [
             "bind.interviewer.value.client",
@@ -871,7 +809,6 @@
       "label": "Inheritable wealth",
       "status": "Proposed mechanism",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -893,7 +830,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "A consultant shares the questions she asks at kickoff. Her colleagues apply them and return the exceptions they found. She can use their verified results to revise the next kickoff.",
           "bindingIds": [
             "bind.interviewer.cortex.exchange",
@@ -910,7 +846,6 @@
       "label": "The thirteenth call",
       "status": "Open explanation",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -944,7 +879,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Silence could mean resolution, a change in review, trust or withdrawal. A workload effect alone cannot establish cognitive fatigue.",
           "bindingIds": [
             "bind.interviewer.attention.withdrawal",
@@ -963,7 +897,6 @@
       "label": "Cognitive fatigue",
       "status": "Possible explanation",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -985,7 +918,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Fatigue is one possible explanation for disengagement. The same client might have trusted the work or reviewed a sample. Record changes in checking separately from any inference about their cause.",
           "bindingIds": [
             "bind.interviewer.study.limit",
@@ -1002,7 +934,6 @@
       "label": "How an error becomes canon",
       "status": "Hypothetical risk",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1042,7 +973,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "A history of invoices establishes what people did. To establish what the owner intended, return to the agreement in effect on that date.",
           "bindingIds": [
             "bind.interviewer.illustration.canon",
@@ -1057,7 +987,6 @@
       "label": "HAC",
       "status": "Jason’s design",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1067,7 +996,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "In HAC, the client and operator agree on the outcome. The operator and agent decide how to measure it. After the agent completes the work, they check the result against the original agreement.",
           "bindingIds": [
             "bind.interviewer.alignment.hac",
@@ -1086,7 +1014,6 @@
       "label": "Operational Unit",
       "status": "Definition",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1096,7 +1023,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "An Operational Unit tracks one decision from intent to result. For a first invoice, record the approval rule, the source of that rule, where the invoice went and whether it reached the required approver.",
           "bindingIds": [
             "bind.interviewer.hac.unit",
@@ -1115,7 +1041,6 @@
       "label": "F3 · Frame, Features, Finding",
       "status": "Measurement rule",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1143,7 +1068,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Frame the question for one property and invoice date. Did the first invoice reach the required approver? The two Features come from the agreement in force that day and the delivery record. The Finding is a pass if the names match and a failure if they differ. If either identity is missing, the result stays unverified.",
           "bindingIds": [
             "bind.interviewer.canon.measure",
@@ -1166,7 +1090,6 @@
       "label": "DAN and DIN · repair or fork",
       "status": "Decision rule",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1182,7 +1105,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "DAN measures the gap between the agreed outcome and the result. DIN proposes a response. If the right approval rule was entered incorrectly, fix the configuration. If the owner requires two approvals and the Frame allows only one, keep the original Frame and define a second case. The decision owner approves the change. Check the next comparable invoice.",
           "bindingIds": [
             "bind.interviewer.f3.repair",
@@ -1202,7 +1124,6 @@
       "label": "The next comparable invoice",
       "status": "Follow-up",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1218,7 +1139,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Rerouting fixes the invoice in front of you. On the next comparable invoice, check whether the right person received it on the first attempt.",
           "bindingIds": [
             "bind.interviewer.repair.next",
@@ -1236,7 +1156,6 @@
       "label": "Cortex",
       "status": "Design and purpose",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1246,7 +1165,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "A regional director can compare the first invoices across properties and trace each result to the owner’s agreement. Two properties can follow different approval routes and both pass. If a clause changes, Cortex links it to the decisions that need another look.",
           "bindingIds": [
             "bind.interviewer.learning.cortex",
@@ -1266,7 +1184,6 @@
       "label": "Aperture",
       "status": "Directed development",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewLetter",
@@ -1282,7 +1199,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Jason designed the sales application and directed the agents that built it. A buyer can explain what was measured at one community, what was modeled for another and which assumptions matter.",
           "bindingIds": [
             "bind.interviewer.aperture.project",
@@ -1302,10 +1218,9 @@
     },
     "tech.bearing": {
       "kind": "technology",
-      "label": "Bearing and Compass",
+      "label": "MyBearing & Compass",
       "status": "Vehicle selection",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewResume",
@@ -1321,14 +1236,37 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
-          "context": "Jason built Bearing to estimate buyer equity and brief sellers on customer needs. He designed Compass to compare models and trims. The sales example concerns Bearing.",
+          "context": "Jason built MyBearing to help buyers estimate their equity and narrow their choices before visiting the dealership. He designed Compass as a companion app for the sales floor. A rep can use a tablet to show a buyer exactly which features change from one trim to another.",
           "bindingIds": [
             "bind.interviewer.tech.bearing",
             "bind.interviewer.seller.sequence"
           ],
           "terms": []
         }
+      },
+      "exhibit": {
+        "title": "MyBearing & Compass Walkthrough",
+        "path": "exhibits/MyBearing-Compass.html",
+        "sha256": "F0B27CF672057C267AD2EFCEB631E24DBE767FB1970318460E56FAD25188F082",
+        "slides": 17,
+        "context": "The dealership prepares a report. The buyer checks the estimate and chooses a vehicle. Compass compares features on the sales floor.",
+        "chapters": [
+          {
+            "title": "The Dealership",
+            "start": 1,
+            "anchor": "rep"
+          },
+          {
+            "title": "The Buyer",
+            "start": 8,
+            "anchor": "position"
+          },
+          {
+            "title": "Compass",
+            "start": 15,
+            "anchor": "compass"
+          }
+        ]
       }
     },
     "case.seller": {
@@ -1336,7 +1274,6 @@
       "label": "One colleague’s monthly vehicle sales",
       "status": "Monthly vehicle sales",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewLetter",
@@ -1352,7 +1289,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "After a colleague started using Bearing, his monthly sales rose from 15–25 cars to 30–40. What else changed during that period?",
           "bindingIds": [
             "bind.interviewer.seller.sequence",
@@ -1370,7 +1306,6 @@
       "label": "Sales Cortex",
       "status": "Directed development",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewResume",
@@ -1380,7 +1315,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Jason designed Sales Cortex and directed its development. Sellers can use deal history and customer commitments to prioritize follow-up and review forecasts.",
           "bindingIds": [
             "bind.interviewer.tech.sales"
@@ -1394,7 +1328,6 @@
       "label": "HELM",
       "status": "Design",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewResume",
@@ -1404,7 +1337,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Jason designed HELM so managers could trace a measure to its source, identify who owns the decision and see who acts next.",
           "bindingIds": [
             "bind.interviewer.tech.helm"
@@ -1418,7 +1350,6 @@
       "label": "AI agent evaluation",
       "status": "Directed by Jason",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewResume",
@@ -1434,7 +1365,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Jason directed two blind comparisons. Reviewers assessed the answers without knowing which method produced them. One agent cited the right source but missed the instruction to choose the less expensive option when outcomes were equal.",
           "bindingIds": [
             "bind.interviewer.method.independent",
@@ -1449,7 +1379,6 @@
       "label": "Python",
       "status": "Learning Python",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewLetter",
@@ -1465,7 +1394,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Jason started a Python course to learn the language from the ground up and explain the code line by line.",
           "bindingIds": [
             "bind.interviewer.tech.python"
@@ -1479,7 +1407,6 @@
       "label": "Two corrections, two outcomes",
       "status": "Hypothetical",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1525,7 +1452,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "In this example each property has one rule. Every reported error is fixed before activation, and nothing else changes. Clients correct two rules per 100 properties in both portfolios. A started with two errors and B with ten. The first invoices go to the wrong person at zero properties in A and eight in B.",
           "bindingIds": [
             "bind.interviewer.study.illustration",
@@ -1543,7 +1469,6 @@
       "label": "What would persuade me?",
       "status": "Unrun study",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1583,7 +1508,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Randomly assign consultant–colleague pairs to four groups. All get the same records. Group one uses the records alone. Group two adds an AI agent. Group three gets the agent and a reviewed memo. Group four gets the same agent and memo with links to dated sources. Randomly give half the pairs in each group additional routine files.",
           "bindingIds": [
             "bind.interviewer.credit.study",
@@ -1601,7 +1525,6 @@
       "label": "How many decisions meet the standard?",
       "status": "Proposed measure",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1635,7 +1558,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "For each pair, divide the number of critical cases decided correctly and on time without asking for information already on file by all critical cases assigned. Count necessary referrals as correct. Include unfinished cases in the denominator.",
           "bindingIds": [
             "bind.interviewer.study.measure",
@@ -1654,7 +1576,6 @@
       "label": "Do links help more under heavier workloads?",
       "status": "Primary test",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1688,7 +1609,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "For each workload, subtract the plain-memo group’s mean pair score from the linked-memo group’s mean pair score. Compare that difference under heavier and ordinary workloads. Estimate uncertainty at the pair level. Record separately whether each colleague skipped, started or completed the source check.",
           "bindingIds": [
             "bind.interviewer.study.contrast",
@@ -1706,7 +1626,6 @@
       "label": "When would the plain memo win?",
       "status": "Proposed decision",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1722,7 +1641,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo meets both for less, use it. Include labor, upkeep and agent costs.",
           "bindingIds": [
             "bind.interviewer.study.decision"
@@ -1736,7 +1654,6 @@
       "label": "What changes at kickoff?",
       "status": "Proposed follow-up",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewEssay",
@@ -1758,7 +1675,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "The consultant uses her colleagues’ verified results to propose a change at kickoff. Randomly assign new teams on fresh portfolios to the proposal or current practice. Compare correct first deliveries and repeat requests for information already on file.",
           "bindingIds": [
             "bind.interviewer.study.return",
@@ -1776,7 +1692,6 @@
       "label": "Peek · National adoption and expansion",
       "status": "National Account Executive",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewResume",
@@ -1816,7 +1731,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "At 11 in-person Lunch & Learns, Jason met just over 300 people. Each attendee became an individual sales opportunity. Jason built a national pipeline from those opportunities in 90 days.",
           "bindingIds": [
             "bind.interviewer.career.peek"
@@ -1830,7 +1744,6 @@
       "label": "Stealth Monitoring and ECAM · Atlantic Region contract",
       "status": "Team win at Stealth",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewResume",
@@ -1888,7 +1801,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Stealth displaced the incumbent across the entire region in one contract. Jason built the five-year investment case in the buyer’s approval format, mapped installation requirements for integrators, created a form for operator responses and escalations by priority, helped design gate procedures and trained client teams in StealthConnect. He continued managing national accounts through the acquisition.",
           "bindingIds": [
             "bind.interviewer.career.stealth"
@@ -1902,7 +1814,6 @@
       "label": "RealPage · 2014 Deal of the Year",
       "status": "Joint win",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewResume",
@@ -1942,7 +1853,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Jason and the East Coast vice president of sales closed two related agreements covering hundreds of affordable housing properties. Jason assessed each property’s requirements, designed its technology mix and checked the rollout with the client’s and RealPage’s program managers.",
           "bindingIds": [
             "bind.interviewer.career.realpage-deal"
@@ -1956,7 +1866,6 @@
       "label": "Organizational Alignment",
       "status": "Primary writing sample",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewAlignment",
@@ -1990,7 +1899,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "An illustrative national multifamily account asks when shared evidence changes decisions. The paper includes the Operational Unit and author and AI collaborator attribution.",
           "bindingIds": [
             "bind.interviewer.alignment.authorship",
@@ -2019,7 +1927,6 @@
       "label": "The Account Recovery",
       "status": "Fictional worked example",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewAlignment",
@@ -2035,7 +1942,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Independently owned records can distinguish the payment problem from the access problem. Recovery requires financial resolution, verified use and compliance with critical constraints.",
           "bindingIds": [
             "bind.interviewer.alignment.case"
@@ -2051,7 +1957,6 @@
       "label": "Would They Have Known on Day 59?",
       "status": "Unrun study",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewAlignment",
@@ -2079,7 +1984,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "Randomize whole teams to ordinary reporting or ordinary reporting plus a shared account view and feedback. Keep the required day-60 escalation in both conditions.",
           "bindingIds": [
             "bind.interviewer.alignment.decision-study",
@@ -2096,7 +2000,6 @@
       "label": "Will the Correction Travel?",
       "status": "Proposed secondary outcome",
       "layers": {
-        "Version": "agent-edition-06 revision 6",
         "Source": [
           {
             "ref": "interviewAlignment",
@@ -2118,7 +2021,6 @@
           }
         ],
         "Semantics": {
-          "edition": "application-meaning-r6",
           "context": "A matched, unfamiliar personnel change tests whether the next role can obtain verification without expert rescue. The team-level result is reported separately.",
           "bindingIds": [
             "bind.interviewer.alignment.transfer"
@@ -2152,11 +2054,7 @@
           "anchor": "Enterprise Technology Sales and Applied AI · For 20 years, I’ve helped clients decide which technologies to buy, put them to work and measure what changed."
         }
       ],
-      "scope": "Career",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Career"
     },
     {
       "id": "bind.interviewer.letter",
@@ -2179,11 +2077,7 @@
           "anchor": "I want to help your team design and conduct studies, interview the people doing the work, test what we hear against operating records and publish what we learn, particularly when it surprises us."
         }
       ],
-      "scope": "Motivation",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Motivation"
     },
     {
       "id": "bind.interviewer.why",
@@ -2206,11 +2100,7 @@
           "anchor": "**As an Economics Fellow at the Anthropic Institute, I’d like to make that second call.**"
         }
       ],
-      "scope": "Motivation",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Motivation"
     },
     {
       "id": "bind.interviewer.essay",
@@ -2233,11 +2123,7 @@
           "anchor": "I haven’t run this study. A workload effect alone couldn’t establish cognitive fatigue. I’d set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo met both for less, I’d use it."
         }
       ],
-      "scope": "Proposal",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Proposal"
     },
     {
       "id": "bind.interviewer.realpage.credit",
@@ -2260,11 +2146,7 @@
           "anchor": "Platform Performance Review · Co-developed a review with Client Care comparing what operators purchased, configured and used. When a fee went uncollected, we asked whether the operator had waived it deliberately. Sometimes the best recommendation required no new purchase. The small and midsize business division adopted the review."
         }
       ],
-      "scope": "Joint credit",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Joint credit"
     },
     {
       "id": "bind.interviewer.realpage.career",
@@ -2281,11 +2163,7 @@
           "anchor": "Platform Performance Review · Co-developed a review with Client Care comparing what operators purchased, configured and used. When a fee went uncollected, we asked whether the operator had waived it deliberately. Sometimes the best recommendation required no new purchase. The small and midsize business division adopted the review."
         }
       ],
-      "scope": "Sales practice",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Sales practice"
     },
     {
       "id": "bind.interviewer.realpage.letter",
@@ -2314,11 +2192,7 @@
           "anchor": "Sometimes the only thing that needed adjusting was my understanding of their business. Our small and midsize business division adopted the review."
         }
       ],
-      "scope": "Joint credit",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Joint credit"
     },
     {
       "id": "bind.interviewer.method.sales",
@@ -2353,11 +2227,7 @@
           "anchor": "Sometimes the only thing that needed adjusting was my understanding of their business. Our small and midsize business division adopted the review."
         }
       ],
-      "scope": "Practice",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Practice"
     },
     {
       "id": "bind.interviewer.sales.value",
@@ -2386,11 +2256,7 @@
           "anchor": "I had to listen and earn their trust. I’ve found that the ideal time to ask one more question is the moment I’m reasonably certain I understand the problem."
         }
       ],
-      "scope": "Practice",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Practice"
     },
     {
       "id": "bind.interviewer.value.letter",
@@ -2419,11 +2285,7 @@
           "anchor": "The person who authorized a software purchase, the person who implemented it and the person who uses it every day may have three entirely different opinions of its value."
         }
       ],
-      "scope": "Value",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Value"
     },
     {
       "id": "bind.interviewer.value.why",
@@ -2458,11 +2320,7 @@
           "anchor": "What were they worth to my clients? Did they realize the value we’d projected together?"
         }
       ],
-      "scope": "Client’s perspective",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Client’s perspective"
     },
     {
       "id": "bind.interviewer.value.client",
@@ -2497,11 +2355,7 @@
           "anchor": "I’ve spent twenty years in technology sales and consulting. My name was on the number. The individual responsible for retaining a client’s business may very well have been the one who answered the phone."
         }
       ],
-      "scope": "Across roles",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Across roles"
     },
     {
       "id": "bind.interviewer.value.check",
@@ -2530,11 +2384,7 @@
           "anchor": "The first time I ask my client how they intend to run their business, I’m consulting. When I ask them to reconcile my work to the answer they’ve already given me, I’ve put them to work."
         }
       ],
-      "scope": "Intent",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Intent"
     },
     {
       "id": "bind.interviewer.omission.account",
@@ -2563,11 +2413,7 @@
           "anchor": "My client very graciously pointed out that I’d accounted for only half of their communities."
         }
       ],
-      "scope": "Responsibility",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Responsibility"
     },
     {
       "id": "bind.interviewer.omission.why",
@@ -2596,11 +2442,7 @@
           "anchor": "Claude assured me the list was complete. I believed it. I sent it."
         }
       ],
-      "scope": "Workbook review",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Workbook review"
     },
     {
       "id": "bind.interviewer.omission.coverage",
@@ -2641,11 +2483,7 @@
           "anchor": "After all, I could have verified every community on that list and still sent my client half a list."
         }
       ],
-      "scope": "Coverage",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Coverage"
     },
     {
       "id": "bind.interviewer.omission.check",
@@ -2674,11 +2512,7 @@
           "anchor": "Then you could have called my client and asked, “How much time did Jason’s mistake cost you?”"
         }
       ],
-      "scope": "Client labor",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Client labor"
     },
     {
       "id": "bind.interviewer.method.independent",
@@ -2707,11 +2541,7 @@
           "anchor": "I decide which tasks to automate and where human judgment is essential. I translate business rules into software requirements and acceptance tests, direct AI agents to build individual components and assign independent agents to verify the results against source records."
         }
       ],
-      "scope": "Distinct purposes",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Distinct purposes"
     },
     {
       "id": "bind.interviewer.attention.question",
@@ -2764,11 +2594,7 @@
           "anchor": "We haven’t."
         }
       ],
-      "scope": "Research",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Research"
     },
     {
       "id": "bind.interviewer.why.attention",
@@ -2827,11 +2653,7 @@
           "anchor": "We haven’t."
         }
       ],
-      "scope": "Research",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Research"
     },
     {
       "id": "bind.interviewer.attention.validation",
@@ -2872,11 +2694,7 @@
           "anchor": "Then you could have called my client and asked, “How much time did Jason’s mistake cost you?”"
         }
       ],
-      "scope": "Validation burden",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Validation burden"
     },
     {
       "id": "bind.interviewer.attention.essay",
@@ -2911,11 +2729,7 @@
           "anchor": "Across all files, how many properties did we serve to that standard in the same period? How many minutes did the client contribute per property? I’d also count repeat errors, everyone’s labor, upkeep and the cost of the agent."
         }
       ],
-      "scope": "Attention",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Attention"
     },
     {
       "id": "bind.interviewer.attention.withdrawal",
@@ -2950,11 +2764,7 @@
           "anchor": "What happens when someone withdraws? The work continues. Decisions continue to be made. That individual simply ceases to participate in the outcome."
         }
       ],
-      "scope": "Alternative explanations",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Alternative explanations"
     },
     {
       "id": "bind.interviewer.study.illustration",
@@ -2995,11 +2805,7 @@
           "anchor": "Cognitive fatigue is one possible explanation for withdrawal. In a laboratory study, [Jesper Hopstaken and his colleagues](https://onlinelibrary.wiley.com/doi/full/10.1111/psyp.12339) linked mental fatigue to disengagement during a sustained memory task. My client might also have chosen to review a sample or simply trusted us. The report can’t tell me which."
         }
       ],
-      "scope": "Correction counts alone cannot establish withdrawal",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Correction counts alone cannot establish withdrawal"
     },
     {
       "id": "bind.interviewer.illustration.canon",
@@ -3034,11 +2840,7 @@
           "anchor": "This is how an error becomes canon. We lose the distinction between what we were asked to do and what we’ve always done."
         }
       ],
-      "scope": "Hypothetical",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Hypothetical"
     },
     {
       "id": "bind.interviewer.canon.measure",
@@ -3073,11 +2875,7 @@
           "anchor": "This is how an error becomes canon. We lose the distinction between what we were asked to do and what we’ve always done."
         }
       ],
-      "scope": "Evidence",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Evidence"
     },
     {
       "id": "bind.interviewer.alignment.essay",
@@ -3112,11 +2910,7 @@
           "anchor": "I designed HAC, my approach to organizational alignment, around a handshake at both ends of the work. My client and I agree on the outcome. I establish with my agent how we’ll measure it. The agent performs the tasks. We return to the original agreement to determine whether we accomplished what we set out to do."
         }
       ],
-      "scope": "Organizational alignment",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Organizational alignment"
     },
     {
       "id": "bind.interviewer.alignment.hac",
@@ -3133,11 +2927,7 @@
           "anchor": "I designed HAC, my approach to organizational alignment, around a handshake at both ends of the work. My client and I agree on the outcome. I establish with my agent how we’ll measure it. The agent performs the tasks. We return to the original agreement to determine whether we accomplished what we set out to do."
         }
       ],
-      "scope": "Design",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Design"
     },
     {
       "id": "bind.interviewer.hac.credit",
@@ -3154,11 +2944,7 @@
           "anchor": "I designed HAC, my approach to organizational alignment, around a handshake at both ends of the work. My client and I agree on the outcome. I establish with my agent how we’ll measure it. The agent performs the tasks. We return to the original agreement to determine whether we accomplished what we set out to do."
         }
       ],
-      "scope": "Design",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Design"
     },
     {
       "id": "bind.interviewer.hac.unit",
@@ -3181,11 +2967,7 @@
           "anchor": "An Operational Unit is the smallest piece of work I can follow from intent through outcome. It preserves the decision, the evidence, the action taken and the result. I organize that information using F3."
         }
       ],
-      "scope": "Method",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Method"
     },
     {
       "id": "bind.interviewer.unit.f3",
@@ -3226,11 +3008,7 @@
           "anchor": "A Finding is a measurement. Compare the two identities. Pass or fail. If I can’t establish either identity, the outcome remains unverified."
         }
       ],
-      "scope": "F3",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "F3"
     },
     {
       "id": "bind.interviewer.portfolio.f3",
@@ -3265,11 +3043,7 @@
           "anchor": "A Finding is a measurement. Compare the two identities. Pass or fail. If I can’t establish either identity, the outcome remains unverified."
         }
       ],
-      "scope": "Hypothetical comparison under stated assumptions",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Hypothetical comparison under stated assumptions"
     },
     {
       "id": "bind.interviewer.f3.repair",
@@ -3292,11 +3066,7 @@
           "anchor": "In my methodology, DAN measures the discrepancy. DIN proposes a response. If we configured a valid rule incorrectly, we repair it. If the owner requires two approvals in sequence and our Frame accommodates only one, we fork it. We preserve the original and define the additional case. The person with authority approves the change. We measure again."
         }
       ],
-      "scope": "Authorized response",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Authorized response"
     },
     {
       "id": "bind.interviewer.repair.next",
@@ -3319,11 +3089,7 @@
           "anchor": "Rerouting an invoice tells me we corrected a mistake. The next comparable invoice begins to tell me whether we learned anything."
         }
       ],
-      "scope": "Recheck",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Recheck"
     },
     {
       "id": "bind.interviewer.learning.cortex",
@@ -3346,11 +3112,7 @@
           "anchor": "In Cortex, the shared record I designed for this purpose, an independently verified Finding can become a Feature at the next level of oversight. A regional director can compare like properties. An implementation consultant can examine the variance across regions and trace an exception all the way back to a clause in an owner’s agreement."
         }
       ],
-      "scope": "Verified findings",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Verified findings"
     },
     {
       "id": "bind.interviewer.f3.cortex",
@@ -3373,11 +3135,7 @@
           "anchor": "In Cortex, the shared record I designed for this purpose, an independently verified Finding can become a Feature at the next level of oversight. A regional director can compare like properties. An implementation consultant can examine the variance across regions and trace an exception all the way back to a clause in an owner’s agreement."
         }
       ],
-      "scope": "A verified Finding may become a Feature at the next level of oversight",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "A verified Finding may become a Feature at the next level of oversight"
     },
     {
       "id": "bind.interviewer.cortex.design",
@@ -3394,11 +3152,7 @@
           "anchor": "In Cortex, the shared record I designed for this purpose, an independently verified Finding can become a Feature at the next level of oversight. A regional director can compare like properties. An implementation consultant can examine the variance across regions and trace an exception all the way back to a clause in an owner’s agreement."
         }
       ],
-      "scope": "Design",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Design"
     },
     {
       "id": "bind.interviewer.cortex.exchange",
@@ -3427,11 +3181,7 @@
           "anchor": "Her colleagues inherit her experience. She inherits theirs. That’s what I mean by inheritable wealth."
         }
       ],
-      "scope": "Proposed exchange",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Proposed exchange"
     },
     {
       "id": "bind.interviewer.aperture.project",
@@ -3454,11 +3204,7 @@
           "anchor": "Aperture · Designed a portfolio analysis tool and directed its AI-assisted development. Defined how to reconcile property records and separate observed use from projected returns. Buyers and sellers could change pricing assumptions and compare budgets together."
         }
       ],
-      "scope": "AI implementation",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "AI implementation"
     },
     {
       "id": "bind.interviewer.aperture.letter",
@@ -3475,11 +3221,7 @@
           "anchor": "At Peek, I designed Aperture and directed the AI agents that built it. What began as an Excel analysis became a tool my client could use to show an owner what we’d measured at one community, what I’d modeled for another and the assumptions behind my recommendation."
         }
       ],
-      "scope": "Design",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Design"
     },
     {
       "id": "bind.interviewer.aperture.career",
@@ -3496,11 +3238,7 @@
           "anchor": "Aperture · Designed a portfolio analysis tool and directed its AI-assisted development. Defined how to reconcile property records and separate observed use from projected returns. Buyers and sellers could change pricing assumptions and compare budgets together."
         }
       ],
-      "scope": "Design",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Design"
     },
     {
       "id": "bind.interviewer.tech.sales",
@@ -3517,11 +3255,7 @@
           "anchor": "Sales Cortex · Designed and directed development of an AI-assisted workspace to help sellers use deal history and customer commitments to prioritize follow-up and review forecasts."
         }
       ],
-      "scope": "Applied AI",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Applied AI"
     },
     {
       "id": "bind.interviewer.tech.helm",
@@ -3538,11 +3272,7 @@
           "anchor": "HELM · Designed a decision and analytics board for managers to trace a performance measure to its source, identify who owns the decision and see who acts next."
         }
       ],
-      "scope": "Applied AI",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Applied AI"
     },
     {
       "id": "bind.interviewer.tech.evaluation",
@@ -3565,11 +3295,7 @@
           "anchor": "Agent evaluation · Directed two blind comparisons. Reviewers did not know which method produced each answer. One agent cited the right source but missed its rule to choose the cheaper option for equal outcomes."
         }
       ],
-      "scope": "Agent evaluation",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Agent evaluation"
     },
     {
       "id": "bind.interviewer.tech.python",
@@ -3592,11 +3318,7 @@
           "anchor": "I could walk a client through my spreadsheet, formula by formula. I want to do the same with the code, line by line. I’m not fluent in Python, so I started a course to learn the language from the ground up."
         }
       ],
-      "scope": "Learning Python",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Learning Python"
     },
     {
       "id": "bind.interviewer.tech.bearing",
@@ -3613,11 +3335,7 @@
           "anchor": "Bearing and Compass · Built Bearing to show buyers their estimated equity and brief sellers on each buyer’s needs. Designed Compass to help sellers compare vehicle models and trims."
         }
       ],
-      "scope": "Applied AI",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Applied AI"
     },
     {
       "id": "bind.interviewer.seller.sequence",
@@ -3640,11 +3358,7 @@
           "anchor": "I’d love to replace “after” with “because.” I don’t have the evidence to do so."
         }
       ],
-      "scope": "Bearing only",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Bearing only"
     },
     {
       "id": "bind.interviewer.seller.credit",
@@ -3673,11 +3387,7 @@
           "anchor": "I’d start by asking him what he thought accounted for the difference. Then I’d compare his lead volume and closing rate with those of his peers before and after adoption."
         }
       ],
-      "scope": "Causality open",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Causality open"
     },
     {
       "id": "bind.interviewer.seller.letter",
@@ -3700,11 +3410,7 @@
           "anchor": "I’d love to replace “after” with “because.” I don’t have the evidence to do so."
         }
       ],
-      "scope": "Attribution",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Attribution"
     },
     {
       "id": "bind.interviewer.credit.study",
@@ -3739,11 +3445,7 @@
           "anchor": "Comparing the first two groups isolates access to the agent. Comparing the last two isolates the links."
         }
       ],
-      "scope": "Separate comparisons in sales and implementation",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Separate comparisons in sales and implementation"
     },
     {
       "id": "bind.interviewer.study.design",
@@ -3778,11 +3480,7 @@
           "anchor": "I haven’t run this study. A workload effect alone couldn’t establish cognitive fatigue. I’d set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo met both for less, I’d use it."
         }
       ],
-      "scope": "Proposed study",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Proposed study"
     },
     {
       "id": "bind.interviewer.study.essay",
@@ -3811,11 +3509,7 @@
           "anchor": "I haven’t run this study. A workload effect alone couldn’t establish cognitive fatigue. I’d set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo met both for less, I’d use it."
         }
       ],
-      "scope": "Unrun proposal",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Unrun proposal"
     },
     {
       "id": "bind.interviewer.study.measure",
@@ -3838,11 +3532,7 @@
           "anchor": "Reviewers blind to assignment would score every case. Each pair’s score is the share of all assigned critical cases decided correctly by the deadline without asking the client for information already on file. A necessary referral counts as correct. Unfinished cases stay in the denominator."
         }
       ],
-      "scope": "Proposed scoring",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Proposed scoring"
     },
     {
       "id": "bind.interviewer.study.validation",
@@ -3871,11 +3561,7 @@
           "anchor": "Across all files, how many properties did we serve to that standard in the same period? How many minutes did the client contribute per property? I’d also count repeat errors, everyone’s labor, upkeep and the cost of the agent."
         }
       ],
-      "scope": "Score redundant requests separately from the time clients spend checking",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Score redundant requests separately from the time clients spend checking"
     },
     {
       "id": "bind.interviewer.study.contrast",
@@ -3898,11 +3584,7 @@
           "anchor": "My primary test is whether the difference in mean scores between the linked and plain memos changes under heavier workloads. I’d estimate uncertainty at the pair level."
         }
       ],
-      "scope": "Primary comparison",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Primary comparison"
     },
     {
       "id": "bind.interviewer.study.limit",
@@ -3931,11 +3613,7 @@
           "anchor": "I haven’t run this study. A workload effect alone couldn’t establish cognitive fatigue. I’d set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo met both for less, I’d use it."
         }
       ],
-      "scope": "Fatigue remains unproved",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Fatigue remains unproved"
     },
     {
       "id": "bind.interviewer.withdrawal.explanation",
@@ -3958,11 +3636,7 @@
           "anchor": "What happens when someone withdraws? The work continues. Decisions continue to be made. That individual simply ceases to participate in the outcome."
         }
       ],
-      "scope": "Alternative explanations remain open",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Alternative explanations remain open"
     },
     {
       "id": "bind.interviewer.study.decision",
@@ -3991,11 +3665,7 @@
           "anchor": "I haven’t run this study. A workload effect alone couldn’t establish cognitive fatigue. I’d set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo met both for less, I’d use it."
         }
       ],
-      "scope": "Cost and exceptions",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Cost and exceptions"
     },
     {
       "id": "bind.interviewer.study.return",
@@ -4024,11 +3694,7 @@
           "anchor": "Did more first invoices reach the right person? How often did a client have to explain the same exception twice?"
         }
       ],
-      "scope": "Fresh portfolios",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Fresh portfolios"
     },
     {
       "id": "bind.interviewer.study.wealth",
@@ -4057,11 +3723,7 @@
           "anchor": "Her colleagues inherit her experience. She inherits theirs. That’s what I mean by inheritable wealth."
         }
       ],
-      "scope": "Proposed follow-up",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Proposed follow-up"
     },
     {
       "id": "bind.interviewer.study.next",
@@ -4084,11 +3746,7 @@
           "anchor": "Did more first invoices reach the right person? How often did a client have to explain the same exception twice?"
         }
       ],
-      "scope": "Proposed recurrence test",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Proposed recurrence test"
     },
     {
       "id": "bind.interviewer.career.peek",
@@ -4135,11 +3793,7 @@
           "anchor": "Aperture · Designed a portfolio analysis tool and directed its AI-assisted development. Defined how to reconcile property records and separate observed use from projected returns. Buyers and sellers could change pricing assumptions and compare budgets together."
         }
       ],
-      "scope": "Peek · National adoption and expansion",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Peek · National adoption and expansion"
     },
     {
       "id": "bind.interviewer.career.stealth",
@@ -4204,11 +3858,7 @@
           "anchor": "Sales tools · Built reusable proposals, financial models and executive briefs. Used AI for competitive research and analysis of operating data."
         }
       ],
-      "scope": "Stealth Monitoring and ECAM · Atlantic Region contract",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "Stealth Monitoring and ECAM · Atlantic Region contract"
     },
     {
       "id": "bind.interviewer.career.realpage-deal",
@@ -4255,11 +3905,7 @@
           "anchor": "Assessed each property’s requirements and designed its technology mix. During rollout, worked with client and RealPage program managers to check implementation against those requirements."
         }
       ],
-      "scope": "RealPage · 2014 Deal of the Year",
-      "basis": "Linked source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, evidence, contribution, purpose, audience"
+      "scope": "RealPage · 2014 Deal of the Year"
     },
     {
       "id": "bind.interviewer.alignment.authorship",
@@ -4282,11 +3928,7 @@
           "anchor": "I led this research. I brought the question, the case and the Operational Unit method to the work. My AI collaborator challenged my assumptions, synthesized material from our discussions and my prior work, helped develop the proposed comparison and drafted portions of the analysis and manuscript. Together we evaluated the work against the purpose I had set. I take responsibility for the final text."
         }
       ],
-      "scope": "Authorship and AI assistance",
-      "basis": "Cited source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, attribution, evidence, audience"
+      "scope": "Authorship and AI assistance"
     },
     {
       "id": "bind.interviewer.alignment.case",
@@ -4309,11 +3951,7 @@
           "anchor": "F requires settlement of obligations due by the agreed checkpoint and an authorized disposition for disputed items. U requires verified use at the sites in scope. G requires that the parties respected the agreed permissions and critical constraints. Set the checkpoint, scope and permitted exceptions in advance. A known critical failure prevents a pass. Missing evidence prevents a claim of success."
         }
       ],
-      "scope": "Fictional case",
-      "basis": "Cited source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, attribution, evidence, audience"
+      "scope": "Fictional case"
     },
     {
       "id": "bind.interviewer.alignment.decision-study",
@@ -4348,11 +3986,7 @@
           "anchor": "When I asked what happens after pass or fail, my collaborator reconsidered where it had ended the game example. We carried the inquiry into the next encounter and made a follow-up case part of the proposed study. We agreed on what the study should establish and what evidence would count. The study remains unrun."
         }
       ],
-      "scope": "Unrun proposal",
-      "basis": "Cited source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, attribution, evidence, audience"
+      "scope": "Unrun proposal"
     },
     {
       "id": "bind.interviewer.alignment.transfer",
@@ -4375,11 +4009,7 @@
           "anchor": "Predeclare a secondary team-level outcome. Within the fixed time, the role that receives the handoff must locate the current evidence, identify the accountable owner, take or route the warranted action and obtain verification without expert rescue. Use the same masked scoring process for both groups. Record rescue as a failure on this outcome even if the site eventually recovers. Compare the proportion of teams that pass as assigned and report uncertainty separately from the day-59 result."
         }
       ],
-      "scope": "Secondary outcome",
-      "basis": "Cited source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, attribution, evidence, audience"
+      "scope": "Secondary outcome"
     },
     {
       "id": "bind.interviewer.alignment.unit",
@@ -4402,11 +4032,7 @@
           "anchor": "| Intent | Task | Outcome |"
         }
       ],
-      "scope": "Operational Unit",
-      "basis": "Cited source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, attribution, evidence, audience"
+      "scope": "Operational Unit"
     },
     {
       "id": "bind.interviewer.alignment.theme",
@@ -4423,11 +4049,7 @@
           "anchor": "Can an operator and an agent make the consequences of their work visible to the people whose decisions depend on it, early enough for those people to change the outcome?"
         }
       ],
-      "scope": "Research question",
-      "basis": "Cited source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, attribution, evidence, audience"
+      "scope": "Research question"
     },
     {
       "id": "bind.interviewer.alignment.companion",
@@ -4456,11 +4078,7 @@
           "anchor": "I haven’t run this study. A workload effect alone couldn’t establish cognitive fatigue. I’d set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo met both for less, I’d use it."
         }
       ],
-      "scope": "Related research, distinct proposed comparisons",
-      "basis": "Cited source passages",
-      "fromVersion": "agent-edition-06 revision 6",
-      "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Passage, attribution, evidence, audience"
+      "scope": "Related research, distinct proposed comparisons"
     }
   ],
   "views": {
@@ -4615,7 +4233,6 @@
     }
   },
   "semantics": {
-    "edition": "application-meaning-r6",
     "facet": "WHAT",
     "byLabel": {
       "realized value": "value",
@@ -4679,9 +4296,7 @@
         "aliases": [
           "client value"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Compare the benefit the client expected at purchase with what changed in operation. Ask the buyer, the implementation team and the daily user, then check their answers against operating records.",
         "sources": [
           {
@@ -4713,9 +4328,7 @@
         "aliases": [
           "alignment"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Identify the people responsible for the outcome, agree on what should happen and compare the result with that agreement.",
         "sources": [
           {
@@ -4747,9 +4360,7 @@
         "aliases": [
           "economy of attention"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "The recipient spends attention before agreeing to the request. Include the client’s contribution when evaluating scale.",
         "sources": [
           {
@@ -4781,9 +4392,7 @@
         "aliases": [
           "checking"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Consult the client when a decision depends on their judgment. When the answer is already in their records, check those records before asking them to repeat the work.",
         "sources": [
           {
@@ -4816,9 +4425,7 @@
         "aliases": [
           "coverage"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Check completeness against the original workbook. A list can contain only valid communities and still leave out half the portfolio.",
         "sources": [
           {
@@ -4850,9 +4457,7 @@
         "aliases": [
           "handshake"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Agree on the outcome with the client, define the measure with the agent and compare the completed work with the original agreement.",
         "sources": [
           {
@@ -4872,9 +4477,7 @@
         "aliases": [
           "unit of work"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "One piece of work traced from the agreed outcome through the decision, evidence and action to the result.",
         "sources": [
           {
@@ -4893,9 +4496,7 @@
         "aliases": [
           "Frame Features Finding"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "The Frame states the question. Features are the facts used to answer it, each tied to its source. The Finding records the result of comparing those facts.",
         "sources": [
           {
@@ -4939,9 +4540,7 @@
         "aliases": [
           "decision frame"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "For this property and invoice date, who should have received the invoice, and who received it first?",
         "sources": [
           {
@@ -4960,9 +4559,7 @@
         "aliases": [
           "features"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "A sourced input to a particular question. An independently verified Finding can become a Feature at another level.",
         "sources": [
           {
@@ -4992,9 +4589,7 @@
           "pass",
           "fail"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "A measurement against the agreement. A match passes, a mismatch fails and missing evidence leaves the result unverified.",
         "sources": [
           {
@@ -5014,9 +4609,7 @@
         "aliases": [
           "discrepancy"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Compare the required approver with the first recipient and identify any mismatch.",
         "sources": [
           {
@@ -5035,9 +4628,7 @@
         "aliases": [
           "response"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Propose how to correct the mismatch. The decision owner approves the change.",
         "sources": [
           {
@@ -5056,9 +4647,7 @@
         "aliases": [
           "configuration"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Correct a configuration when the rule is valid.",
         "sources": [
           {
@@ -5077,9 +4666,7 @@
         "aliases": [
           "exception"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Preserve the original Frame and define an additional case when the existing Frame cannot express a valid requirement.",
         "sources": [
           {
@@ -5098,9 +4685,7 @@
         "aliases": [
           "knowledge graph"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Follow a decision to its dated evidence, compare like cases and trace the consequences of a changed assumption.",
         "sources": [
           {
@@ -5126,9 +4711,7 @@
           "inheritance",
           "intellectual capital"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "The consultant’s judgment reaches her colleagues. Their verified results inform her next decision, which can be tested with new teams.",
         "sources": [
           {
@@ -5160,9 +4743,7 @@
         "aliases": [
           "disengagement"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "A person may stop checking while the work continues. A lower correction count cannot tell us why.",
         "sources": [
           {
@@ -5188,9 +4769,7 @@
         "aliases": [
           "fatigue"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "A possible explanation for withdrawal. A workload effect by itself cannot identify fatigue as the cause.",
         "sources": [
           {
@@ -5215,9 +4794,7 @@
         "aliases": [
           "productivity"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "How many clients or properties can be served to the agreed standard in the same period, and what must each client contribute?",
         "sources": [
           {
@@ -5256,9 +4833,7 @@
           "after",
           "because"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Distinguish a change reported after adoption from an effect caused by the tool. State the comparison that could help determine the difference.",
         "sources": [
           {
@@ -5298,9 +4873,7 @@
           "joint finding",
           "shared account view"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Compare independently owned records to support a joint finding within agreed permissions.",
         "sources": [
           {
@@ -5328,9 +4901,7 @@
           "expert rescue",
           "unfamiliar personnel change"
         ],
-        "revision": 6,
         "scope": "Current fellowship application",
-        "status": "Meaning in this account",
         "meaning": "Check whether the successor can find evidence, route the warranted action and verify the outcome.",
         "sources": [
           {
@@ -5446,7 +5017,6 @@
       "doc.purpose-flow",
       "doc.resume"
     ],
-    "principle": "Use the cited passages to identify who did the work and who shared responsibility.",
     "primaryWritingSample": "doc.organizational-alignment",
     "portablePdfs": {
       "doc.organizational-alignment": "documents/Organizational-Alignment.pdf",
@@ -5457,17 +5027,8 @@
     },
     "optionalWalkthroughs": [
       "doc.organizational-alignment",
-      "tech.aperture"
+      "tech.aperture",
+      "tech.bearing"
     ]
-  },
-  "agentEntry": {
-    "guide": "index.html#cortex-agent-entry",
-    "readerNode": "index.html#{id}",
-    "sourcePathsRelativeTo": "cortex.json",
-    "example": {
-      "binding": "bind.interviewer.aperture.letter",
-      "direction": "incoming",
-      "start": "tech.aperture"
-    }
   }
 }
