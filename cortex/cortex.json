@@ -23,7 +23,7 @@
       "file": "application/cover-letter.md",
       "title": "Additional Information",
       "date": "2026-12-17",
-      "credit": "Jason and a Client Care colleague developed the Platform Performance Review. Jason built Bearing and designed Compass.",
+      "credit": "Jason and a Client Care colleague developed the Platform Performance Review. Jason built Bearing. He designed Compass and directed its development.",
       "sha256": "7F2E958AF8C027A5A355E8D2017D38B8090DAB2FB4D07082586C15525BFC1BB2"
     },
     "interviewWhy": {
@@ -65,7 +65,7 @@
     "person.jason": {
       "kind": "person",
       "label": "W. Jason Hearne",
-      "status": "Master Frame",
+      "status": "Technology sales and applied AI",
       "layers": {
         "Source": [
           {
@@ -94,7 +94,7 @@
           }
         ],
         "Semantics": {
-          "context": "For twenty years I’ve worked with the people who approve a purchase, put it into operation and use it every day. I want to ask each of them what changed, compare their answers with operating records and publish what I learn.",
+          "context": "When an AI assistant saves a consultant an hour, who checks the work? Jason Hearne learned to ask that question after sending a client an incomplete list of apartment properties. The client spotted the omissions. The time the client spent checking Jason’s work never appeared in the chat with the assistant. Jason spent twenty years in technology sales and consulting. To judge whether a purchase helped a customer, he learned to ask three people. The executive could explain the investment. The consultant could describe what was installed. The employee at the property could tell him whether she could get the work done. His proposed research compares what people report with what the records show. Suppose a consultant saves an hour preparing ten reports with AI. Ten customers each spend six extra minutes checking the consultant’s reports. Who saved the hour?",
           "bindingIds": [
             "bind.interviewer.resume",
             "bind.interviewer.letter",
@@ -116,7 +116,7 @@
     "doc.resume": {
       "kind": "document",
       "label": "Résumé",
-      "status": "Experience",
+      "status": "Career and project record",
       "layers": {
         "Source": [
           {
@@ -175,7 +175,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason sold and implemented technology at Peek, Stealth Monitoring, ECAM and RealPage. He sets requirements for AI agents and assigns independent agents to verify their work against source records.",
+          "context": "Jason Hearne worked with organizations buying and rolling out technology across many locations. His responsibilities ranged from selecting software for individual apartment properties to planning video monitoring across a logistics customer’s fulfillment centers. Jason built products using several methods. His roles included designing workflows, directing AI agents to implement them and developing practices with colleagues. A sales quota is a target assigned to a seller. Reaching it does not by itself establish a benefit to the customer.",
           "bindingIds": [
             "bind.interviewer.resume",
             "bind.interviewer.realpage.career",
@@ -194,7 +194,7 @@
     "doc.letter": {
       "kind": "document",
       "label": "Cover letter",
-      "status": "Additional Information",
+      "status": "Cover letter",
       "layers": {
         "Source": [
           {
@@ -223,7 +223,7 @@
           }
         ],
         "Semantics": {
-          "context": "What were the contracts worth to the people who bought them? At RealPage, a Client Care colleague and I compared what clients bought with what they configured and used.",
+          "context": "Jason Hearne’s cover letter asks what a technology sale was worth to the people who bought it. He explains how that question led him from evaluating software use at apartment communities to asking how researchers could tell whether AI changed the outcome of someone’s work. The example about vehicle sales explains why he is careful with the word “because.” A change that follows the introduction of a tool can have more than one explanation.",
           "bindingIds": [
             "bind.interviewer.letter",
             "bind.interviewer.realpage.letter",
@@ -322,7 +322,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason’s client caught the missing communities. In his hypothetical example, six extra minutes of checking by each of ten clients offset the hour he saves. He proposes testing whether linking conclusions to their sources helps teams resolve more cases correctly without asking clients to repeat themselves. The two calls are imagined.",
+          "context": "Jason Hearne asked Claude, Anthropic’s AI assistant, for a complete list of a client’s apartment properties. He trusted the answer and sent the list. The client found that properties were missing. That experience led him to ask whose time a productivity estimate leaves out. The workbook incident happened. The ten-client calculation and the two calls at the end of the essay are imagined examples of how a researcher might investigate the cost of checking AI-assisted work.",
           "bindingIds": [
             "bind.interviewer.why",
             "bind.interviewer.value.why",
@@ -336,7 +336,7 @@
     "doc.purpose-flow": {
       "kind": "document",
       "label": "What Are We Scaling?",
-      "status": "Companion research",
+      "status": "Companion essay and research proposal",
       "layers": {
         "Source": [
           {
@@ -365,7 +365,7 @@
           }
         ],
         "Semantics": {
-          "context": "Follow the client across the organization. Ask whether more clients can be served to the same standard without requiring them to validate a greater share of the work.",
+          "context": "A client corrects fewer mistakes in a consultant’s work. Did the work improve, or did the client stop catching errors? Jason Hearne proposes checking where the first invoice actually went. The practical question is whether AI helps a team serve more customers without shifting verification work onto them. In the illustrative starting period, a client corrects ten approval rules per hundred properties. The new report shows two corrections. Two very different sets of mistakes could produce that result. Jason proposes giving pairs of colleagues the same memo with or without direct links to dated evidence, then comparing their decisions under two different workloads. Jason has not run the experiment.",
           "bindingIds": [
             "bind.interviewer.essay",
             "bind.interviewer.attention.essay",
@@ -380,7 +380,7 @@
     "method.sales": {
       "kind": "method",
       "label": "One more question",
-      "status": "Practice",
+      "status": "Selling software to property managers",
       "layers": {
         "Source": [
           {
@@ -403,7 +403,7 @@
           }
         ],
         "Semantics": {
-          "context": "At RealPage, Jason had more than 100 products to choose from. He started with what the client needed to change and checked whether a product the client already owned could do the job.",
+          "context": "At RealPage, Jason advised apartment owners and managers on more than 100 software products. The size of the catalog gave him an unusual option in a sales meeting. He could recommend that a customer buy nothing. Consider a fee missing from a property’s accounts. A seller might see a need for new billing software. Jason could first ask whether the owner had chosen to waive the fee. If the waiver was intentional, charging it automatically would create a problem. That question changed what counted as a good recommendation. The client’s intended policy came first, followed by a check of what the existing software could already do.",
           "bindingIds": [
             "bind.interviewer.method.sales",
             "bind.interviewer.sales.value"
@@ -414,8 +414,8 @@
     },
     "case.realpage": {
       "kind": "experience",
-      "label": "Platform Performance Review",
-      "status": "Joint work",
+      "label": "The Platform Performance Review",
+      "status": "A joint project at RealPage",
       "layers": {
         "Source": [
           {
@@ -444,7 +444,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason and a Client Care colleague compared what clients bought, configured and used. When a fee went uncollected, they asked whether the client intended to waive it. The small and midsize business division adopted the review.",
+          "context": "Jason and a colleague in RealPage’s Client Care team developed a way to check whether property managers were getting what they expected from their software. They called it the Platform Performance Review. They compared three records. The contract showed what the operator had bought. The settings showed what the software was configured to do. Daily activity showed what staff actually used. A missing fee could mean that a setting was wrong or that the owner had deliberately waived it. The operator could settle that question. Jason reports that RealPage’s small and midsize business division adopted the review he developed with Client Care. That tells us colleagues took up the practice. It does not put a dollar value on the result for clients.",
           "bindingIds": [
             "bind.interviewer.realpage.credit",
             "bind.interviewer.realpage.career",
@@ -460,8 +460,8 @@
     },
     "case.omission": {
       "kind": "experience",
-      "label": "The missing communities",
-      "status": "Workbook review",
+      "label": "The missing apartment communities",
+      "status": "A mistake in a client report",
       "layers": {
         "Source": [
           {
@@ -484,7 +484,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason accepted Claude’s assurance and sent the list. His client pointed out that he had accounted for only half the communities.",
+          "context": "Jason asked Claude, an AI assistant, to list every apartment community in a client’s Excel workbook for a business review. Claude said the list was complete. Jason accepted that assurance and sent it to the client. The client told Jason that the list covered only half the communities. Checking every name on the list would still have missed the error. The omitted properties had no rows on the returned list. The account does not establish whether every missing name could have been recovered from the available workbook. Jason asked Claude how it would have approached the request. Claude suggested identifying every place a community might appear. Jason asked for a single word for that instruction. They developed the resulting method under the name Dragnet.",
           "bindingIds": [
             "bind.interviewer.omission.account",
             "bind.interviewer.omission.why",
@@ -501,7 +501,7 @@
     "method.dragnet": {
       "kind": "method",
       "label": "Dragnet",
-      "status": "Workbook review",
+      "status": "Checking a list for omissions",
       "layers": {
         "Source": [
           {
@@ -536,7 +536,7 @@
           }
         ],
         "Semantics": {
-          "context": "Identify every place a community can appear in the original workbook. List the communities, record which sources you checked and flag unresolved entries. A second agent searches the original workbook for communities missing from the list.",
+          "context": "Dragnet is a way to answer a question that a spot check cannot settle. Does a list contain every item it should? Jason developed the method with Claude after his client found omissions in a list of apartment properties. The person preparing the list first identifies where a community could appear, records which parts were checked and flags entries that cannot yet be resolved. A second AI agent goes back to the original workbook and looks for communities absent from the proposed list. Starting from the workbook gives the second reviewer a chance to find the very names the first pass never returned.",
           "bindingIds": [
             "bind.interviewer.omission.coverage",
             "bind.interviewer.method.independent"
@@ -549,8 +549,8 @@
     },
     "question.value": {
       "kind": "question",
-      "label": "Who realized the value?",
-      "status": "Research question",
+      "label": "Who received the value of the sale?",
+      "status": "A question about software purchases",
       "layers": {
         "Source": [
           {
@@ -579,7 +579,7 @@
           }
         ],
         "Semantics": {
-          "context": "Quota measures the commercial result for the seller. The same purchase can look different to the person who approved it, the person who implemented it and the person who uses it.",
+          "context": "Jason’s résumé reports reaching 286% of his 2013 sales quota at RealPage. Quota attainment compares credited sales with a target. It tells the seller how far he exceeded that target. It left the buyer’s side of the calculation open. Imagine a property manager buying software to reduce time spent approving invoices. The executive may know the price, the implementation team may know the installation date, and the employee may still have to ask a supervisor for help on every invoice. Jason proposes asking each person what changed and checking their answers against operating records. A contract, an installation and a reduction in manual work are three different results.",
           "bindingIds": [
             "bind.interviewer.sales.value",
             "bind.interviewer.value.letter",
@@ -594,8 +594,8 @@
     },
     "question.validation": {
       "kind": "question",
-      "label": "Who performed the validation?",
-      "status": "Research question",
+      "label": "Who had to check the work?",
+      "status": "The cost of correcting an AI-assisted report",
       "layers": {
         "Source": [
           {
@@ -618,7 +618,7 @@
           }
         ],
         "Semantics": {
-          "context": "The client caught the missing communities by comparing Jason’s list with the workbook. To measure the cost of that check, ask how many minutes the client spent finding and correcting the omissions.",
+          "context": "Jason sent a client a list of apartment communities prepared with Claude. The client found that half the properties were missing. The client had become the final reviewer of a report Jason believed was complete. Some questions genuinely require a client’s judgment. An owner alone may know whether a fee was deliberately waived. Finding a property already listed in a workbook is a different kind of work. Jason wants to measure how much time clients spend finding and correcting errors that the preparer could have caught. The incident establishes who found this omission. No time measurement was recorded in the account.",
           "bindingIds": [
             "bind.interviewer.value.check",
             "bind.interviewer.omission.check",
@@ -633,8 +633,8 @@
     },
     "question.attention": {
       "kind": "question",
-      "label": "Whose work are we scaling?",
-      "status": "Research question",
+      "label": "Whose time does AI save?",
+      "status": "An illustrative calculation",
       "layers": {
         "Source": [
           {
@@ -705,7 +705,7 @@
           }
         ],
         "Semantics": {
-          "context": "Suppose I save an hour preparing reports for ten clients. If each spends six extra minutes checking my work, I’ve shifted the entire hour to them.",
+          "context": "Suppose an AI assistant saves a consultant one hour preparing reports for ten clients. Each client then spends six additional minutes checking the work. The consultant’s time sheet shows a saving of 60 minutes. Across the ten clients, the extra checking also takes 60 minutes. The same amount of work has moved from one side of the relationship to the other. Jason uses this hypothetical example to explain why he would measure time on both sides of a handoff and also check whether the reports were right. The six minutes are an assumption, not a measurement of his clients.",
           "bindingIds": [
             "bind.interviewer.attention.question",
             "bind.interviewer.why.attention",
@@ -723,8 +723,8 @@
     },
     "question.credit": {
       "kind": "question",
-      "label": "“After” or “because”?",
-      "status": "Peer comparison",
+      "label": "Did Bearing cause the increase in sales?",
+      "status": "What one seller’s experience can establish",
       "layers": {
         "Source": [
           {
@@ -747,7 +747,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason would ask his colleague what else changed and compare lead volume and closing rates with peers before and after adoption.",
+          "context": "A colleague of Jason’s began using Bearing, a tool for preparing conversations with car buyers. Jason asked the salesperson by text about his monthly quota attainment. The salesperson reported that his monthly sales had risen from about 17 vehicles into the thirties after he began using Bearing. The timing makes Bearing worth investigating. A larger supply of prospective buyers could also raise sales, even if the seller closed the same share of opportunities. Jason would ask the seller what changed and compare the number of leads and the share that became purchases with those of peers before and after adoption. Without that evidence, Jason can describe the sequence but cannot credit the increase to Bearing.",
           "bindingIds": [
             "bind.interviewer.seller.credit",
             "bind.interviewer.credit.study"
@@ -761,7 +761,7 @@
     "idea.alignment": {
       "kind": "idea",
       "label": "Organizational alignment",
-      "status": "Method",
+      "status": "One customer across several departments",
       "layers": {
         "Source": [
           {
@@ -796,7 +796,7 @@
           }
         ],
         "Semantics": {
-          "context": "Sales owns the contract. The people implementing and using the product can tell you whether it delivered the agreed result. Ask each of them what changed and compare their answers with operating records.",
+          "context": "A software vendor can collect an overdue invoice while the customer still cannot use the software. Billing may have done its job. The customer’s problem remains. Jason uses organizational alignment to describe how people in different departments agree on a result for the same customer, identify who can act and bring back evidence that the result happened. In his illustrative account, a site employee can sign in but cannot export a file. A payment confirmation settles a financial question. Only evidence from the site can establish that the employee can complete the export. Sales needs both answers before making a promise about the next rollout.",
           "bindingIds": [
             "bind.interviewer.value.client",
             "bind.interviewer.alignment.essay",
@@ -813,7 +813,7 @@
     "idea.wealth": {
       "kind": "idea",
       "label": "Inheritable wealth",
-      "status": "Proposed mechanism",
+      "status": "How practical judgment travels between coworkers",
       "layers": {
         "Source": [
           {
@@ -836,7 +836,7 @@
           }
         ],
         "Semantics": {
-          "context": "A consultant shares the questions she asks at kickoff. Her colleagues apply them and return the exceptions they found. She can use their verified results to revise the next kickoff.",
+          "context": "Jason calls professional knowledge “inheritable wealth” when someone else can use it, check it and pass back something the original expert did not know. Imagine a consultant who gives a colleague her questions for the first meeting with a property manager. The colleague discovers that one owner requires two approvals before an invoice can be paid. He records the exception and the agreement that proves it. The consultant can now improve her next meeting by asking which owners require a second approval. A fresh team can test whether that change prevents misdirected invoices. The knowledge travels in both directions.",
           "bindingIds": [
             "bind.interviewer.cortex.exchange",
             "bind.interviewer.study.wealth"
@@ -850,7 +850,7 @@
     "idea.withdrawal": {
       "kind": "idea",
       "label": "The thirteenth call",
-      "status": "Open explanation",
+      "status": "Why silence is hard to interpret",
       "layers": {
         "Source": [
           {
@@ -885,7 +885,7 @@
           }
         ],
         "Semantics": {
-          "context": "Silence could mean resolution, a change in review, trust or withdrawal. A workload effect alone cannot establish cognitive fatigue.",
+          "context": "Imagine a customer calling support every month for a year with the same problem. The team answers quickly and closes all twelve tickets. The customer has had to call twelve times. Now the company introduces an AI assistant. In month thirteen, the customer stops calling. Perhaps the underlying problem is gone. Perhaps the customer has found a workaround or given up asking. The call log cannot distinguish those explanations. Jason would look for evidence that the customer completed the original task and ask what effort it took. A quiet phone by itself establishes very little.",
           "bindingIds": [
             "bind.interviewer.attention.withdrawal",
             "bind.interviewer.study.illustration",
@@ -901,7 +901,7 @@
     "idea.fatigue": {
       "kind": "hypothesis",
       "label": "Cognitive fatigue",
-      "status": "Possible explanation",
+      "status": "Why a customer might stop checking",
       "layers": {
         "Source": [
           {
@@ -924,7 +924,7 @@
           }
         ],
         "Semantics": {
-          "context": "Fatigue is one possible explanation for disengagement. The same client might have trusted the work or reviewed a sample. Record changes in checking separately from any inference about their cause.",
+          "context": "Cognitive fatigue is the mental weariness that can make it harder to sustain attention. Jason raises it as one possible explanation for a customer correcting fewer errors during a long software rollout. A property manager may be tired of checking invoices. She may also trust the consultant more, review only a sample, or have received better work. The proposed study would separately record which checks people start or finish and where the invoices actually go. That could reveal a change in behavior under heavier workloads. It would still leave the reason for the change open.",
           "bindingIds": [
             "bind.interviewer.study.limit",
             "bind.interviewer.withdrawal.explanation"
@@ -937,8 +937,8 @@
     },
     "idea.canon": {
       "kind": "idea",
-      "label": "How an error becomes canon",
-      "status": "Hypothetical risk",
+      "label": "How a mistake becomes the rule",
+      "status": "A hypothetical billing error",
       "layers": {
         "Source": [
           {
@@ -979,7 +979,7 @@
           }
         ],
         "Semantics": {
-          "context": "A history of invoices establishes what people did. To establish what the owner intended, return to the agreement in effect on that date.",
+          "context": "An apartment owner requires invoices to go to a specific approver. Suppose a software setting sends them to someone else for six months. A new employee asks who should receive the next invoice. Her colleagues show her the last six months of transactions. Every example agrees, and every example reflects the same bad setting. Jason calls this an error becoming canon. The team has come to treat its repeated behavior as the rule. To recover the actual instruction, someone must reopen the owner’s agreement and any amendment in force on the invoice date.",
           "bindingIds": [
             "bind.interviewer.illustration.canon",
             "bind.interviewer.canon.measure"
@@ -991,7 +991,7 @@
     "tech.hac": {
       "kind": "method",
       "label": "HAC",
-      "status": "Jason’s design",
+      "status": "HELM, Atlas and Cortex",
       "layers": {
         "Source": [
           {
@@ -1002,7 +1002,7 @@
           }
         ],
         "Semantics": {
-          "context": "In HAC, the client and operator agree on the outcome. The operator and agent decide how to measure it. After the agent completes the work, they check the result against the original agreement.",
+          "context": "HAC is Jason’s design for helping different teams make decisions about the same customer. Its name comes from three parts. HELM is the interface people use for reporting, analysis and decisions. Atlas maps responsibilities and decision rights. Cortex connects the work to the records that support it. Suppose a leasing software vendor is waiting for payment and the customer is waiting for a property to go live. Atlas identifies who can correct a billing record and who can authorize an export. Cortex connects the invoice, access request and evidence from the property. HELM shows the account manager what has cleared and what still needs a decision. The customer and vendor agree in advance on what ready means. They can then return to that agreement to check the outcome. This is an example of how the design would work. The account does not establish an improvement in rollout times.",
           "bindingIds": [
             "bind.interviewer.alignment.hac",
             "bind.interviewer.hac.credit",
@@ -1017,8 +1017,8 @@
     },
     "method.unit": {
       "kind": "method",
-      "label": "Operational Unit",
-      "status": "Definition",
+      "label": "An Operational Unit",
+      "status": "Following one decision to its outcome",
       "layers": {
         "Source": [
           {
@@ -1029,7 +1029,7 @@
           }
         ],
         "Semantics": {
-          "context": "An Operational Unit tracks one decision from intent to result. For a first invoice, record the approval rule, the source of that rule, where the invoice went and whether it reached the required approver.",
+          "context": "An Operational Unit is the smallest piece of work Jason can trace from an agreed intention to an observed result. It ties a decision to the evidence used, the action taken and what happened afterward. Take the first invoice for one apartment property. The owner requires a particular approver to receive it on the first attempt. The agreement identifies the right person. The delivery record identifies the first recipient. “Invoice sent” describes a completed task. Comparing the two names tells the team whether the task achieved the agreed result. Without a delivery record, the answer is still open.",
           "bindingIds": [
             "bind.interviewer.hac.unit",
             "bind.interviewer.unit.f3",
@@ -1044,8 +1044,8 @@
     },
     "method.f3": {
       "kind": "method",
-      "label": "F3 · Frame, Features, Finding",
-      "status": "Measurement rule",
+      "label": "F3",
+      "status": "Frame, Features and Finding",
       "layers": {
         "Source": [
           {
@@ -1074,7 +1074,7 @@
           }
         ],
         "Semantics": {
-          "context": "Frame the question for one property and invoice date. Did the first invoice reach the required approver? The two Features come from the agreement in force that day and the delivery record. The Finding is a pass if the names match and a failure if they differ. If either identity is missing, the result stays unverified.",
+          "context": "F3 is Jason’s way of making a conclusion traceable. A Frame defines the question and its boundaries. For one property on a particular date, did the first invoice reach the right approver? Features are the facts needed to answer it. The owner’s agreement names the required approver. The delivery record names the first recipient. Each fact keeps a reference to its source. A Finding is the result of comparing those facts under a stated rule. Matching identities pass the first-delivery check. Different identities fail it. Missing evidence leaves the question unresolved. Even a pass says nothing about whether the invoice was paid.",
           "bindingIds": [
             "bind.interviewer.canon.measure",
             "bind.interviewer.unit.f3",
@@ -1093,8 +1093,8 @@
     },
     "method.repair": {
       "kind": "method",
-      "label": "DAN and DIN · repair or fork",
-      "status": "Decision rule",
+      "label": "Fix the setting or change the rule?",
+      "status": "How Jason distinguishes two kinds of error",
       "layers": {
         "Source": [
           {
@@ -1111,7 +1111,7 @@
           }
         ],
         "Semantics": {
-          "context": "DAN measures the gap between the agreed outcome and the result. DIN proposes a response. If the right approval rule was entered incorrectly, fix the configuration. If the owner requires two approvals and the Frame allows only one, keep the original Frame and define a second case. The decision owner approves the change. Check the next comparable invoice.",
+          "context": "In Jason’s design, the Decision Analytics Network (DAN) compares what was supposed to happen with what actually happened. The Directive Intelligence Network (DIN) uses that evidence to propose a response. The person responsible for the policy decides whether to act. If the owner named one approver and the team entered the wrong name, the team can repair the setting. The rule itself still works. If the owner requires two approvals in sequence and the software can describe only one, changing the name will never solve the problem. Jason calls the alternative a fork. Preserve the original rule for properties that use it, define the additional case, and check the next invoice against the right rule.",
           "bindingIds": [
             "bind.interviewer.f3.repair",
             "bind.interviewer.repair.next"
@@ -1127,8 +1127,8 @@
     },
     "method.learning": {
       "kind": "method",
-      "label": "The next comparable invoice",
-      "status": "Follow-up",
+      "label": "Did the correction last?",
+      "status": "The next comparable invoice",
       "layers": {
         "Source": [
           {
@@ -1145,7 +1145,7 @@
           }
         ],
         "Semantics": {
-          "context": "Rerouting fixes the invoice in front of you. On the next comparable invoice, check whether the right person received it on the first attempt.",
+          "context": "A consultant notices that the first invoice went to the wrong approver and forwards it to the right person. That rescues the payment in front of her. The original routing error may still be there. The next invoice governed by the same approval rule provides a test. Does it go to the right person on the first attempt, without the consultant stepping in? Jason uses that distinction to separate a successful rescue from evidence that the process improved. A later change in the owner’s agreement would call for a new comparison.",
           "bindingIds": [
             "bind.interviewer.repair.next",
             "bind.interviewer.learning.cortex",
@@ -1160,7 +1160,7 @@
     "tech.cortex": {
       "kind": "technology",
       "label": "Cortex",
-      "status": "Design and purpose",
+      "status": "A customer-owned record of work and evidence",
       "layers": {
         "Source": [
           {
@@ -1171,7 +1171,7 @@
           }
         ],
         "Semantics": {
-          "context": "A regional director can compare the first invoices across properties and trace each result to the owner’s agreement. Two properties can follow different approval routes and both pass. If a clause changes, Cortex links it to the decisions that need another look.",
+          "context": "Cortex is the shared record Jason designed so people can trace a decision back to the evidence behind it. It connects subjects such as a property, an agreement and an invoice, and preserves which records supported a conclusion at the time. A regional director sees that two properties sent invoices to different people. Both can be correct. The director can follow each result back to the approval clause that applied to that property on the day the invoice was sent. The same idea serves several purposes. Sales Cortex connects customer commitments to a seller’s next decision. This Application Cortex connects Jason’s claims to the passages a fellowship reviewer can inspect.",
           "bindingIds": [
             "bind.interviewer.learning.cortex",
             "bind.interviewer.f3.cortex",
@@ -1188,7 +1188,7 @@
     "tech.aperture": {
       "kind": "technology",
       "label": "Aperture",
-      "status": "Directed development",
+      "status": "Portfolio analysis for apartment owners and managers",
       "layers": {
         "Source": [
           {
@@ -1205,7 +1205,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason designed the sales application and directed the agents that built it. A buyer can explain what was measured at one community, what was modeled for another and which assumptions matter.",
+          "context": "Aperture helps an apartment operator decide where to invest in virtual tours of individual rental units. Jason built Aperture with AI agents at Peek. He started with his own Excel analysis, defined how property records should be matched and decided how the tool should distinguish observed results from projections. He directed the agents that implemented those requirements. A seller and buyer can start with a property that already offers tours, check which apartments have been scanned and see how long units sat vacant. A property with no recorded activity and one with missing data call for different decisions. The buyer can then ask what faster leasing might be worth at another property. The walkthrough shows how the buyer can change prices and compare budgets before taking a recommendation to an owner. The figures illustrate scenarios. Projected income is not a record of income received.",
           "bindingIds": [
             "bind.interviewer.aperture.project",
             "bind.interviewer.aperture.letter",
@@ -1225,7 +1225,7 @@
     "tech.bearing": {
       "kind": "technology",
       "label": "MyBearing & Compass",
-      "status": "Vehicle selection",
+      "status": "Helping a car buyer compare options",
       "layers": {
         "Source": [
           {
@@ -1242,7 +1242,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason built MyBearing to help buyers estimate their equity and narrow their choices before visiting the dealership. He designed Compass as a companion app for the sales floor. A rep can use a tablet to show a buyer exactly which features change from one trim to another.",
+          "context": "Jason built MyBearing, called Bearing in his application, to help a car buyer and a salesperson start with the same financial picture. A buyer trading in a vehicle needs to know what may remain after the outstanding loan is paid off. In the customer experience called MyBearing, the buyer can confirm mileage and condition, consider the next vehicle and share a report with the salesperson. Bearing compares the estimated market value of the current vehicle with the amount needed to pay off the loan or buy out the lease. The difference is estimated equity. A negative figure means the payoff is higher than the vehicle’s estimated value. The salesperson can review the buyer’s answers and an equity estimate before calling. Instead of opening with a generic offer, the seller can ask which features matter enough to change the buyer’s monthly payment. Jason designed Compass and directed its development as a separate guide for comparing vehicles on the dealership floor. It helps the seller explain differences among model years and equipment packages. The salesperson reported his monthly results directly to Jason by text. His experience concerned Bearing. Compass served a different purpose on the sales floor.",
           "bindingIds": [
             "bind.interviewer.tech.bearing",
             "bind.interviewer.seller.sequence"
@@ -1277,8 +1277,8 @@
     },
     "case.seller": {
       "kind": "experience",
-      "label": "One colleague’s monthly vehicle sales",
-      "status": "Monthly vehicle sales",
+      "label": "One seller’s monthly vehicle sales",
+      "status": "An observation from the automotive industry",
       "layers": {
         "Source": [
           {
@@ -1295,7 +1295,7 @@
           }
         ],
         "Semantics": {
-          "context": "After a colleague started using Bearing, his monthly sales rose from 15–25 cars to 30–40. What else changed during that period?",
+          "context": "Jason gave a colleague who had helped train him a personal version of Bearing, the tool he built to help car buyers estimate their equity. Jason asked him by text about his monthly quota attainment. The salesperson reported an earlier average of about 17 vehicles per month and subsequent monthly sales in the thirties. The results the seller reported for the period around August through October 2026 included monthly totals of 33 and 37 vehicles. These figures describe vehicles sold, not a percentage of quota. The account leaves open how many prospective buyers the seller met, the share who bought a car, how seasonal demand changed and what happened to comparable sellers. A before-and-after account from one person makes the tool worth studying. It cannot establish that Bearing caused the change.",
           "bindingIds": [
             "bind.interviewer.seller.sequence",
             "bind.interviewer.seller.credit",
@@ -1310,7 +1310,7 @@
     "tech.sales-cortex": {
       "kind": "technology",
       "label": "Sales Cortex",
-      "status": "Directed development",
+      "status": "How a seller decides what needs attention",
       "layers": {
         "Source": [
           {
@@ -1321,7 +1321,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason designed Sales Cortex and directed its development. Sellers can use deal history and customer commitments to prioritize follow-up and review forecasts.",
+          "context": "Jason designed Sales Cortex and directed its development to help a seller decide whom to call, what the customer had committed to and how much confidence to place in a forecast. Two opportunities could share the same “Executive Validation” stage in HubSpot, the team’s customer relationship management system (CRM). One buyer had discussed pricing. The other wanted to proceed and needed approval. The first conversation called for finding out whether the proposal was worth buying. The second called for identifying the approver and what that person needed. Jason and his collaborators built the Sales Activity Tracker (SAT) as a working database for AI-assisted sales work. They could keep activity, deal history, customer commitments, next steps and references to the conversations behind them. The team could revisit the deciding exchange when a forecast changed. In the team’s forecast, the first opportunity belonged in Pricing and the second in Approval. A seller could point to the exchange behind each judgment, what would move the deal forward and when the evidence was last checked. Consider a separate example. “I sent the proposal” records something the seller did. “The buyer agreed to take it to the investment committee on Tuesday” gives the seller a reason to call on Wednesday. The two statements support different judgments about the deal. The team selected different information from that working record for HubSpot, LinkedIn outreach through HeyReach, email campaigns through Instantly and portfolio analysis in Aperture. The CRM stage alone could not tell the seller which conversation to have next.",
           "bindingIds": [
             "bind.interviewer.tech.sales",
             "bind.interviewer.aoe.sales-cortex"
@@ -1333,7 +1333,7 @@
     "tech.helm": {
       "kind": "technology",
       "label": "HELM",
-      "status": "Design",
+      "status": "Reporting, analytics and decisions",
       "layers": {
         "Source": [
           {
@@ -1344,7 +1344,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason designed HELM so managers could trace a measure to its source, identify who owns the decision and see who acts next.",
+          "context": "HELM is the reporting and decision interface Jason designed for managers. Together with the organizational map called Atlas and the evidence record called Cortex, it forms a system he calls HAC. Suppose a report says a group of apartment properties is ready for rollout. A manager needs to know which properties were counted, what qualified each one as ready and who can resolve an exception. In Jason’s design, HELM shows the measure and the outstanding decision. Atlas identifies the people responsible. Cortex supplies the supporting records. The manager can distinguish a property where someone signed in from one where staff actually completed the work.",
           "bindingIds": [
             "bind.interviewer.tech.helm"
           ],
@@ -1354,8 +1354,8 @@
     },
     "method.evaluation": {
       "kind": "method",
-      "label": "AI agent evaluation",
-      "status": "Directed by Jason",
+      "label": "Checking an AI agent’s decision",
+      "status": "Two blind comparisons directed by Jason",
       "layers": {
         "Source": [
           {
@@ -1372,7 +1372,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason directed two blind comparisons. Reviewers assessed the answers without knowing which method produced them. One agent cited the right source but missed the instruction to choose the less expensive option when outcomes were equal.",
+          "context": "Jason directed two small comparisons to find out whether giving an AI reader a guide to the source material would improve its answers. Each exercise used a new pair of AI readers, six questions and passages from twelve originals. A separate AI evaluator received coded answers without being told which reading method produced them. There were 18 factual requirements. The evaluator scored the supporting evidence separately. In the first exercise, the reader using the sources directly earned 15 of 18 factual points. The reader with a navigation guide earned 13. Both fell short of the 16-point minimum. In the second exercise, the direct reader earned 10 of 18. A reader using a guide organized by task earned 17, but omitted a relationship between two tools and exceeded the answer length limit twice. In the first exercise both readers reached the same text limit, and both received incomplete excerpts. In the second, they retrieved different amounts of material. Each comparison used only one pair, and the second revisited familiar topics. These results cannot establish how much a guide would help on new questions. One answer in the first exercise shows why a citation check can miss a decision error. The guided reader had received the rule in full and cited the passage that contained it. If the simpler memo worked just as well and cost less, the author would choose it. The answer discussed costs and benefits but left out that decision. A reviewer who checked only the citation could have accepted the answer. Checking the decision against the rule revealed the error. The example illustrates a failure mode. It supplies no estimate of how often it occurs.",
           "bindingIds": [
             "bind.interviewer.method.independent",
             "bind.interviewer.tech.evaluation",
@@ -1384,8 +1384,8 @@
     },
     "skill.python": {
       "kind": "experience",
-      "label": "Python",
-      "status": "Learning Python",
+      "label": "Learning Python",
+      "status": "From directing a build to reading the code",
       "layers": {
         "Source": [
           {
@@ -1402,7 +1402,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason started a Python course to learn the language from the ground up and explain the code line by line.",
+          "context": "Jason could explain the formulas in his Excel analysis to a client. After directing the development of Aperture, he wanted to be able to read, change and verify the code with the same confidence. He is learning Python with AI as a tutor and types every line of practice code himself. His first 30 days are focused on the language’s syntax, vocabulary and basic programming concepts. He can write simple expressions, assign and change variables, perform calculations, inspect the current values in a program, interpret errors and write checks that return true or false. He is still developing consistency in turning an analytical question into working code. For more complex implementation, statistical programming and independent technical review, he relies on AI or technical collaborators. Jason can specify the rule a program must follow and test the result against the business requirement. Writing and debugging the underlying code independently is a separate skill he is developing. He is working toward independent fluency through daily practice.",
           "bindingIds": [
             "bind.interviewer.tech.python"
           ],
@@ -1412,8 +1412,8 @@
     },
     "case.portfolio": {
       "kind": "illustration",
-      "label": "Two corrections, two outcomes",
-      "status": "Hypothetical",
+      "label": "Two corrections, two different outcomes",
+      "status": "A hypothetical comparison of invoice routing",
       "layers": {
         "Source": [
           {
@@ -1460,7 +1460,7 @@
           }
         ],
         "Semantics": {
-          "context": "In this example each property has one rule. Every reported error is fixed before activation, and nothing else changes. Clients correct two rules per 100 properties in both portfolios. A started with two errors and B with ten. The first invoices go to the wrong person at zero properties in A and eight in B.",
+          "context": "Imagine that in the last rollout a client corrected ten invoice rules for every hundred properties. In the next rollout the client corrects only two. That is an 80% drop in corrections. Did the preparation improve? Consider two possible explanations for the new report. Each portfolio has 100 properties and one rule per property naming the person who should receive its first invoice. In each example, the client corrects two mistakes before the system goes live. In the first portfolio, the consultant proposed two wrong rules. The client found both. All 100 first invoices reach the right person. In the second portfolio, the consultant proposed ten wrong rules. The client found two, leaving eight invoices headed to the wrong people. The correction count is identical. To tell the difference between better preparation and errors that escaped review, Jason would check the first delivery at every property.",
           "bindingIds": [
             "bind.interviewer.study.illustration",
             "bind.interviewer.illustration.canon",
@@ -1474,8 +1474,8 @@
     },
     "study.portfolio": {
       "kind": "proposed_study",
-      "label": "What would persuade me?",
-      "status": "Unrun study",
+      "label": "Would links to original records change a decision?",
+      "status": "Proposed study of invoice approvals",
       "layers": {
         "Source": [
           {
@@ -1516,7 +1516,7 @@
           }
         ],
         "Semantics": {
-          "context": "Randomly assign consultant–colleague pairs to four groups. All get the same records. Group one uses the records alone. Group two adds an AI agent. Group three gets the agent and a reviewed memo. Group four gets the same agent and memo with links to dated sources. Randomly give half the pairs in each group additional routine files.",
+          "context": "Jason proposes asking an implementation consultant and a colleague to prepare a fictional group of apartment properties for a new billing system. Their job is to determine which invoice rules to use, which to change and when to consult the owner. Each pair would have equal time and access to help. The same difficult cases would appear in every assignment without being marked. Pairs would be assigned at random to four conditions. One would have the original records alone. A second would also have an AI assistant. A third would get the assistant and a reviewed memo. A fourth would get that same memo with links from each conclusion to its dated source. Comparing the last two groups would isolate the value of the links. Half the pairs in each group would also receive extra routine files, allowing a comparison under time pressure. This is a proposed experiment. No results have been collected.",
           "bindingIds": [
             "bind.interviewer.credit.study",
             "bind.interviewer.study.design",
@@ -1530,8 +1530,8 @@
     },
     "study.measure": {
       "kind": "measurement",
-      "label": "How many decisions meet the standard?",
-      "status": "Proposed measure",
+      "label": "What counts as a correct decision?",
+      "status": "Scoring the proposed invoice study",
       "layers": {
         "Source": [
           {
@@ -1566,7 +1566,7 @@
           }
         ],
         "Semantics": {
-          "context": "For each pair, divide the number of critical cases decided correctly and on time without asking for information already on file by all critical cases assigned. Count necessary referrals as correct. Include unfinished cases in the denominator.",
+          "context": "In Jason’s proposed billing study, reviewers would decide in advance which action each difficult case requires. One property might have a valid exception in its contract. Another might require the owner to make a new decision. Each pair would earn one score. Reviewers would count the critical cases the pair decided correctly by the deadline without asking the client for information already on file. They would divide that count by all critical cases assigned to the pair. A necessary referral to an owner counts as correct. An unfinished case stays in the total. A pair could otherwise improve its apparent performance by leaving the hardest decisions untouched.",
           "bindingIds": [
             "bind.interviewer.study.measure",
             "bind.interviewer.study.validation",
@@ -1581,8 +1581,8 @@
     },
     "study.contrast": {
       "kind": "measurement",
-      "label": "Do links help more under heavier workloads?",
-      "status": "Primary test",
+      "label": "Do source links help more under pressure?",
+      "status": "The main comparison in the proposed study",
       "layers": {
         "Source": [
           {
@@ -1617,7 +1617,7 @@
           }
         ],
         "Semantics": {
-          "context": "For each workload, subtract the plain-memo group’s mean pair score from the linked-memo group’s mean pair score. Compare that difference under heavier and ordinary workloads. Estimate uncertainty at the pair level. Record separately whether each colleague skipped, started or completed the source check.",
+          "context": "Imagine two pairs of coworkers reviewing invoice rules. Each pair has the same original records, an AI assistant and an identical memo. One pair can follow a link from each conclusion directly to the dated record behind it. The other pair must locate that record without the link. For each workload, Jason would calculate the average pair score for the linked memo and subtract the average for the plain memo. Each pair’s score is the share of all assigned critical cases it decides correctly and on time without asking the client for information already available. He would compare these two differences across workloads. For example, if links helped by two percentage points under ordinary workloads and by seven under heavier workloads, the difference would be five points. Those numbers illustrate the calculation. The study has not been run. Each consultant–colleague pair is one unit of analysis. Several decisions by the same pair are related. Recording which checks people began and completed could help explain the result, although it could not establish fatigue on its own.",
           "bindingIds": [
             "bind.interviewer.study.contrast",
             "bind.interviewer.study.limit",
@@ -1632,7 +1632,7 @@
     "study.decision": {
       "kind": "decision",
       "label": "When would the plain memo win?",
-      "status": "Proposed decision",
+      "status": "A decision rule for a proposed study",
       "layers": {
         "Source": [
           {
@@ -1649,7 +1649,7 @@
           }
         ],
         "Semantics": {
-          "context": "Set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo meets both for less, use it. Include labor, upkeep and agent costs.",
+          "context": "In Jason’s proposed experiment, a plain memo and a memo with links contain the same advice about invoice approvals. The linked version takes work to maintain. How much would it need to improve decisions to justify that work? Before the study, Jason would set a minimum improvement worth paying for and a maximum acceptable number of missed exceptions. He would count staff time, client checking, maintenance and the cost of the AI assistant. If the plain memo met both requirements at lower cost, he would choose it. The rule specifies what could change his mind before he sees any results.",
           "bindingIds": [
             "bind.interviewer.study.decision"
           ],
@@ -1659,8 +1659,8 @@
     },
     "study.return": {
       "kind": "proposed_study",
-      "label": "What changes at kickoff?",
-      "status": "Proposed follow-up",
+      "label": "What changes at the next kickoff?",
+      "status": "A proposed test with new teams",
       "layers": {
         "Source": [
           {
@@ -1683,7 +1683,7 @@
           }
         ],
         "Semantics": {
-          "context": "The consultant uses her colleagues’ verified results to propose a change at kickoff. Randomly assign new teams on fresh portfolios to the proposal or current practice. Compare correct first deliveries and repeat requests for information already on file.",
+          "context": "A kickoff is the first working meeting of a software rollout. A consultant may have a checklist that works well until another team encounters an owner with a different approval requirement. Jason proposes giving the consultant verified results from colleagues who used her approach. She would decide what to change. New teams working on fresh fictional portfolios would then be assigned either the revised approach or the current one. Two observations would matter. Did more first invoices reach the right person on the first try? Did fewer clients have to explain an exception they had already documented?",
           "bindingIds": [
             "bind.interviewer.study.return",
             "bind.interviewer.study.wealth",
@@ -1697,8 +1697,8 @@
     },
     "case.peek": {
       "kind": "experience",
-      "label": "Peek · National adoption and expansion",
-      "status": "National Account Executive",
+      "label": "From a sales meeting to an ownership decision",
+      "status": "National accounts in apartment technology",
       "layers": {
         "Source": [
           {
@@ -1739,7 +1739,7 @@
           }
         ],
         "Semantics": {
-          "context": "At 11 in-person Lunch & Learns, Jason met just over 300 people. Each attendee became an individual sales opportunity. Jason built a national pipeline from those opportunities in 90 days.",
+          "context": "When Jason took over a national account, more than a year had passed without contact. He describes a relationship with no adoption and no prior meetings by video or in person. He reports that briefs representing $857,000 in potential business were later sent to property owners for budget consideration. That was just over 10% of the roughly $8 million in opportunities the team initially opened, measured by value. Jason met regional marketing managers through 11 in-person Lunch & Learn sessions. His résumé reports just over 300 attendees. Each manager represented a distinct portfolio of apartment properties. Jason opened one deal covering that person’s entire portfolio. In his example, 17 attendees generated 17 portfolio deals, with no properties counted twice. Jason’s résumé describes a national pipeline built over 90 days. After excluding the region with little customer follow-up, he actively pursued $6.33 million. The $857,000 was part of that amount. When the team moved the relevant properties and contacts into separate deals, it reduced the original deal values by the same amount. The Sales Activity Tracker preserved that distinction. For regional marketing managers, Jason used Aperture to show how virtual tours of individual apartments might shorten the time a unit spent on the market. Marketing managers then introduced him to regional property managers. Their question was financial. How much net operating income, the income left after operating expenses, might a property recover if apartments leased sooner? Jason estimates that he sent about 375 briefs. He reports well over 100 commitments from regional marketing managers to take a brief to ownership and seek 2027 funding to replace the incumbent. A commitment to present a proposal, sending it to an owner and securing a purchase are three distinct steps. Separate campaigns for asset managers and regional property managers used personalized portfolio pages. Jason used Aperture’s Storyboard in business reviews with existing site contacts and created separate materials for onboarding and automatic tour scheduling.",
           "bindingIds": [
             "bind.interviewer.career.peek"
           ],
@@ -1749,8 +1749,8 @@
     },
     "case.stealth": {
       "kind": "experience",
-      "label": "Stealth Monitoring and ECAM · Atlantic Region contract",
-      "status": "Team win at Stealth",
+      "label": "One contract for an entire region",
+      "status": "Stealth Monitoring and ECAM",
       "layers": {
         "Source": [
           {
@@ -1809,7 +1809,7 @@
           }
         ],
         "Semantics": {
-          "context": "Stealth displaced the incumbent across the entire region in one contract. Jason built the five-year investment case in the buyer’s approval format, mapped installation requirements for integrators, created a form for operator responses and escalations by priority, helped design gate procedures and trained client teams in StealthConnect. He continued managing national accounts through the acquisition.",
+          "context": "Jason reports that his team at Stealth Monitoring replaced the incumbent video monitoring provider across a logistics customer’s Atlantic Region fulfillment centers under one contract. The buyer’s sponsor had to explain the investment internally. Jason built a five-year model using the buyer’s calculations and approval format. The people installing the system needed a different kind of detail, so he mapped the components and cable runs in an Excel template. He also helped define gate procedures, built a form for prioritizing responses and trained client teams in StealthConnect, where they managed instructions for the people monitoring each site. He continued managing national accounts at ECAM after the acquisition.",
           "bindingIds": [
             "bind.interviewer.career.stealth"
           ],
@@ -1819,8 +1819,8 @@
     },
     "case.realpage-deal": {
       "kind": "experience",
-      "label": "RealPage · 2014 Deal of the Year",
-      "status": "Joint win",
+      "label": "RealPage’s 2014 Deal of the Year",
+      "status": "A joint sale and a property-by-property rollout",
       "layers": {
         "Source": [
           {
@@ -1861,7 +1861,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason and the East Coast vice president of sales closed two related agreements covering hundreds of affordable housing properties. Jason assessed each property’s requirements, designed its technology mix and checked the rollout with the client’s and RealPage’s program managers.",
+          "context": "Jason’s résumé describes two agreements that he and RealPage’s East Coast vice president of sales closed together. The agreements covered hundreds of affordable housing properties. The résumé identifies that work as a 2014 Deal of the Year. One commercial agreement could cover many properties without every property needing the same technology. Jason assessed requirements at each site and designed its mix of products. During rollout, he worked with program managers on both sides to check delivery against those requirements. The award recognizes the sale. The implementation checks addressed a different question about what each property actually received.",
           "bindingIds": [
             "bind.interviewer.career.realpage-deal"
           ],
@@ -1907,7 +1907,7 @@
           }
         ],
         "Semantics": {
-          "context": "An illustrative national multifamily account asks when shared evidence changes decisions. The paper includes the Operational Unit and author and AI collaborator attribution.",
+          "context": "Jason Hearne repeatedly saw billing and support problems put sales at risk. In some cases, billing errors restricted staff access to software they needed to run an apartment property. The property manager asked the corporate office to intervene. The issue worked its way back to Jason, who was responsible for the account. A delinquency notice at a single property could change a much larger conversation about expansion. Jason drew on incidents he handled firsthand to build the composite account in this paper. In the case, a bill is overdue and an employee at one property can sign in but cannot export a file needed for the rollout. The people selling the expansion, collecting the payment and trying to complete the installation each see a different problem. The question is what the teams could establish before a required collections notice went out. The operating problems come from Jason’s direct experience. The paper uses illustrative quantities and fictional records to show how the parties could investigate an individual case. The paper includes an exchange with an AI collaborator and proposes a comparison using fictional accounts. Jason has not run that experiment.",
           "bindingIds": [
             "bind.interviewer.alignment.authorship",
             "bind.interviewer.alignment.case",
@@ -1932,8 +1932,8 @@
     },
     "case.account-recovery": {
       "kind": "case",
-      "label": "The Account Recovery",
-      "status": "Fictional worked example",
+      "label": "When has a customer account recovered?",
+      "status": "An illustrative leasing software rollout",
       "layers": {
         "Source": [
           {
@@ -1950,7 +1950,7 @@
           }
         ],
         "Semantics": {
-          "context": "Independently owned records can distinguish the payment problem from the access problem. Recovery requires financial resolution, verified use and compliance with critical constraints.",
+          "context": "In Jason’s worked example, a leasing software vendor is waiting for payment while a property employee cannot export a file needed for rollout. The customer’s new payment system rejects the vendor identifier. Separately, no one holds the role needed to approve the export. Each problem has a different owner. The finance teams can reconcile the payment record. An authorized administrator can assign the approval role. The employee must still verify that the export works. Jason proposes three conditions for calling the account recovered. Financial obligations must be settled or disputes handled by someone authorized to decide them. Staff at the agreed sites must demonstrate actual use. The teams must respect permissions and other critical constraints. Missing evidence keeps the conclusion open.",
           "bindingIds": [
             "bind.interviewer.alignment.case"
           ],
@@ -1962,8 +1962,8 @@
     },
     "study.organizational-alignment": {
       "kind": "study",
-      "label": "Would They Have Known on Day 59?",
-      "status": "Unrun study",
+      "label": "What could a team know by day 59?",
+      "status": "A proposed experiment in account management",
       "layers": {
         "Source": [
           {
@@ -1992,7 +1992,7 @@
           }
         ],
         "Semantics": {
-          "context": "Randomize whole teams to ordinary reporting or ordinary reporting plus a shared account view and feedback. Keep the required day-60 escalation in both conditions.",
+          "context": "In Jason’s fictional study, the leasing vendor’s policy requires a collections notice when an invoice is 60 days overdue, with a copy to its legal team. In Jason’s proposed study, the notice goes out in every case. What could the account team establish the day before? Teams would handle fictional accounts using the same underlying records, permissions, staffing and time. Both groups could use ordinary department reports, escalate a concern and call a review. One group would also receive a shared account view and feedback about how each team’s evidence affects the decisions of others. Independent reviewers would score the response recorded at the end of day 59. Did the team distinguish a disputed bill from a payment-system error, assign the right owner and identify the next check? The study would evaluate the shared view and feedback together. It has not been run.",
           "bindingIds": [
             "bind.interviewer.alignment.decision-study",
             "bind.interviewer.alignment.transfer"
@@ -2005,8 +2005,8 @@
     },
     "study.correction-transfer": {
       "kind": "study",
-      "label": "Will the Correction Travel?",
-      "status": "Proposed secondary outcome",
+      "label": "Can a new colleague apply what the team learned?",
+      "status": "A second test in the proposed account study",
       "layers": {
         "Source": [
           {
@@ -2029,7 +2029,7 @@
           }
         ],
         "Semantics": {
-          "context": "A matched, unfamiliar personnel change tests whether the next role can obtain verification without expert rescue. The team-level result is reported separately.",
+          "context": "In the first fictional case, a property employee cannot export data because no one holds the role needed to approve access. A specialist could step in and get the site moving again. That would leave open whether the next person could solve a similar problem. In the follow-up, the approver is already in place. The incoming employee never received the permission to export. Assigning another approver would leave the problem untouched. Jason would ask whether the person receiving the work could find the current evidence, identify the right owner, take the appropriate action or refer it to that owner, and verify the result without an expert taking over. That result would be scored separately from the earlier decision about collections.",
           "bindingIds": [
             "bind.interviewer.alignment.transfer"
           ],
@@ -2077,7 +2077,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason built Assembly of Elders to bring different ways of thinking to the same decision. The person asking the question supplies the scenario and source material, then chooses a model and how much reasoning effort to use.",
+          "context": "Jason built Assembly of Elders as a decision tool. Seven AI roles examine the same question from different perspectives. The person consulting the council retains the decision. The rate discussion is illustrative.",
           "bindingIds": [
             "bind.interviewer.aoe.sales-cortex",
             "bind.interviewer.aoe.evaluation"
@@ -2133,7 +2133,8 @@
           "anchor": "Enterprise Technology Sales and Applied AI · For 20 years, I’ve helped clients decide which technologies to buy, put them to work and measure what changed."
         }
       ],
-      "scope": "Career"
+      "scope": "Career",
+      "explanation": "Jason Hearne’s résumé traces twenty years of helping customers choose, implement and evaluate enterprise technology."
     },
     {
       "id": "bind.interviewer.letter",
@@ -2156,7 +2157,8 @@
           "anchor": "I want to help your team design and conduct studies, interview the people doing the work, test what we hear against operating records and publish what we learn, particularly when it surprises us."
         }
       ],
-      "scope": "Motivation"
+      "scope": "Motivation",
+      "explanation": "Jason Hearne’s cover letter explains why he is applying for the Anthropic Institute’s Economics Fellowship to study what productivity gains AI can account for and who benefits."
     },
     {
       "id": "bind.interviewer.why",
@@ -2179,7 +2181,8 @@
           "anchor": "**As an Economics Fellow at the Anthropic Institute, I’d like to make that second call.**"
         }
       ],
-      "scope": "Motivation"
+      "scope": "Motivation",
+      "explanation": "In “Why Anthropic?” Jason Hearne says he wants to work with researchers willing to publish findings that complicate the case for buying AI."
     },
     {
       "id": "bind.interviewer.essay",
@@ -2202,7 +2205,8 @@
           "anchor": "I haven’t run this study. A workload effect alone couldn’t establish cognitive fatigue. I’d set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo met both for less, I’d use it."
         }
       ],
-      "scope": "Proposal"
+      "scope": "Proposal",
+      "explanation": "Jason Hearne’s “What Are We Scaling?” proposes studying whether teams can serve more clients without making each client do more checking."
     },
     {
       "id": "bind.interviewer.realpage.credit",
@@ -2225,7 +2229,8 @@
           "anchor": "Platform Performance Review · Co-developed a review with Client Care comparing what operators purchased, configured and used. When a fee went uncollected, we asked whether the operator had waived it deliberately. Sometimes the best recommendation required no new purchase. The small and midsize business division adopted the review."
         }
       ],
-      "scope": "Joint credit"
+      "scope": "Joint credit",
+      "explanation": "Jason Hearne and a colleague in RealPage’s Client Care team developed the Platform Performance Review to compare what property managers bought, configured and used."
     },
     {
       "id": "bind.interviewer.realpage.career",
@@ -2242,7 +2247,8 @@
           "anchor": "Platform Performance Review · Co-developed a review with Client Care comparing what operators purchased, configured and used. When a fee went uncollected, we asked whether the operator had waived it deliberately. Sometimes the best recommendation required no new purchase. The small and midsize business division adopted the review."
         }
       ],
-      "scope": "Sales practice"
+      "scope": "Sales practice",
+      "explanation": "Jason Hearne’s résumé records the adoption of the Platform Performance Review by RealPage’s small and midsize business division."
     },
     {
       "id": "bind.interviewer.realpage.letter",
@@ -2271,7 +2277,8 @@
           "anchor": "Sometimes the only thing that needed adjusting was my understanding of their business. Our small and midsize business division adopted the review."
         }
       ],
-      "scope": "Joint credit"
+      "scope": "Joint credit",
+      "explanation": "Jason Hearne’s cover letter describes how he and a RealPage Client Care colleague developed a review of what property managers purchased, configured and used."
     },
     {
       "id": "bind.interviewer.method.sales",
@@ -2306,7 +2313,8 @@
           "anchor": "Sometimes the only thing that needed adjusting was my understanding of their business. Our small and midsize business division adopted the review."
         }
       ],
-      "scope": "Practice"
+      "scope": "Practice",
+      "explanation": "RealPage’s Platform Performance Review illustrates why Jason Hearne checked what the client intended and what existing software could do before recommending a purchase."
     },
     {
       "id": "bind.interviewer.sales.value",
@@ -2335,7 +2343,8 @@
           "anchor": "I had to listen and earn their trust. I’ve found that the ideal time to ask one more question is the moment I’m reasonably certain I understand the problem."
         }
       ],
-      "scope": "Practice"
+      "scope": "Practice",
+      "explanation": "Jason Hearne’s sales practice asked whether a software purchase helped the customer do the intended work, a question his own sales figures could leave open."
     },
     {
       "id": "bind.interviewer.value.letter",
@@ -2364,7 +2373,8 @@
           "anchor": "The person who authorized a software purchase, the person who implemented it and the person who uses it every day may have three entirely different opinions of its value."
         }
       ],
-      "scope": "Value"
+      "scope": "Value",
+      "explanation": "Jason Hearne’s cover letter asks what a technology sale was worth to the people who bought it."
     },
     {
       "id": "bind.interviewer.value.why",
@@ -2399,7 +2409,8 @@
           "anchor": "What were they worth to my clients? Did they realize the value we’d projected together?"
         }
       ],
-      "scope": "Client’s perspective"
+      "scope": "Client’s perspective",
+      "explanation": "“Why Anthropic?” extends the question of who benefits from a software purchase to AI-assisted work by asking how much checking the client has to do."
     },
     {
       "id": "bind.interviewer.value.client",
@@ -2434,7 +2445,8 @@
           "anchor": "I’ve spent twenty years in technology sales and consulting. My name was on the number. The individual responsible for retaining a client’s business may very well have been the one who answered the phone."
         }
       ],
-      "scope": "Across roles"
+      "scope": "Across roles",
+      "explanation": "To see who benefited from a sale, Jason Hearne follows one customer’s intended result from the executive who bought the software to the people who installed and used it."
     },
     {
       "id": "bind.interviewer.value.check",
@@ -2463,7 +2475,8 @@
           "anchor": "The first time I ask my client how they intend to run their business, I’m consulting. When I ask them to reconcile my work to the answer they’ve already given me, I’ve put them to work."
         }
       ],
-      "scope": "Intent"
+      "scope": "Intent",
+      "explanation": "The RealPage review distinguishes a question an owner must answer, such as whether a fee was deliberately waived, from a configuration check the preparer can do."
     },
     {
       "id": "bind.interviewer.omission.account",
@@ -2492,7 +2505,8 @@
           "anchor": "My client very graciously pointed out that I’d accounted for only half of their communities."
         }
       ],
-      "scope": "Responsibility"
+      "scope": "Responsibility",
+      "explanation": "Jason sent the list after Claude assured him it was complete. The client told Jason that it covered only half the apartment communities."
     },
     {
       "id": "bind.interviewer.omission.why",
@@ -2521,7 +2535,8 @@
           "anchor": "Claude assured me the list was complete. I believed it. I sent it."
         }
       ],
-      "scope": "Workbook review"
+      "scope": "Workbook review",
+      "explanation": "“Why Anthropic?” recounts how Jason Hearne sent a client a list of apartment communities prepared with Claude and the client found that half were missing."
     },
     {
       "id": "bind.interviewer.omission.coverage",
@@ -2562,7 +2577,8 @@
           "anchor": "After all, I could have verified every community on that list and still sent my client half a list."
         }
       ],
-      "scope": "Coverage"
+      "scope": "Coverage",
+      "explanation": "After a client found missing apartment communities in a workbook report, Jason Hearne and Claude developed Dragnet to map where entries can appear and check the source for omissions."
     },
     {
       "id": "bind.interviewer.omission.check",
@@ -2591,7 +2607,8 @@
           "anchor": "Then you could have called my client and asked, “How much time did Jason’s mistake cost you?”"
         }
       ],
-      "scope": "Client labor"
+      "scope": "Client labor",
+      "explanation": "The missing-community incident shows that the client had to discover an omission the preparer could have checked in the workbook, though the account records no checking time."
     },
     {
       "id": "bind.interviewer.method.independent",
@@ -2620,7 +2637,8 @@
           "anchor": "I decide which tasks to automate and where human judgment is essential. I translate business rules into software requirements and acceptance tests, direct AI agents to build individual components and assign independent agents to verify the results against source records."
         }
       ],
-      "scope": "Distinct purposes"
+      "scope": "Distinct purposes",
+      "explanation": "Dragnet uses an independent return to the original records to look for omissions, while Jason Hearne’s blind agent evaluations used independent scoring to compare answers and check decisions against the source."
     },
     {
       "id": "bind.interviewer.attention.question",
@@ -2673,7 +2691,8 @@
           "anchor": "We haven’t."
         }
       ],
-      "scope": "Research"
+      "scope": "Research",
+      "explanation": "Jason Hearne asks whose time AI saves when a preparer spends less time producing a report and the recipient spends more time checking it."
     },
     {
       "id": "bind.interviewer.why.attention",
@@ -2732,7 +2751,8 @@
           "anchor": "We haven’t."
         }
       ],
-      "scope": "Research"
+      "scope": "Research",
+      "explanation": "“Why Anthropic?” uses a hypothetical hour saved by a consultant and an hour of extra checking across ten clients to ask whose time AI actually saves."
     },
     {
       "id": "bind.interviewer.attention.validation",
@@ -2773,7 +2793,8 @@
           "anchor": "Then you could have called my client and asked, “How much time did Jason’s mistake cost you?”"
         }
       ],
-      "scope": "Validation burden"
+      "scope": "Validation burden",
+      "explanation": "Estimating time saved by AI-assisted reporting requires counting both the preparer’s time and any additional time clients spend checking or correcting the work."
     },
     {
       "id": "bind.interviewer.attention.essay",
@@ -2808,7 +2829,8 @@
           "anchor": "Across all files, how many properties did we serve to that standard in the same period? How many minutes did the client contribute per property? I’d also count repeat errors, everyone’s labor, upkeep and the cost of the agent."
         }
       ],
-      "scope": "Attention"
+      "scope": "Attention",
+      "explanation": "“What Are We Scaling?” asks whether AI can help serve more clients without shifting a larger share of verification to each client."
     },
     {
       "id": "bind.interviewer.attention.withdrawal",
@@ -2843,7 +2865,8 @@
           "anchor": "What happens when someone withdraws? The work continues. Decisions continue to be made. That individual simply ceases to participate in the outcome."
         }
       ],
-      "scope": "Alternative explanations"
+      "scope": "Alternative explanations",
+      "explanation": "A drop in support calls after AI is introduced could reflect a solved problem, a workaround or a customer who stopped asking, so the original task still needs checking."
     },
     {
       "id": "bind.interviewer.study.illustration",
@@ -2884,7 +2907,8 @@
           "anchor": "Cognitive fatigue is one possible explanation for withdrawal. In a laboratory study, [Jesper Hopstaken and his colleagues](https://onlinelibrary.wiley.com/doi/full/10.1111/psyp.12339) linked mental fatigue to disengagement during a sustained memory task. My client might also have chosen to review a sample or simply trusted us. The report can’t tell me which."
         }
       ],
-      "scope": "Correction counts alone cannot establish withdrawal"
+      "scope": "Correction counts alone cannot establish withdrawal",
+      "explanation": "In the two hypothetical portfolios, clients correct two rules per 100 properties in each. Eight first invoices go to the wrong person in Portfolio B and none in Portfolio A."
     },
     {
       "id": "bind.interviewer.illustration.canon",
@@ -2919,7 +2943,8 @@
           "anchor": "This is how an error becomes canon. We lose the distinction between what we were asked to do and what we’ve always done."
         }
       ],
-      "scope": "Hypothetical"
+      "scope": "Hypothetical",
+      "explanation": "In the hypothetical billing example, routing invoices to the wrong approver repeatedly can lead employees to treat those past deliveries as the rule."
     },
     {
       "id": "bind.interviewer.canon.measure",
@@ -2954,7 +2979,8 @@
           "anchor": "This is how an error becomes canon. We lose the distinction between what we were asked to do and what we’ve always done."
         }
       ],
-      "scope": "Evidence"
+      "scope": "Evidence",
+      "explanation": "An F3 check can uncover a repeated billing mistake by comparing the first invoice delivery with the owner’s agreement in force that day."
     },
     {
       "id": "bind.interviewer.alignment.essay",
@@ -2989,7 +3015,8 @@
           "anchor": "I designed HAC, my approach to organizational alignment, around a handshake at both ends of the work. My client and I agree on the outcome. I establish with my agent how we’ll measure it. The agent performs the tasks. We return to the original agreement to determine whether we accomplished what we set out to do."
         }
       ],
-      "scope": "Organizational alignment"
+      "scope": "Organizational alignment",
+      "explanation": "“What Are We Scaling?” follows a customer across sales, implementation and support to ask how those teams could tell whether the customer achieved the intended result."
     },
     {
       "id": "bind.interviewer.alignment.hac",
@@ -3006,7 +3033,8 @@
           "anchor": "I designed HAC, my approach to organizational alignment, around a handshake at both ends of the work. My client and I agree on the outcome. I establish with my agent how we’ll measure it. The agent performs the tasks. We return to the original agreement to determine whether we accomplished what we set out to do."
         }
       ],
-      "scope": "Design"
+      "scope": "Design",
+      "explanation": "Jason Hearne’s HAC design coordinates work on the same customer through HELM for reporting and decisions, Atlas for decision rights and Cortex for supporting records."
     },
     {
       "id": "bind.interviewer.hac.credit",
@@ -3023,7 +3051,8 @@
           "anchor": "I designed HAC, my approach to organizational alignment, around a handshake at both ends of the work. My client and I agree on the outcome. I establish with my agent how we’ll measure it. The agent performs the tasks. We return to the original agreement to determine whether we accomplished what we set out to do."
         }
       ],
-      "scope": "Design"
+      "scope": "Design",
+      "explanation": "Jason Hearne designed HAC to bring HELM’s reporting and decisions, Atlas’s responsibilities and Cortex’s evidence together around the same customer."
     },
     {
       "id": "bind.interviewer.hac.unit",
@@ -3046,7 +3075,8 @@
           "anchor": "An Operational Unit is the smallest piece of work I can follow from intent through outcome. It preserves the decision, the evidence, the action taken and the result. I organize that information using F3."
         }
       ],
-      "scope": "Method"
+      "scope": "Method",
+      "explanation": "In the HAC design, an Operational Unit traces an agreed result, such as an invoice reaching the required approver, through the decision, action and evidence of what happened."
     },
     {
       "id": "bind.interviewer.unit.f3",
@@ -3087,7 +3117,8 @@
           "anchor": "A Finding is a measurement. Compare the two identities. Pass or fail. If I can’t establish either identity, the outcome remains unverified."
         }
       ],
-      "scope": "F3"
+      "scope": "F3",
+      "explanation": "For an Operational Unit such as first invoice delivery, F3 defines the question, records the agreement and delivery facts, and reports whether the evidence supports the result."
     },
     {
       "id": "bind.interviewer.portfolio.f3",
@@ -3122,7 +3153,8 @@
           "anchor": "A Finding is a measurement. Compare the two identities. Pass or fail. If I can’t establish either identity, the outcome remains unverified."
         }
       ],
-      "scope": "Hypothetical comparison under stated assumptions"
+      "scope": "Hypothetical comparison under stated assumptions",
+      "explanation": "In the hypothetical comparison of two invoice portfolios, an F3 check would compare each required approver with the first actual recipient across all properties, including errors the clients never corrected."
     },
     {
       "id": "bind.interviewer.f3.repair",
@@ -3145,7 +3177,8 @@
           "anchor": "In my methodology, DAN measures the discrepancy. DIN proposes a response. If we configured a valid rule incorrectly, we repair it. If the owner requires two approvals in sequence and our Frame accommodates only one, we fork it. We preserve the original and define the additional case. The person with authority approves the change. We measure again."
         }
       ],
-      "scope": "Authorized response"
+      "scope": "Authorized response",
+      "explanation": "An F3 finding can help the policy owner decide whether to fix an incorrect approver setting or define a rule for a requirement the current system cannot represent."
     },
     {
       "id": "bind.interviewer.repair.next",
@@ -3168,7 +3201,8 @@
           "anchor": "Rerouting an invoice tells me we corrected a mistake. The next comparable invoice begins to tell me whether we learned anything."
         }
       ],
-      "scope": "Recheck"
+      "scope": "Recheck",
+      "explanation": "After an invoice-routing fix, the next invoice under the same rule tests whether the right approver receives it on the first attempt without a manual rescue."
     },
     {
       "id": "bind.interviewer.learning.cortex",
@@ -3191,7 +3225,8 @@
           "anchor": "In Cortex, the shared record I designed for this purpose, an independently verified Finding can become a Feature at the next level of oversight. A regional director can compare like properties. An implementation consultant can examine the variance across regions and trace an exception all the way back to a clause in an owner’s agreement."
         }
       ],
-      "scope": "Verified findings"
+      "scope": "Verified findings",
+      "explanation": "A verified first delivery on the next comparable invoice can give Cortex evidence that the corrected routing worked under the same approval rule."
     },
     {
       "id": "bind.interviewer.f3.cortex",
@@ -3214,7 +3249,8 @@
           "anchor": "In Cortex, the shared record I designed for this purpose, an independently verified Finding can become a Feature at the next level of oversight. A regional director can compare like properties. An implementation consultant can examine the variance across regions and trace an exception all the way back to a clause in an owner’s agreement."
         }
       ],
-      "scope": "A verified Finding may become a Feature at the next level of oversight"
+      "scope": "A verified Finding may become a Feature at the next level of oversight",
+      "explanation": "Cortex can preserve an independently verified F3 finding and its source records so a later review can use the result as evidence."
     },
     {
       "id": "bind.interviewer.cortex.design",
@@ -3231,7 +3267,8 @@
           "anchor": "In Cortex, the shared record I designed for this purpose, an independently verified Finding can become a Feature at the next level of oversight. A regional director can compare like properties. An implementation consultant can examine the variance across regions and trace an exception all the way back to a clause in an owner’s agreement."
         }
       ],
-      "scope": "Design"
+      "scope": "Design",
+      "explanation": "Jason Hearne designed Cortex to let people trace a decision back to the records and rules that supported it at the time."
     },
     {
       "id": "bind.interviewer.cortex.exchange",
@@ -3260,7 +3297,8 @@
           "anchor": "Her colleagues inherit her experience. She inherits theirs. That’s what I mean by inheritable wealth."
         }
       ],
-      "scope": "Proposed exchange"
+      "scope": "Proposed exchange",
+      "explanation": "Cortex could support what Jason Hearne calls inheritable wealth by letting a colleague use existing guidance and return a verified exception that improves the original guidance."
     },
     {
       "id": "bind.interviewer.aperture.project",
@@ -3283,7 +3321,8 @@
           "anchor": "Aperture · Designed a portfolio analysis tool and directed its AI-assisted development. Defined how to reconcile property records and separate observed use from projected returns. Buyers and sellers could change pricing assumptions and compare budgets together."
         }
       ],
-      "scope": "AI implementation"
+      "scope": "AI implementation",
+      "explanation": "Jason Hearne built Aperture with AI agents. He designed the portfolio analysis and directed the agents that implemented it."
     },
     {
       "id": "bind.interviewer.aperture.letter",
@@ -3300,7 +3339,8 @@
           "anchor": "At Peek, I designed Aperture and directed the AI agents that built it. What began as an Excel analysis became a tool my client could use to show an owner what we’d measured at one community, what I’d modeled for another and the assumptions behind my recommendation."
         }
       ],
-      "scope": "Design"
+      "scope": "Design",
+      "explanation": "Jason’s cover letter describes how he turned a spreadsheet analysis into Aperture by directing AI-assisted development."
     },
     {
       "id": "bind.interviewer.aperture.career",
@@ -3317,7 +3357,8 @@
           "anchor": "Aperture · Designed a portfolio analysis tool and directed its AI-assisted development. Defined how to reconcile property records and separate observed use from projected returns. Buyers and sellers could change pricing assumptions and compare budgets together."
         }
       ],
-      "scope": "Design"
+      "scope": "Design",
+      "explanation": "Jason Hearne’s résumé records his design of Aperture, an application for evaluating whether to expand a leasing tool across apartment properties."
     },
     {
       "id": "bind.interviewer.tech.sales",
@@ -3334,7 +3375,8 @@
           "anchor": "Sales Cortex · Designed and directed development of an AI-assisted workspace to help sellers use deal history and customer commitments to prioritize follow-up and review forecasts."
         }
       ],
-      "scope": "Applied AI"
+      "scope": "Applied AI",
+      "explanation": "Jason designed Sales Cortex and directed its development. He defined what a seller needed to know about customer commitments before relying on a forecast."
     },
     {
       "id": "bind.interviewer.tech.helm",
@@ -3351,7 +3393,8 @@
           "anchor": "HELM · Designed a decision and analytics board for managers to trace a performance measure to its source, identify who owns the decision and see who acts next."
         }
       ],
-      "scope": "Applied AI"
+      "scope": "Applied AI",
+      "explanation": "Jason’s résumé describes HELM as a way for managers to trace a performance measure to its source, identify the decision owner and see who acts next."
     },
     {
       "id": "bind.interviewer.tech.evaluation",
@@ -3374,7 +3417,8 @@
           "anchor": "Agent evaluation · Directed two blind comparisons. Reviewers did not know which method produced each answer. One agent cited the right source but missed its rule to choose the cheaper option for equal outcomes."
         }
       ],
-      "scope": "Agent evaluation"
+      "scope": "Agent evaluation",
+      "explanation": "In each of two small comparisons Jason directed, a separate AI evaluator scored coded answers without knowing which reading method had produced them."
     },
     {
       "id": "bind.interviewer.tech.python",
@@ -3397,7 +3441,8 @@
           "anchor": "I could walk a client through my spreadsheet, formula by formula. I want to do the same with the code, line by line. I’m not fluent in Python, so I started a course to learn the language from the ground up."
         }
       ],
-      "scope": "Learning Python"
+      "scope": "Learning Python",
+      "explanation": "Jason Hearne’s cover letter says he is learning Python so he can read and explain code with greater precision after directing AI-assisted development."
     },
     {
       "id": "bind.interviewer.tech.bearing",
@@ -3414,7 +3459,8 @@
           "anchor": "Bearing and Compass · Built Bearing to show buyers their estimated equity and brief sellers on each buyer’s needs. Designed Compass to help sellers compare vehicle models and trims."
         }
       ],
-      "scope": "Applied AI"
+      "scope": "Applied AI",
+      "explanation": "Jason built Bearing to help buyers estimate their equity. He designed Compass and directed its development as a comparison tool for salespeople."
     },
     {
       "id": "bind.interviewer.seller.sequence",
@@ -3437,7 +3483,8 @@
           "anchor": "I’d love to replace “after” with “because.” I don’t have the evidence to do so."
         }
       ],
-      "scope": "Bearing only"
+      "scope": "Bearing only",
+      "explanation": "The salesperson reported higher monthly sales directly to Jason by text after adopting Bearing. The report does not establish what caused the increase."
     },
     {
       "id": "bind.interviewer.seller.credit",
@@ -3466,7 +3513,8 @@
           "anchor": "I’d start by asking him what he thought accounted for the difference. Then I’d compare his lead volume and closing rate with those of his peers before and after adoption."
         }
       ],
-      "scope": "Causality open"
+      "scope": "Causality open",
+      "explanation": "The increase in one colleague’s vehicle sales after adopting Bearing raises a question that would need more evidence about lead volume, conversion and comparable sellers."
     },
     {
       "id": "bind.interviewer.seller.letter",
@@ -3489,7 +3537,8 @@
           "anchor": "I’d love to replace “after” with “because.” I don’t have the evidence to do so."
         }
       ],
-      "scope": "Attribution"
+      "scope": "Attribution",
+      "explanation": "Jason Hearne’s cover letter uses one colleague’s sales increase after adopting Bearing to explain why timing alone cannot establish what caused the change."
     },
     {
       "id": "bind.interviewer.credit.study",
@@ -3524,7 +3573,8 @@
           "anchor": "Comparing the first two groups isolates access to the agent. Comparing the last two isolates the links."
         }
       ],
-      "scope": "Separate comparisons in sales and implementation"
+      "scope": "Separate comparisons in sales and implementation",
+      "explanation": "The Bearing sales observation motivates a better comparison to isolate a tool’s effect, the same reasoning Jason Hearne applies when proposing to compare linked and plain invoice-review memos."
     },
     {
       "id": "bind.interviewer.study.design",
@@ -3559,7 +3609,8 @@
           "anchor": "I haven’t run this study. A workload effect alone couldn’t establish cognitive fatigue. I’d set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo met both for less, I’d use it."
         }
       ],
-      "scope": "Proposed study"
+      "scope": "Proposed study",
+      "explanation": "Jason Hearne proposes a fictional invoice-approval study to examine whether AI and easier access to dated evidence help teams make correct decisions without redundant requests to clients."
     },
     {
       "id": "bind.interviewer.study.essay",
@@ -3588,7 +3639,8 @@
           "anchor": "I haven’t run this study. A workload effect alone couldn’t establish cognitive fatigue. I’d set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo met both for less, I’d use it."
         }
       ],
-      "scope": "Unrun proposal"
+      "scope": "Unrun proposal",
+      "explanation": "“What Are We Scaling?” proposes an unrun experiment comparing ways to help teams find and use evidence when deciding which invoice rules apply."
     },
     {
       "id": "bind.interviewer.study.measure",
@@ -3611,7 +3663,8 @@
           "anchor": "Reviewers blind to assignment would score every case. Each pair’s score is the share of all assigned critical cases decided correctly by the deadline without asking the client for information already on file. A necessary referral counts as correct. Unfinished cases stay in the denominator."
         }
       ],
-      "scope": "Proposed scoring"
+      "scope": "Proposed scoring",
+      "explanation": "The proposed invoice study would score the share of assigned critical cases handled correctly by the deadline without asking clients to repeat information, counting necessary referrals as correct."
     },
     {
       "id": "bind.interviewer.study.validation",
@@ -3640,7 +3693,8 @@
           "anchor": "Across all files, how many properties did we serve to that standard in the same period? How many minutes did the client contribute per property? I’d also count repeat errors, everyone’s labor, upkeep and the cost of the agent."
         }
       ],
-      "scope": "Score redundant requests separately from the time clients spend checking"
+      "scope": "Score redundant requests separately from the time clients spend checking",
+      "explanation": "The proposed invoice study would score unnecessary requests for information separately from the time clients spend checking the work."
     },
     {
       "id": "bind.interviewer.study.contrast",
@@ -3663,7 +3717,8 @@
           "anchor": "My primary test is whether the difference in mean scores between the linked and plain memos changes under heavier workloads. I’d estimate uncertainty at the pair level."
         }
       ],
-      "scope": "Primary comparison"
+      "scope": "Primary comparison",
+      "explanation": "In the proposed invoice study, would a heavier workload change the advantage of linking a memo to its sources? Each pair earns credit for correct, timely decisions made without asking the client for information already on file."
     },
     {
       "id": "bind.interviewer.study.limit",
@@ -3692,7 +3747,8 @@
           "anchor": "I haven’t run this study. A workload effect alone couldn’t establish cognitive fatigue. I’d set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo met both for less, I’d use it."
         }
       ],
-      "scope": "Fatigue remains unproved"
+      "scope": "Fatigue remains unproved",
+      "explanation": "A change in the benefit of links as workload rises would leave open whether mental fatigue explains any difference."
     },
     {
       "id": "bind.interviewer.withdrawal.explanation",
@@ -3715,7 +3771,8 @@
           "anchor": "What happens when someone withdraws? The work continues. Decisions continue to be made. That individual simply ceases to participate in the outcome."
         }
       ],
-      "scope": "Alternative explanations remain open"
+      "scope": "Alternative explanations remain open",
+      "explanation": "Mental fatigue could help explain why clients stop checking or reporting errors, alongside possibilities such as increased trust, selective checking or better work."
     },
     {
       "id": "bind.interviewer.study.decision",
@@ -3744,7 +3801,8 @@
           "anchor": "I haven’t run this study. A workload effect alone couldn’t establish cognitive fatigue. I’d set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo met both for less, I’d use it."
         }
       ],
-      "scope": "Cost and exceptions"
+      "scope": "Cost and exceptions",
+      "explanation": "The proposed comparison would favor the plain memo if it met the preset decision-quality and missed-exception requirements at lower total cost."
     },
     {
       "id": "bind.interviewer.study.return",
@@ -3773,7 +3831,8 @@
           "anchor": "Did more first invoices reach the right person? How often did a client have to explain the same exception twice?"
         }
       ],
-      "scope": "Fresh portfolios"
+      "scope": "Fresh portfolios",
+      "explanation": "After the proposed invoice study, Jason Hearne would return verified results to the consultant and compare revised guidance with current guidance using fresh fictional portfolios."
     },
     {
       "id": "bind.interviewer.study.wealth",
@@ -3802,7 +3861,8 @@
           "anchor": "Her colleagues inherit her experience. She inherits theirs. That’s what I mean by inheritable wealth."
         }
       ],
-      "scope": "Proposed follow-up"
+      "scope": "Proposed follow-up",
+      "explanation": "The proposed follow-up would test whether findings returned by colleagues can improve the guidance that new teams inherit and use."
     },
     {
       "id": "bind.interviewer.study.next",
@@ -3825,7 +3885,8 @@
           "anchor": "Did more first invoices reach the right person? How often did a client have to explain the same exception twice?"
         }
       ],
-      "scope": "Proposed recurrence test"
+      "scope": "Proposed recurrence test",
+      "explanation": "On fresh fictional portfolios, the follow-up would check whether more invoices reach the right approver on the first try and fewer clients have to repeat an already documented exception."
     },
     {
       "id": "bind.interviewer.career.peek",
@@ -3872,7 +3933,8 @@
           "anchor": "Aperture · Designed a portfolio analysis tool and directed its AI-assisted development. Defined how to reconcile property records and separate observed use from projected returns. Buyers and sellers could change pricing assumptions and compare budgets together."
         }
       ],
-      "scope": "Peek · National adoption and expansion"
+      "scope": "Peek · National adoption and expansion",
+      "explanation": "Jason Hearne’s résumé describes building a national sales pipeline at Peek and supporting adoption and expansion of leasing tools across apartment properties."
     },
     {
       "id": "bind.interviewer.career.stealth",
@@ -3937,7 +3999,8 @@
           "anchor": "Sales tools · Built reusable proposals, financial models and executive briefs. Used AI for competitive research and analysis of operating data."
         }
       ],
-      "scope": "Stealth Monitoring and ECAM · Atlantic Region contract"
+      "scope": "Stealth Monitoring and ECAM · Atlantic Region contract",
+      "explanation": "Jason Hearne’s résumé describes his team’s contract to replace the incumbent video monitoring provider across a logistics customer’s Atlantic Region and his continued account work at ECAM."
     },
     {
       "id": "bind.interviewer.career.realpage-deal",
@@ -3984,7 +4047,8 @@
           "anchor": "Assessed each property’s requirements and designed its technology mix. During rollout, worked with client and RealPage program managers to check implementation against those requirements."
         }
       ],
-      "scope": "RealPage · 2014 Deal of the Year"
+      "scope": "RealPage · 2014 Deal of the Year",
+      "explanation": "Jason Hearne’s résumé records a RealPage Deal of the Year award for agreements he closed with the East Coast sales vice president and describes his work to determine what each property needed."
     },
     {
       "id": "bind.interviewer.alignment.authorship",
@@ -4007,7 +4071,8 @@
           "anchor": "I led this research. I brought the question, the case and the Operational Unit method to the work. My AI collaborator challenged my assumptions, synthesized material from our discussions and my prior work, helped develop the proposed comparison and drafted portions of the analysis and manuscript. Together we evaluated the work against the purpose I had set. I take responsibility for the final text."
         }
       ],
-      "scope": "Authorship and AI assistance"
+      "scope": "Authorship and AI assistance",
+      "explanation": "Jason Hearne led the research in “Organizational Alignment,” which includes a dialogue with an AI collaborator."
     },
     {
       "id": "bind.interviewer.alignment.case",
@@ -4030,7 +4095,8 @@
           "anchor": "F requires settlement of obligations due by the agreed checkpoint and an authorized disposition for disputed items. U requires verified use at the sites in scope. G requires that the parties respected the agreed permissions and critical constraints. Set the checkpoint, scope and permitted exceptions in advance. A known critical failure prevents a pass. Missing evidence prevents a claim of success."
         }
       ],
-      "scope": "Fictional case"
+      "scope": "Illustrative account",
+      "explanation": "The illustrative account in Organizational Alignment shows why settling an invoice and verifying that an employee can export a file require separate evidence."
     },
     {
       "id": "bind.interviewer.alignment.decision-study",
@@ -4065,7 +4131,8 @@
           "anchor": "When I asked what happens after pass or fail, my collaborator reconsidered where it had ended the game example. We carried the inquiry into the next encounter and made a follow-up case part of the proposed study. We agreed on what the study should establish and what evidence would count. The study remains unrun."
         }
       ],
-      "scope": "Unrun proposal"
+      "scope": "Unrun proposal",
+      "explanation": "“Organizational Alignment” proposes an unrun study comparing what teams can establish by day 59 with ordinary department reports or with a shared account view and feedback across roles."
     },
     {
       "id": "bind.interviewer.alignment.transfer",
@@ -4088,7 +4155,8 @@
           "anchor": "Predeclare a secondary team-level outcome. Within the fixed time, the role that receives the handoff must locate the current evidence, identify the accountable owner, take or route the warranted action and obtain verification without expert rescue. Use the same masked scoring process for both groups. Record rescue as a failure on this outcome even if the site eventually recovers. Compare the proportion of teams that pass as assigned and report uncertainty separately from the day-59 result."
         }
       ],
-      "scope": "Secondary outcome"
+      "scope": "Secondary outcome",
+      "explanation": "The proposed account study would separately test whether a new colleague can find the cause of a similar export problem, involve the authorized person and verify the fix."
     },
     {
       "id": "bind.interviewer.alignment.unit",
@@ -4111,7 +4179,8 @@
           "anchor": "| Intent | Task | Outcome |"
         }
       ],
-      "scope": "Operational Unit"
+      "scope": "Operational Unit",
+      "explanation": "“Organizational Alignment” follows Operational Units from separate account decisions, such as authorizing export access, through the evidence that the intended result occurred."
     },
     {
       "id": "bind.interviewer.alignment.theme",
@@ -4128,7 +4197,8 @@
           "anchor": "Can an operator and an agent make the consequences of their work visible to the people whose decisions depend on it, early enough for those people to change the outcome?"
         }
       ],
-      "scope": "Research question"
+      "scope": "Research question",
+      "explanation": "“Organizational Alignment” asks how finance, implementation and sales can establish a shared account outcome when each team sees different evidence."
     },
     {
       "id": "bind.interviewer.alignment.companion",
@@ -4157,7 +4227,8 @@
           "anchor": "I haven’t run this study. A workload effect alone couldn’t establish cognitive fatigue. I’d set a minimum worthwhile gain and a ceiling on missed exceptions in advance. If the plain memo met both for less, I’d use it."
         }
       ],
-      "scope": "Related research, distinct proposed comparisons"
+      "scope": "Related research, distinct proposed comparisons",
+      "explanation": "“Organizational Alignment” proposes testing a shared account view and feedback across teams, while “What Are We Scaling?” proposes testing dated source links in invoice review."
     },
     {
       "id": "bind.interviewer.aoe.sales-cortex",
@@ -4180,7 +4251,8 @@
           "anchor": "Sales Cortex · Designed and directed development of an AI-assisted workspace to help sellers use deal history and customer commitments to prioritize follow-up and review forecasts."
         }
       ],
-      "scope": "Account planning"
+      "scope": "Account planning",
+      "explanation": "Sales Cortex organizes the evidence behind a deal. Assembly of Elders explores how different decision makers might respond to a proposed rate change."
     },
     {
       "id": "bind.interviewer.aoe.evaluation",
@@ -4203,7 +4275,8 @@
           "anchor": "I decide which tasks to automate and where human judgment is essential. I translate business rules into software requirements and acceptance tests, direct AI agents to build individual components and assign independent agents to verify the results against source records."
         }
       ],
-      "scope": "AI reasoning"
+      "scope": "AI reasoning",
+      "explanation": "Assembly of Elders illustrates how AI roles can challenge an assumption. Jason’s separate reading comparisons tested whether agents used the evidence they received."
     }
   ],
   "views": {
@@ -4356,7 +4429,8 @@
         "married-data",
         "correction-transfer"
       ],
-      "source": "Jason Hearne’s Application Cortex · five-document selection"
+      "source": "Jason Hearne’s Application Cortex · five-document selection",
+      "rule": "Follow a relationship in either direction, then inspect the cited source. Separate observation, hypothesis and proposed research."
     }
   },
   "semantics": {
@@ -4424,7 +4498,7 @@
           "client value"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Compare the benefit the client expected at purchase with what changed in operation. Ask the buyer, the implementation team and the daily user, then check their answers against operating records.",
+        "meaning": "Realized value is the benefit a customer actually received after buying a product. Compare the original reason for buying with the work people can now complete, how long it takes and what they still have to do by hand.",
         "sources": [
           {
             "ref": "interviewLetter",
@@ -4456,7 +4530,7 @@
           "alignment"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Identify the people responsible for the outcome, agree on what should happen and compare the result with that agreement.",
+        "meaning": "Organizational alignment means that the people making and carrying out a decision share a definition of success. An invoice can be paid while a property employee still cannot use the software. Each team needs to know which result the other still needs.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4488,7 +4562,7 @@
           "economy of attention"
         ],
         "scope": "Current fellowship application",
-        "meaning": "The recipient spends attention before agreeing to the request. Include the client’s contribution when evaluating scale.",
+        "meaning": "Attention is the time and mental effort a person spends noticing, understanding and deciding what to do. Even deciding whether to accept a request for a meeting takes some of the recipient’s attention.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4520,7 +4594,7 @@
           "checking"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Consult the client when a decision depends on their judgment. When the answer is already in their records, check those records before asking them to repeat the work.",
+        "meaning": "Validation means checking a conclusion against the evidence that can establish it. Checking each returned name against the source can detect an incorrect entry. Comparing the list with every relevant part of the workbook also tests completeness.",
         "sources": [
           {
             "ref": "interviewWhy",
@@ -4553,7 +4627,7 @@
           "coverage"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Check completeness against the original workbook. A list can contain only valid communities and still leave out half the portfolio.",
+        "meaning": "Dragnet is a method Jason developed with Claude to find omissions. The preparer identifies every place an item could appear and records what was checked and what remains unresolved. A second reviewer returns to the original sources and searches for items the first list left out.",
         "sources": [
           {
             "ref": "interviewWhy",
@@ -4585,7 +4659,7 @@
           "handshake"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Agree on the outcome with the client, define the measure with the agent and compare the completed work with the original agreement.",
+        "meaning": "HAC brings together HELM, the reporting and decision interface, Atlas, the map of roles and responsibilities, and Cortex, the record that connects decisions to their evidence. Jason designed them to help people agree on a result and check what happened.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4605,7 +4679,7 @@
           "unit of work"
         ],
         "scope": "Current fellowship application",
-        "meaning": "One piece of work traced from the agreed outcome through the decision, evidence and action to the result.",
+        "meaning": "An Operational Unit follows one piece of work from the agreed intention to the verified result. For an invoice, the record connects the rule, who acted and who actually received the bill.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4624,7 +4698,7 @@
           "Frame Features Finding"
         ],
         "scope": "Current fellowship application",
-        "meaning": "The Frame states the question. Features are the facts used to answer it, each tied to its source. The Finding records the result of comparing those facts.",
+        "meaning": "F3 stands for Frame, Features and Finding. The Frame specifies the question, the Features supply the facts and the Finding records what follows when the facts are compared under an explicit rule.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4668,7 +4742,7 @@
           "decision frame"
         ],
         "scope": "Current fellowship application",
-        "meaning": "For this property and invoice date, who should have received the invoice, and who received it first?",
+        "meaning": "A Frame narrows a question to the situation where it can be answered. For invoice routing, identify the property, the invoice and the date that determines which approval rule applied.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4687,7 +4761,7 @@
           "features"
         ],
         "scope": "Current fellowship application",
-        "meaning": "A sourced input to a particular question. An independently verified Finding can become a Feature at another level.",
+        "meaning": "A Feature is a fact tied to its source and the question it helps answer. The name of a required approver, taken from an agreement in force on a specific date, is one example.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4717,7 +4791,7 @@
           "fail"
         ],
         "scope": "Current fellowship application",
-        "meaning": "A measurement against the agreement. A match passes, a mismatch fails and missing evidence leaves the result unverified.",
+        "meaning": "A Finding is the conclusion drawn by applying a rule to at least two distinct facts. A comparison of the required approver with the first recipient can establish a match or mismatch. Missing records leave the question open.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4737,7 +4811,7 @@
           "discrepancy"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Compare the required approver with the first recipient and identify any mismatch.",
+        "meaning": "The Decision Analytics Network (DAN) is the part of Jason’s design that compares an intended result with the observed one. It can identify a mismatch between the required approver and the first person who received a bill.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4756,7 +4830,7 @@
           "response"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Propose how to correct the mismatch. The decision owner approves the change.",
+        "meaning": "The Directive Intelligence Network (DIN) is designed to propose a response to a verified problem. An authorized person still decides whether a proposed change should go ahead.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4775,7 +4849,7 @@
           "configuration"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Correct a configuration when the rule is valid.",
+        "meaning": "A repair corrects an error in the way an existing rule was applied. If a team entered the wrong name, it can fix that setting without changing the owner’s approval policy.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4794,7 +4868,7 @@
           "exception"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Preserve the original Frame and define an additional case when the existing Frame cannot express a valid requirement.",
+        "meaning": "A fork creates a separate version of a rule or question for a different valid requirement. A two-approver property needs a way to record both approvals while properties with one approver keep their original rule.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4813,7 +4887,7 @@
           "knowledge graph"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Follow a decision to its dated evidence, compare like cases and trace the consequences of a changed assumption.",
+        "meaning": "A Cortex connects subjects and the dated records that support a decision. Someone reviewing an invoice can follow the result back to the contract clause that applied at that property.",
         "sources": [
           {
             "ref": "interviewResume",
@@ -4839,7 +4913,7 @@
           "intellectual capital"
         ],
         "scope": "Current fellowship application",
-        "meaning": "The consultant’s judgment reaches her colleagues. Their verified results inform her next decision, which can be tested with new teams.",
+        "meaning": "Inheritable wealth is Jason’s term for practical judgment colleagues can use and improve. A consultant shares a checklist, colleagues return verified exceptions, and the next team can test the revised checklist.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4871,7 +4945,7 @@
           "disengagement"
         ],
         "scope": "Current fellowship application",
-        "meaning": "A person may stop checking while the work continues. A lower correction count cannot tell us why.",
+        "meaning": "Withdrawal means a person stops participating in a check while the underlying work continues. Fewer corrections can reflect withdrawal or better work, so the final result needs an independent check.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4897,7 +4971,7 @@
           "fatigue"
         ],
         "scope": "Current fellowship application",
-        "meaning": "A possible explanation for withdrawal. A workload effect by itself cannot identify fatigue as the cause.",
+        "meaning": "Cognitive fatigue is mental weariness that can make sustained attention harder. A decline in checking alone cannot separate fatigue from greater trust or a deliberate decision to review only a sample.",
         "sources": [
           {
             "ref": "interviewEssay",
@@ -4922,7 +4996,7 @@
           "productivity"
         ],
         "scope": "Current fellowship application",
-        "meaning": "How many clients or properties can be served to the agreed standard in the same period, and what must each client contribute?",
+        "meaning": "In Jason’s proposed study, scale means serving more clients to an agreed standard within the same period. Include the time each client contributes to finding and correcting errors.",
         "sources": [
           {
             "ref": "interviewWhy",
@@ -4961,7 +5035,7 @@
           "because"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Distinguish a change reported after adoption from an effect caused by the tool. State the comparison that could help determine the difference.",
+        "meaning": "Attribution asks how much of an observed change a particular intervention caused. A salesperson told Jason by text that his monthly sales had increased after he began using Bearing. That sequence alone cannot establish the cause.",
         "sources": [
           {
             "ref": "interviewLetter",
@@ -5001,7 +5075,7 @@
           "shared account view"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Compare independently owned records to support a joint finding within agreed permissions.",
+        "meaning": "Married data is Jason’s term for evidence combined across records that different parties control. A client’s failed payment entry and a vendor’s invoice can reveal a mismatched identifier when the two teams are permitted to compare them.",
         "sources": [
           {
             "ref": "interviewAlignment",
@@ -5029,7 +5103,7 @@
           "unfamiliar personnel change"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Check whether the successor can find evidence, route the warranted action and verify the outcome.",
+        "meaning": "A correction transfers when the next person can use the underlying lesson in a different case. Someone who discovers that a worker lacks export permission, even though an approver is present, has distinguished the new issue from the old one.",
         "sources": [
           {
             "ref": "interviewAlignment",
@@ -5052,7 +5126,7 @@
   },
   "paths": {
     "experience": {
-      "question": "What was the investment worth to the client?",
+      "question": "What did the customer gain from the software purchase?",
       "nodes": [
         "case.realpage",
         "case.omission",
@@ -5065,7 +5139,7 @@
       "start": "case.realpage"
     },
     "questions": {
-      "question": "Whose work did we scale?",
+      "question": "When AI saves time, who does the extra checking?",
       "nodes": [
         "question.value",
         "question.attention",
@@ -5075,7 +5149,7 @@
       "start": "question.attention"
     },
     "ideas": {
-      "question": "What can one colleague inherit from another?",
+      "question": "How can one consultant’s experience help another?",
       "nodes": [
         "idea.alignment",
         "idea.wealth",
@@ -5087,7 +5161,7 @@
       "start": "idea.wealth"
     },
     "methods": {
-      "question": "How do we measure good?",
+      "question": "How can a team verify that an invoice reached the right person?",
       "nodes": [
         "method.dragnet",
         "method.unit",
@@ -5100,7 +5174,7 @@
       "start": "method.f3"
     },
     "technology": {
-      "question": "What did Jason design, direct or build?",
+      "question": "What did Jason build, and how did he do it?",
       "nodes": [
         "tech.aperture",
         "tech.cortex",
@@ -5111,10 +5185,10 @@
         "tech.helm",
         "skill.python"
       ],
-      "start": "tech.aperture"
+      "start": "person.contribution"
     },
     "evidence": {
-      "question": "What would persuade him to change his mind?",
+      "question": "How would Jason test whether source links help?",
       "nodes": [
         "case.portfolio",
         "study.portfolio",
@@ -5159,5 +5233,495 @@
       "tech.bearing",
       "tech.aoe"
     ]
+  },
+  "readerGuide": {
+    "description": "These introductions explain the applicant’s work and terminology. The five application documents remain the sources for quoted passages. The project descriptions distinguish design intentions, reported experience, examples and proposed research.",
+    "articles": {
+      "tech.atlas": {
+        "title": "Atlas",
+        "text": [
+          "Atlas is the organizational map in Jason’s HAC design. It connects the work people are responsible for with the decisions they are allowed to make, the evidence they need and the person waiting for the result.",
+          "Consider a property employee who can sign in but cannot export a report. A support representative can investigate. An authorized administrator may be the only person who can grant access. The employee at the property is the person who can confirm the report now works.",
+          "A reporting line tells a manager who works for whom. Atlas is designed to show the additional relationships that determine how this particular problem gets resolved."
+        ],
+        "related": [
+          "tech.hac",
+          "tech.helm",
+          "case.account-recovery"
+        ],
+        "route": "index.html#tech.atlas"
+      },
+      "tech.hrns": {
+        "title": "HRNS",
+        "text": [
+          "Jason designed the Human Relationship Network System (HRNS) to reduce the mental effort of remembering policy and procedure while doing everyday work. He pictured a layer between a computer’s operating system and its applications. The human could concentrate on the decision while an AI agent helped gather the applicable instructions and evidence.",
+          "The interface drew on massively multiplayer online role-playing games. A player can see the current task, keep a few actions within reach, notice an important change at the edge of the screen and reopen a history of events. Jason wanted that continuity for someone moving between business applications.",
+          "The project later shifted toward giving agents a larger role in carrying out tasks. Two questions carried forward. What deserves the person’s limited attention? How can the people doing different parts of the work tell whether they achieved the same outcome?",
+          "Jason calls the first question the economy of attention and the second organizational alignment. His F3 method connects both to evidence by defining the question, recording the relevant facts and showing how a conclusion follows."
+        ],
+        "related": [
+          "method.f3",
+          "idea.alignment",
+          "method.evaluation",
+          "tech.hac"
+        ],
+        "route": "index.html#tech.hrns"
+      },
+      "tech.application-cortex": {
+        "title": "Application Cortex",
+        "text": [
+          "This site brings together Jason Hearne’s résumé, cover letter, application essay and two papers. Ask searches the collection for an existing passage or topic. Explore opens the subjects directly.",
+          "For example, the Aperture article explains what the portfolio tool was designed to do. The cover letter traces the product back to Jason’s spreadsheet. The résumé describes his role in defining the rules and directing the AI-assisted build. The walkthrough shows how a buyer could challenge a recommendation by changing an assumption.",
+          "Those sources answer different questions. The walkthrough can demonstrate the design. It cannot establish how much a real customer earned by using it."
+        ],
+        "related": [
+          "person.jason",
+          "person.contribution",
+          "tech.aperture",
+          "doc.letter",
+          "doc.resume"
+        ],
+        "route": "index.html#tech.application-cortex"
+      },
+      "tech.compass": {
+        "title": "Compass",
+        "text": [
+          "Jason designed Compass and directed its development. He wanted a salesperson on the dealership floor to be able to answer a buyer’s question about two vehicles, side by side, on a tablet. Bearing helps a buyer estimate the value left in a trade-in after the payoff. Compass helps the buyer and salesperson compare what comes next.",
+          "A trim is a particular equipment package for a vehicle model. Two versions of a car can share a model name and differ in features, engine or transmission. Compass lets the seller compare vehicles side by side by model year, model, trim and powertrain, the system that delivers power to the wheels.",
+          "The practical question is whether the buyer needs to move up a trim level to get a particular feature. The example about a colleague’s sales concerns Bearing."
+        ],
+        "related": [
+          "tech.bearing",
+          "case.seller"
+        ],
+        "route": "index.html#tech.compass"
+      },
+      "person.contribution": {
+        "title": "What did Jason build, and how did he do it?",
+        "text": [
+          "Jason built Aperture with AI agents. The project began with an Excel analysis he could explain formula by formula. Turning it into a product meant deciding what a buyer needed to see, how the calculations should behave and how to check the answers.",
+          "One decision illustrates the division of work. A property with no recorded activity and a property with missing records can both look empty. Jason required the application to keep them separate. AI agents implemented the software. A reviewer could check the result by tracing which properties appeared in the financial comparison and why.",
+          "Designing a product means deciding how it should work. Directing development means assigning work, resolving questions and deciding what to accept. Jason did both in building Aperture. The agents wrote application code. In his own Python practice, Jason writes each line himself with AI as his tutor.",
+          "Jason built MyBearing for conversations between car buyers and sellers. He designed Compass and directed its development so a salesperson could compare vehicle features on a tablet. He also designed Sales Cortex and directed its development.",
+          "At RealPage, Jason and a colleague in Client Care jointly developed the Platform Performance Review. For Organizational Alignment, Jason brought the question, case and method. His AI collaborator challenged assumptions, helped shape the comparison and contributed to drafting. Jason takes responsibility for the final text."
+        ],
+        "related": [
+          "case.realpage",
+          "tech.aperture",
+          "tech.sales-cortex",
+          "tech.bearing",
+          "tech.compass",
+          "tech.hrns",
+          "tech.hac",
+          "tech.helm",
+          "tech.atlas",
+          "tech.cortex",
+          "method.evaluation",
+          "skill.python",
+          "tech.aoe"
+        ],
+        "route": "index.html#person.contribution"
+      }
+    },
+    "questions": [
+      {
+        "label": "What did the customer gain from the software purchase?",
+        "to": "question.value"
+      },
+      {
+        "label": "When AI saves time, who does the extra checking?",
+        "to": "question.attention"
+      },
+      {
+        "label": "How can one consultant’s experience help another?",
+        "to": "idea.wealth"
+      },
+      {
+        "label": "How can a team verify that an invoice reached the right person?",
+        "to": "method.f3"
+      },
+      {
+        "label": "What did Jason build, and how did he do it?",
+        "to": "person.contribution"
+      },
+      {
+        "label": "How would Jason test whether source links help?",
+        "to": "study.portfolio"
+      },
+      {
+        "label": "Who caught the omissions in the client report?",
+        "to": "question.validation"
+      },
+      {
+        "label": "Why were apartment communities missing from the list?",
+        "to": "case.omission"
+      },
+      {
+        "label": "Why does Jason want to study AI at Anthropic?",
+        "to": "doc.why-anthropic"
+      },
+      {
+        "label": "What Are We Scaling?",
+        "to": "doc.purpose-flow"
+      },
+      {
+        "label": "How do you measure value for a customer?",
+        "to": "question.value"
+      },
+      {
+        "label": "Who checked the AI-assisted property list?",
+        "to": "question.validation"
+      },
+      {
+        "label": "Whose time does AI save?",
+        "to": "question.attention"
+      },
+      {
+        "label": "Did Bearing cause the increase in vehicle sales?",
+        "to": "question.credit"
+      },
+      {
+        "label": "Would linking the memo to records change decisions?",
+        "to": "study.portfolio"
+      },
+      {
+        "label": "How would the invoice study score a decision?",
+        "to": "study.measure"
+      },
+      {
+        "label": "Do links to original records help more under pressure?",
+        "to": "study.contrast"
+      },
+      {
+        "label": "When is a less expensive memo good enough?",
+        "to": "study.decision"
+      },
+      {
+        "label": "How would the next project kickoff change?",
+        "to": "study.return"
+      },
+      {
+        "label": "Organizational Alignment",
+        "to": "doc.organizational-alignment"
+      },
+      {
+        "label": "What could the team learn before a collections notice?",
+        "to": "study.organizational-alignment"
+      },
+      {
+        "label": "Could a successor apply the same lesson to a new problem?",
+        "to": "study.correction-transfer"
+      },
+      {
+        "label": "Aperture Portfolio Demo",
+        "to": "tech.aperture"
+      },
+      {
+        "label": "The Organizational Alignment walkthrough",
+        "to": "doc.organizational-alignment-l143"
+      },
+      {
+        "label": "The Aperture portfolio walkthrough",
+        "to": "tech.aperture"
+      },
+      {
+        "label": "The MyBearing & Compass walkthrough",
+        "to": "tech.bearing"
+      },
+      {
+        "label": "How do HELM, Atlas and Cortex work together?",
+        "to": "tech.hac"
+      },
+      {
+        "label": "What is HRNS?",
+        "to": "tech.hrns"
+      },
+      {
+        "label": "Why use Sales Cortex alongside a CRM?",
+        "to": "tech.sales-cortex"
+      },
+      {
+        "label": "How does this site connect claims to sources?",
+        "to": "tech.application-cortex"
+      },
+      {
+        "label": "What does Compass help a buyer compare?",
+        "to": "tech.compass"
+      },
+      {
+        "label": "When is a customer account recovered?",
+        "to": "case.account-recovery"
+      },
+      {
+        "label": "The Assembly of Elders walkthrough",
+        "to": "tech.aoe"
+      }
+    ],
+    "entryPoints": [
+      {
+        "id": "person.jason",
+        "title": "W. Jason Hearne"
+      },
+      {
+        "id": "method.sales",
+        "title": "One more question"
+      },
+      {
+        "id": "case.realpage",
+        "title": "The Platform Performance Review"
+      },
+      {
+        "id": "case.omission",
+        "title": "The missing apartment communities"
+      },
+      {
+        "id": "method.dragnet",
+        "title": "Dragnet"
+      },
+      {
+        "id": "question.value",
+        "title": "Who received the value of the sale?"
+      },
+      {
+        "id": "question.validation",
+        "title": "Who had to check the work?"
+      },
+      {
+        "id": "question.attention",
+        "title": "Whose time does AI save?"
+      },
+      {
+        "id": "question.credit",
+        "title": "Did Bearing cause the increase in sales?"
+      },
+      {
+        "id": "idea.alignment",
+        "title": "Organizational alignment · concept"
+      },
+      {
+        "id": "idea.wealth",
+        "title": "Inheritable wealth"
+      },
+      {
+        "id": "idea.withdrawal",
+        "title": "The thirteenth call"
+      },
+      {
+        "id": "idea.fatigue",
+        "title": "Cognitive fatigue"
+      },
+      {
+        "id": "idea.canon",
+        "title": "How a mistake becomes the rule"
+      },
+      {
+        "id": "tech.hac",
+        "title": "HAC · HELM, Atlas and Cortex"
+      },
+      {
+        "id": "method.unit",
+        "title": "An Operational Unit"
+      },
+      {
+        "id": "method.f3",
+        "title": "F3 · tracing a conclusion"
+      },
+      {
+        "id": "method.repair",
+        "title": "DAN and DIN · correcting errors"
+      },
+      {
+        "id": "method.learning",
+        "title": "Did the correction last?"
+      },
+      {
+        "id": "tech.cortex",
+        "title": "Cortex"
+      },
+      {
+        "id": "tech.aperture",
+        "title": "Aperture"
+      },
+      {
+        "id": "tech.bearing",
+        "title": "MyBearing & Compass"
+      },
+      {
+        "id": "case.seller",
+        "title": "One seller’s monthly vehicle sales"
+      },
+      {
+        "id": "tech.sales-cortex",
+        "title": "Sales Cortex"
+      },
+      {
+        "id": "tech.helm",
+        "title": "HELM · manager decisions"
+      },
+      {
+        "id": "method.evaluation",
+        "title": "Checking an AI agent’s decision"
+      },
+      {
+        "id": "skill.python",
+        "title": "Learning Python"
+      },
+      {
+        "id": "case.portfolio",
+        "title": "Two corrections, two different outcomes"
+      },
+      {
+        "id": "study.portfolio",
+        "title": "Would links to original records change a decision?"
+      },
+      {
+        "id": "study.measure",
+        "title": "What counts as a correct decision?"
+      },
+      {
+        "id": "study.contrast",
+        "title": "Do source links help more under pressure?"
+      },
+      {
+        "id": "study.decision",
+        "title": "When would the plain memo win?"
+      },
+      {
+        "id": "study.return",
+        "title": "What changes at the next kickoff?"
+      },
+      {
+        "id": "case.peek",
+        "title": "From a sales meeting to an ownership decision"
+      },
+      {
+        "id": "case.stealth",
+        "title": "One contract for an entire region"
+      },
+      {
+        "id": "case.realpage-deal",
+        "title": "RealPage’s 2014 Deal of the Year"
+      },
+      {
+        "id": "case.account-recovery",
+        "title": "Account recovery"
+      },
+      {
+        "id": "study.organizational-alignment",
+        "title": "What could a team know by day 59?"
+      },
+      {
+        "id": "study.correction-transfer",
+        "title": "Can a new colleague apply what the team learned?"
+      },
+      {
+        "id": "doc.letter",
+        "title": "Cover letter"
+      },
+      {
+        "id": "doc.resume",
+        "title": "Résumé"
+      },
+      {
+        "id": "doc.why-anthropic",
+        "title": "Why Anthropic?"
+      },
+      {
+        "id": "doc.purpose-flow",
+        "title": "What Are We Scaling?"
+      },
+      {
+        "id": "doc.organizational-alignment",
+        "title": "Organizational Alignment · paper"
+      },
+      {
+        "id": "tech.atlas",
+        "title": "Atlas · roles and authority"
+      },
+      {
+        "id": "tech.hrns",
+        "title": "HRNS · human and AI work"
+      },
+      {
+        "id": "tech.application-cortex",
+        "title": "About this Cortex"
+      },
+      {
+        "id": "tech.compass",
+        "title": "Compass"
+      },
+      {
+        "id": "person.contribution",
+        "title": "What Jason built"
+      },
+      {
+        "id": "tech.aoe",
+        "title": "Assembly of Elders"
+      }
+    ],
+    "workedExamples": {
+      "tech.hac": [
+        "Can Sales promise a date?",
+        "Consider a property where the customer has paid the invoice but a site employee still cannot export a required file. Billing can verify the payment. The employee can verify whether the export works. What can an account manager responsibly promise?",
+        "Atlas identifies who can authorize the export and who must test it. Cortex connects the request and its evidence to the property. HELM presents the outstanding decision. A payment receipt alone cannot establish that the site is ready."
+      ],
+      "tech.aperture": [
+        "What did the buyer do next?",
+        "Regional marketing managers made well over 100 commitments to present a value brief to ownership for the 2027 budget, according to Jason. He separately tracked briefs sent to ownership representing $857,000 of the $6.33 million in opportunities he pursued. Submission was a step toward a decision. It did not establish that an owner had approved funding or that a sale had closed.",
+        "The conversation depended on the audience. For Marketing, SpeedToLease described the time an apartment spent on the market. For Operations, Jason modeled how a shorter vacancy might affect income after operating expenses.",
+        "A property with zero tours recorded and a property with missing records can both appear empty in a report. Only the first supports a statement about observed activity. Jason required the tool to preserve that distinction.",
+        "In the walkthrough, five properties appear in the coverage view and only three have the inputs for a dollar comparison. The buyer can still see the other two. Treating them as zero would change the investment case for the wrong reason.",
+        "The historical vacancy figure and the coverage target serve different purposes. Neither establishes that a new property will improve. A buyer can challenge the assumptions and see how the recommendation changes."
+      ],
+      "study.organizational-alignment": [
+        "What would count as a better decision?",
+        "A team can be right to collect an unpaid balance or to pause a disputed item. The proposed study would set acceptable responses before scoring. Every team must still send the required notice.",
+        "Reviewers would receive a common response format with identifying cues removed. If the wording gives away how a team worked, the reviewers’ guesses about assignment would help identify a possible bias. The experiment tests the shared view and feedback together."
+      ],
+      "study.measure": [
+        "One case, scored two ways",
+        "If a record already identifies the required approver, asking the customer to supply that name again would fail the proposed test. If two current agreements conflict and no authorized decision is on file, referring the case to the owner could be the correct response."
+      ],
+      "question.validation": [
+        "What the client’s correction established",
+        "Checking a list from top to bottom can tell you whether the people on it belong there. It cannot reveal a person who never appeared. An independent check needs a starting population, an explicit inclusion rule and a way to flag cases where the population itself is uncertain."
+      ],
+      "tech.hrns": [
+        "Why the approach changed",
+        "The original design put procedures and relevant evidence within the operator’s reach. The later approach asked which steps an agent could perform on the operator’s behalf. A person still had to decide what success meant and what the agent had permission to do."
+      ],
+      "tech.application-cortex": [
+        "What the search does",
+        "Ask matches your words to questions and topics in the collection. It opens an existing entry. Original passages are linked so you can check whether the entry supports the conclusion you had in mind."
+      ],
+      "method.evaluation": [
+        "What the comparison can establish",
+        "A missing instruction can arise because the reader never received it, or because the reader saw it and failed to use it. Recording the actual passages each reader received made those two explanations distinguishable."
+      ],
+      "case.peek": [
+        "What counted as progress?",
+        "The milestone was a brief sent to ownership for budget consideration. It tells us how far the opportunity had progressed. It cannot establish whether an owner approved the budget, a contract was signed or a property earned additional income.",
+        "Jason would normally have expected a larger share of the pipeline to reach that stage. He considered the progress meaningful given the absence of an active relationship when he took over the account. That comparison reflects his professional judgment."
+      ]
+    },
+    "contributions": {
+      "overview": "person.contribution",
+      "programming": "skill.python",
+      "projects": [
+        "case.realpage",
+        "tech.aperture",
+        "tech.sales-cortex",
+        "tech.bearing",
+        "tech.compass",
+        "tech.hrns",
+        "tech.hac",
+        "tech.helm",
+        "tech.atlas",
+        "tech.cortex",
+        "method.evaluation",
+        "skill.python",
+        "tech.aoe"
+      ]
+    }
   }
 }
