@@ -246,6 +246,21 @@
     content:"";width:15px;height:15px;background:currentColor;flex:none;
     clip-path:polygon(0 0,42% 0,42% 42%,0 42%,0 0,58% 0,100% 0,100% 42%,58% 42%,58% 0,0 0,0 58%,42% 58%,42% 100%,0 100%,0 58%,58% 58%,100% 58%,100% 100%,58% 100%,58% 58%,0 58%);
   }
+  @media (forced-colors:none) {
+    .cortex-explore::before {
+      --pane:linear-gradient(currentColor,currentColor);
+      --layer:3px;
+      clip-path:none;
+      background:var(--pane) left top,var(--pane) right top,var(--pane) left bottom,var(--pane) right bottom;
+      background-size:42% 42%;
+      background-repeat:no-repeat;
+      border-radius:1.5px;
+      transform:translateY(-2.5px) scaleY(.62) rotate(45deg);
+      box-shadow:var(--layer) var(--layer) 0 -0.5px #0d0c1f75,
+                 calc(2 * var(--layer)) calc(2 * var(--layer)) 0 -1px #0d0c1f42;
+      pointer-events:none;
+    }
+  }
   .cortex-ask-row :is(.cortex-explore,.cortex-submit), .cortex-exhibit-actions button, #cortex-walkthrough button {
     background:var(--cx-accent);color:var(--wjh-ink);
     border:1px solid #04d2c6;
@@ -269,11 +284,11 @@
     background:var(--cortex-key);
     clip-path:polygon(0 44%,74% 44%,42% 12%,51% 3%,98% 50%,51% 97%,42% 88%,74% 56%,0 56%);
   }
-  .cortex-starters button:nth-last-child(-n+2) {
+  .cortex-starters button:nth-last-child(-n+4) {
     background:linear-gradient(96deg,var(--cortex-teal-wash),transparent 72%),var(--cx-tile);
     border-color:color-mix(in srgb,var(--cortex-key) 47%,var(--cortex-line));
   }
-  .cortex-starters button:nth-last-child(-n+2)::after,.cortex-exhibit-actions button::before {
+  .cortex-starters button:nth-last-child(-n+4)::after,.cortex-exhibit-actions button::before {
     content:"";display:inline-block;flex:none;width:14px;height:16px;
     clip-path:polygon(15% 4%,96% 50%,15% 96%);
   }
@@ -363,12 +378,34 @@
   .cortex-ask-row :is(.cortex-explore,.cortex-submit):hover,.cortex-exhibit-actions button:hover,#cortex-walkthrough button:hover {background:linear-gradient(125deg,#77eee0,#18dcd0)}
   .cortex-exhibit-actions a:hover,.paper .cortex-document-links a:hover,#cortex-walkthrough-full:hover {text-decoration:underline;text-underline-offset:3px}
 }
-@media screen and (prefers-reduced-motion:no-preference) {
-  :is(.cortex-ask-row button,.cortex-explore,.cortex-starters button,.cortex-exhibit-actions>*,.cortex-document-links a,#explore .thoughts a,#cortex-walkthrough header :is(a,button)) {transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
-  @media (hover:hover) {
-    :is(.cortex-ask-row button,.cortex-explore,.cortex-starters button,.cortex-exhibit-actions>*,.cortex-document-links a,#explore .thoughts a,#cortex-walkthrough header :is(a,button)):hover {transform:translateY(-2px);box-shadow:var(--cx-lift)}
+@media screen and (prefers-reduced-motion:no-preference) and (forced-colors:none) {
+  :root {
+    --wjh-respond: 140ms;
+    --wjh-reveal: 240ms;
+    --wjh-settle: cubic-bezier(.2, .8, .2, 1);
+    --wjh-lift: 2px;
+    --wjh-gap: 4px;
   }
-  :is(.cortex-ask-row button,.cortex-explore,.cortex-starters button,.cortex-exhibit-actions>*,.cortex-document-links a,#explore .thoughts a,#cortex-walkthrough header :is(a,button)):active {transform:translateY(1px);box-shadow:var(--cx-press)}
+  :is(.cortex-ask-row button,.cortex-explore,.cortex-starters button,.cortex-exhibit-actions>*,.cortex-document-links a,#explore .thoughts a,#cortex-walkthrough header :is(a,button)) {
+    transition:box-shadow var(--wjh-respond) var(--wjh-settle),border-color var(--wjh-respond) var(--wjh-settle);
+  }
+  .cortex-explore::before {
+    transition:box-shadow var(--wjh-reveal) var(--wjh-settle),transform var(--wjh-reveal) var(--wjh-settle);
+  }
+  .cortex-starters button::after,#explore .thoughts a::after,.cortex-exhibit-actions button::before,.cortex-submit span {
+    transition:transform var(--wjh-respond) var(--wjh-settle);
+  }
+  :is(.cortex-ask-row button,.cortex-explore,.cortex-starters button,.cortex-exhibit-actions>*,.cortex-document-links a,#explore .thoughts a,#cortex-walkthrough header :is(a,button)):focus-visible {box-shadow:var(--cx-lift)}
+  .cortex-explore:focus-visible::before {--layer:calc(3px + var(--wjh-gap) / 2);transform:translateY(-4px) scaleY(.62) rotate(45deg)}
+  :is(.cortex-starters button,#explore .thoughts a):focus-visible::after {transform:translateX(var(--wjh-lift))}
+  @media (hover:hover) and (pointer:fine) {
+    :is(.cortex-ask-row button,.cortex-explore,.cortex-starters button,.cortex-exhibit-actions>*,.cortex-document-links a,#explore .thoughts a,#cortex-walkthrough header :is(a,button)):hover {box-shadow:var(--cx-lift)}
+    .cortex-explore:hover::before {--layer:calc(3px + var(--wjh-gap) / 2);transform:translateY(-4px) scaleY(.62) rotate(45deg)}
+    :is(.cortex-starters button,#explore .thoughts a):hover::after {transform:translateX(var(--wjh-lift))}
+  }
+  :is(.cortex-ask-row button,.cortex-explore,.cortex-starters button,.cortex-exhibit-actions>*,.cortex-document-links a,#explore .thoughts a,#cortex-walkthrough header :is(a,button)):active {box-shadow:var(--cx-press)}
+  .cortex-explore:active::before {--layer:var(--wjh-lift);transform:translateY(-1.5px) scaleY(.62) rotate(45deg)}
+  :is(.cortex-starters button,#explore .thoughts a):active::after,.cortex-exhibit-actions button:active::before,.cortex-submit:active span {transform:scale(.9)}
 }
 @media screen and (max-width:845px) {
   #nav .index,#nav .group summary {min-height:44px}
