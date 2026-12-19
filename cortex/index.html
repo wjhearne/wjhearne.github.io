@@ -546,6 +546,17 @@
     max-inline-size: 5.5rem;
   }
 }
+@media screen {
+  :root[data-cortex-view="ask"] .cortex-path {flex-wrap:wrap}
+  .cortex-path .cortex-confirm {
+    margin:-10px 0 -10px auto;min-height:44px;padding:0 3px;
+    border:0;background:transparent;box-shadow:none;color:var(--cortex-key);
+    cursor:pointer;font:700 14px/1.2 Urbanist,Arial,sans-serif;
+  }
+  .cortex-confirm:is(:hover,:focus-visible) {text-decoration:underline;text-underline-offset:3px}
+  .cortex-starters button[aria-current="true"] {outline:2px solid var(--cortex-key);outline-offset:1px}
+  #cortex-status:has(.cortex-sr-only) {margin:0}
+}
 </style></head>
 <body>
 
@@ -621,7 +632,25 @@ M.useEffect(()=>{
   update();
   return ()=>query.removeEventListener("change",update);
 },[]);
+const [starterIndex,setStarterIndex]=M.useState(-1);
+const cycling=!n&&starterIndex>=0;
+function cycleStarter(event){
+  if(n||(!cycling&&u.trim())||!Qd.length)return;
+  event.preventDefault();
+  const next=(starterIndex+1)%Qd.length;
+  setStarterIndex(next);
+  i(Qd[next]);
+  a("");
+}
+M.useLayoutEffect(()=>{
+  if(cycling){
+    I.current.focus({preventScroll:true});
+    I.current.select();
+    I.current.scrollLeft=0;
+  }
+},[cycling,starterIndex]);
 function d(hash){
+  setStarterIndex(-1);
   t({hash});
   a("");
   h(exploreHash.current===hash&&narrowReader());
@@ -632,7 +661,7 @@ _.preventDefault();
 if(T.id==="cortex-home")S(null);
 const hash=T.getAttribute("href");
 exploreHash.current=T.classList.contains("cortex-explore")&&narrowReader()?hash:null;
-v(hash.slice(1));}function z(){const _=l==="light"?"dark":"light";o(_);try{localStorage.setItem(mc,_)}catch{}}function P(_){var je,We,xt,At;(je=c.current)==null||je.cancel(),(We=window.matchMedia)!=null&&We.call(window,"(prefers-reduced-motion: reduce)").matches||(c.current=(At=(xt=f.current).animate)==null?void 0:At.call(xt,[{opacity:1,easing:"step-end"},{opacity:0,offset:.55},{opacity:0}],{duration:440,iterations:2}));const T=_.trim();if(!T){I.current.focus();return}const[Z]=Jd(T,n==null?void 0:n.context);if(!Z){i(T),a("No matching source. Try a shorter question, a role, or a project name."),I.current.focus();return}S({id:Z.to,text:T}),v(Z.to)}function L(_){var T;!((T=_.relatedTarget)!=null&&T.closest("#prompt-hints"))&&_.relatedTarget!==I.current&&y(!1)}return k.createElement("div",{className:"cortex-react-screen",onClick:E},k.createElement("header",{className:"cortex-header"},k.createElement("a",{id:"cortex-home",className:"cortex-brand",href:"#","aria-label":".wjh Cortex home"},k.createElement("span",{className:"cortex-wordmark"},k.createElement("b",null,"."),"wjh"),k.createElement("span",{className:"cortex-divider","aria-hidden":"true"}),k.createElement("span",null,"Cortex")),!n&&k.createElement("button",{id:"cortex-theme",type:"button",role:"switch","aria-label":"Space Fog light theme",title:"Use the light reading theme","aria-checked":l==="light",onClick:z},"Space Fog ",k.createElement("span",{"aria-hidden":"true"}))),k.createElement("section",{className:"cortex-entry","aria-label":"Ask Cortex"},k.createElement("h1",null,"What would you like to know about Jason’s work?"),k.createElement("form",{id:"cortex-form",className:"cortex-form",role:"search",onSubmit:_=>{_.preventDefault(),P(u)}},k.createElement("p",{className:"cortex-path"},k.createElement("code",null,"CORTEX",k.createElement("span",null,":/"),"wjh/work"),k.createElement("span",{ref:f,className:"cortex-terminal-cursor","aria-hidden":"true"})),k.createElement("label",{className:"cortex-sr-only",htmlFor:"filter"},"Ask about Jason’s work"),k.createElement("span",{id:"cortex-scope",className:"cortex-sr-only"},"Search Jason Hearne’s projects, career and five application documents."),k.createElement("div",{className:"cortex-ask-row"},!n&&k.createElement("a",{className:"cortex-action cortex-explore",href:"#"+dc},"Explore topics"),k.createElement("div",{className:"cortex-composer"},k.createElement("span",{className:"cortex-caret","aria-hidden":"true"},"›"),k.createElement("input",{ref:I,id:"filter",type:"search",placeholder:shortAsk?"Ask…":"Ask about a project, case or idea…",autoComplete:"off","aria-describedby":"cortex-scope",value:u,onFocus:()=>y(!0),onBlur:L,onChange:_=>{i(_.target.value),a("")},onKeyDown:_=>{_.nativeEvent.isComposing||(_.key==="Enter"&&(_.preventDefault(),P(u)),_.key==="Escape"&&(i(""),a("")))}})),k.createElement("button",{className:"cortex-submit",type:"submit"},"Ask ",k.createElement("span",{"aria-hidden":"true"},"↵"))),k.createElement("div",{className:"cortex-toolbar"},k.createElement("nav",{"aria-label":"Reader"},k.createElement("button",{id:"menu",className:"cortex-action",type:"button","aria-controls":n?"nav":void 0,"aria-expanded":p,onClick:()=>h(!p)},"Topics"))),k.createElement("p",{id:"cortex-status",role:"status"},s)),k.createElement("div",{className:"cortex-starters",role:"group","aria-label":"Suggested questions"},Qd.map(_=>k.createElement("button",{key:_,type:"button",onClick:()=>P(_)},_)))),n&&k.createElement("div",{className:"layout"},k.createElement(ep,{article:n.article,navigation:e,open:p,guide:r,theme:l,toggleTheme:z,showHints:m&&!u.trim(),navigate:v,keepHints:L}),k.createElement(op,{route:n,guide:r,question:(w==null?void 0:w.id)===n.id?w.text:""})))}sc(document.getElementById("cortex-app")).render(k.createElement(ip,null))})();
+v(hash.slice(1));}function z(){const _=l==="light"?"dark":"light";o(_);try{localStorage.setItem(mc,_)}catch{}}function P(_){var je,We,xt,At;(je=c.current)==null||je.cancel(),(We=window.matchMedia)!=null&&We.call(window,"(prefers-reduced-motion: reduce)").matches||(c.current=(At=(xt=f.current).animate)==null?void 0:At.call(xt,[{opacity:1,easing:"step-end"},{opacity:0,offset:.55},{opacity:0}],{duration:440,iterations:2}));const T=_.trim();if(!T){I.current.focus();return}const[Z]=Jd(T,n==null?void 0:n.context);if(!Z){i(T),a("No matching source. Try a shorter question, a role, or a project name."),I.current.focus();return}S({id:Z.to,text:T}),v(Z.to)}function L(_){var T;!((T=_.relatedTarget)!=null&&T.closest("#prompt-hints"))&&_.relatedTarget!==I.current&&y(!1)}return k.createElement("div",{className:"cortex-react-screen",onClick:E},k.createElement("header",{className:"cortex-header"},k.createElement("a",{id:"cortex-home",className:"cortex-brand",href:"#","aria-label":".wjh Cortex home"},k.createElement("span",{className:"cortex-wordmark"},k.createElement("b",null,"."),"wjh"),k.createElement("span",{className:"cortex-divider","aria-hidden":"true"}),k.createElement("span",null,"Cortex")),!n&&k.createElement("button",{id:"cortex-theme",type:"button",role:"switch","aria-label":"Space Fog light theme",title:"Use the light reading theme","aria-checked":l==="light",onClick:z},"Space Fog ",k.createElement("span",{"aria-hidden":"true"}))),k.createElement("section",{className:"cortex-entry","aria-label":"Ask Cortex"},k.createElement("h1",null,"What would you like to know about Jason’s work?"),k.createElement("form",{id:"cortex-form",className:"cortex-form",role:"search",onSubmit:_=>{_.preventDefault(),P(u)}},k.createElement("p",{className:"cortex-path"},k.createElement("code",null,"CORTEX",k.createElement("span",null,":/"),"wjh/work"),k.createElement("span",{ref:f,className:"cortex-terminal-cursor","aria-hidden":"true"}),cycling&&k.createElement("button",{type:"button",className:"cortex-confirm",onClick:()=>P(u),"aria-label":"Enter to explore "+u},"↵ Enter to explore")),k.createElement("label",{className:"cortex-sr-only",htmlFor:"filter"},"Ask about Jason’s work"),k.createElement("span",{id:"cortex-scope",className:"cortex-sr-only"},"Search Jason Hearne’s projects, career and five application documents."),k.createElement("div",{className:"cortex-ask-row"},!n&&k.createElement("a",{className:"cortex-action cortex-explore",href:"#"+dc},"Explore topics"),k.createElement("div",{className:"cortex-composer"},k.createElement("span",{className:"cortex-caret","aria-hidden":"true"},"›"),k.createElement("input",{ref:I,id:"filter",type:"search",placeholder:shortAsk?"Ask…":"Ask about a project, case or idea…",autoComplete:"off","aria-describedby":"cortex-scope",value:u,onFocus:()=>y(!0),onBlur:L,onChange:_=>{setStarterIndex(-1),i(_.target.value),a("")},onKeyDown:_=>{_.nativeEvent.isComposing||(_.key==="Enter"&&(_.preventDefault(),P(u)),_.key==="Escape"&&(setStarterIndex(-1),i(""),a("")))}})),k.createElement("button",{className:"cortex-submit",type:"submit",onClick:n?void 0:cycleStarter},"Ask ",k.createElement("span",{"aria-hidden":"true"},"↵"))),k.createElement("div",{className:"cortex-toolbar"},k.createElement("nav",{"aria-label":"Reader"},k.createElement("button",{id:"menu",className:"cortex-action",type:"button","aria-controls":n?"nav":void 0,"aria-expanded":p,onClick:()=>h(!p)},"Topics"))),k.createElement("p",{id:"cortex-status",role:"status"},cycling?k.createElement("span",{className:"cortex-sr-only"},u):s)),k.createElement("div",{className:"cortex-starters",role:"group","aria-label":"Suggested questions"},Qd.map((_,index)=>k.createElement("button",{key:_,type:"button","aria-current":cycling&&index===starterIndex?"true":void 0,onClick:()=>P(_)},_)))),n&&k.createElement("div",{className:"layout"},k.createElement(ep,{article:n.article,navigation:e,open:p,guide:r,theme:l,toggleTheme:z,showHints:m&&!u.trim(),navigate:v,keepHints:L}),k.createElement(op,{route:n,guide:r,question:(w==null?void 0:w.id)===n.id?w.text:""})))}sc(document.getElementById("cortex-app")).render(k.createElement(ip,null))})();
 </script>
 <dialog id="cortex-walkthrough" aria-labelledby="cortex-walkthrough-title">
   <header>
