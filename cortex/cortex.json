@@ -53,6 +53,12 @@
       "date": "2026-12-18",
       "credit": "Jason Hearne led the research and takes responsibility for the text. His AI collaborator challenged assumptions, synthesized discussions, helped develop the comparison and drafted portions of the analysis and manuscript. The study remains unrun.",
       "sha256": "A61DB36790FDA34F0F62FD617FF32D404AE5E9510FD057EE65446395464CC6C5"
+    },
+    "assembly": {
+      "file": "exhibits/Assembly-of-Elders.html",
+      "title": "Assembly of Elders Walkthrough",
+      "credit": "Jason Hearne’s decision tool. The rate discussion and outcome weights are illustrative.",
+      "sha256": "26F05B4E22EB4FE41AF9F0D63449F410533DA4DAF62EF6CC611C23D9404B56B2"
     }
   },
   "nodes": {
@@ -1317,7 +1323,8 @@
         "Semantics": {
           "context": "Jason designed Sales Cortex and directed its development. Sellers can use deal history and customer commitments to prioritize follow-up and review forecasts.",
           "bindingIds": [
-            "bind.interviewer.tech.sales"
+            "bind.interviewer.tech.sales",
+            "bind.interviewer.aoe.sales-cortex"
           ],
           "terms": []
         }
@@ -1368,7 +1375,8 @@
           "context": "Jason directed two blind comparisons. Reviewers assessed the answers without knowing which method produced them. One agent cited the right source but missed the instruction to choose the less expensive option when outcomes were equal.",
           "bindingIds": [
             "bind.interviewer.method.independent",
-            "bind.interviewer.tech.evaluation"
+            "bind.interviewer.tech.evaluation",
+            "bind.interviewer.aoe.evaluation"
           ],
           "terms": []
         }
@@ -2029,6 +2037,77 @@
             "correction-transfer"
           ]
         }
+      }
+    },
+    "tech.aoe": {
+      "kind": "technology",
+      "label": "Assembly of Elders",
+      "status": "Decision support",
+      "layers": {
+        "Source": [
+          {
+            "ref": "assembly",
+            "line": 153,
+            "heading": "Council Hall",
+            "anchor": "A software company wants to raise the rate on a national contract. Its client manages properties for several owners. The account team thinks the relationship is strong."
+          },
+          {
+            "ref": "assembly",
+            "line": 162,
+            "heading": "Illustrative Debate",
+            "anchor": "Our contact may like the software and still be wary of the increase. They have to hear our case, then make it to each owner."
+          },
+          {
+            "ref": "assembly",
+            "line": 184,
+            "heading": "Council Brief",
+            "anchor": "01 Suggestions in Context"
+          },
+          {
+            "ref": "assembly",
+            "line": 202,
+            "heading": "Council Brief",
+            "anchor": "Example weights for one decision at day 30. No council run or client data supplied these figures."
+          },
+          {
+            "ref": "assembly",
+            "line": 205,
+            "heading": "Council Brief",
+            "anchor": "03 Council TLDR Expect a guarded response. Your client may like the software and still resent having to defend a higher bill. Give them a case they can take to each owner before you ask them to back the increase."
+          }
+        ],
+        "Semantics": {
+          "context": "Jason built Assembly of Elders to bring different ways of thinking to the same decision. The person asking the question supplies the scenario and source material, then chooses a model and how much reasoning effort to use.",
+          "bindingIds": [
+            "bind.interviewer.aoe.sales-cortex",
+            "bind.interviewer.aoe.evaluation"
+          ],
+          "terms": []
+        }
+      },
+      "exhibit": {
+        "title": "Assembly of Elders Walkthrough",
+        "path": "exhibits/Assembly-of-Elders.html",
+        "sha256": "26F05B4E22EB4FE41AF9F0D63449F410533DA4DAF62EF6CC611C23D9404B56B2",
+        "slides": 3,
+        "context": "Two product screens and an illustrative council brief on a national contract rate increase.",
+        "chapters": [
+          {
+            "title": "Council Hall",
+            "start": 1,
+            "anchor": "hall"
+          },
+          {
+            "title": "Question and Debate",
+            "start": 2,
+            "anchor": "debate"
+          },
+          {
+            "title": "Council Brief",
+            "start": 3,
+            "anchor": "brief"
+          }
+        ]
       }
     }
   },
@@ -4079,6 +4158,52 @@
         }
       ],
       "scope": "Related research, distinct proposed comparisons"
+    },
+    {
+      "id": "bind.interviewer.aoe.sales-cortex",
+      "from": "tech.sales-cortex",
+      "relation": "related_to",
+      "inverse": "related_to",
+      "to": "tech.aoe",
+      "source": "assembly",
+      "passages": [
+        {
+          "ref": "assembly",
+          "line": 153,
+          "heading": "Council Hall",
+          "anchor": "A software company wants to raise the rate on a national contract. Its client manages properties for several owners. The account team thinks the relationship is strong."
+        },
+        {
+          "ref": "interviewResume",
+          "line": 67,
+          "heading": "## Applied AI Projects and Engineering Leadership",
+          "anchor": "Sales Cortex · Designed and directed development of an AI-assisted workspace to help sellers use deal history and customer commitments to prioritize follow-up and review forecasts."
+        }
+      ],
+      "scope": "Account planning"
+    },
+    {
+      "id": "bind.interviewer.aoe.evaluation",
+      "from": "method.evaluation",
+      "relation": "related_to",
+      "inverse": "related_to",
+      "to": "tech.aoe",
+      "source": "assembly",
+      "passages": [
+        {
+          "ref": "assembly",
+          "line": 162,
+          "heading": "Illustrative Debate",
+          "anchor": "Our contact may like the software and still be wary of the increase. They have to hear our case, then make it to each owner."
+        },
+        {
+          "ref": "interviewResume",
+          "line": 61,
+          "heading": "## Applied AI Projects and Engineering Leadership",
+          "anchor": "I decide which tasks to automate and where human judgment is essential. I translate business rules into software requirements and acceptance tests, direct AI agents to build individual components and assign independent agents to verify the results against source records."
+        }
+      ],
+      "scope": "AI reasoning"
     }
   ],
   "views": {
@@ -4128,7 +4253,8 @@
         "doc.organizational-alignment",
         "case.account-recovery",
         "study.organizational-alignment",
-        "study.correction-transfer"
+        "study.correction-transfer",
+        "tech.aoe"
       ],
       "bindings": [
         "bind.interviewer.resume",
@@ -4201,7 +4327,9 @@
         "bind.interviewer.alignment.transfer",
         "bind.interviewer.alignment.unit",
         "bind.interviewer.alignment.theme",
-        "bind.interviewer.alignment.companion"
+        "bind.interviewer.alignment.companion",
+        "bind.interviewer.aoe.sales-cortex",
+        "bind.interviewer.aoe.evaluation"
       ],
       "terms": [
         "value",
@@ -4228,8 +4356,7 @@
         "married-data",
         "correction-transfer"
       ],
-      "source": "Jason Hearne’s Application Cortex · five-document selection",
-      "rule": "Follow a relationship in either direction, then inspect the cited source. Separate observation, hypothesis and proposed research."
+      "source": "Jason Hearne’s Application Cortex · five-document selection"
     }
   },
   "semantics": {
@@ -4980,6 +5107,7 @@
         "tech.hac",
         "tech.bearing",
         "tech.sales-cortex",
+        "tech.aoe",
         "tech.helm",
         "skill.python"
       ],
@@ -5028,7 +5156,8 @@
     "optionalWalkthroughs": [
       "doc.organizational-alignment",
       "tech.aperture",
-      "tech.bearing"
+      "tech.bearing",
+      "tech.aoe"
     ]
   }
 }
