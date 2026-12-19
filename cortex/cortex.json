@@ -43,7 +43,7 @@
   "status": "Applicant portfolio · selected evidence",
   "scope": {
     "parentFrame": "person.jason",
-    "viewSource": "Jason Hearne’s Application Cortex R6 · five-document selection",
+    "viewSource": "Jason Hearne’s Application Cortex · five-document selection",
     "purpose": "Follow the client from the value projected at the sale to the work and the outcome on both sides of it.",
     "boundary": "Five documents distinguish completed work, illustrative cases and two unrun studies."
   },
@@ -2153,10 +2153,10 @@
         }
       ],
       "scope": "Career",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.letter",
@@ -2180,10 +2180,10 @@
         }
       ],
       "scope": "Motivation",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.why",
@@ -2207,10 +2207,10 @@
         }
       ],
       "scope": "Motivation",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.essay",
@@ -2234,10 +2234,10 @@
         }
       ],
       "scope": "Proposal",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.realpage.credit",
@@ -2261,10 +2261,10 @@
         }
       ],
       "scope": "Joint credit",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.realpage.career",
@@ -2282,10 +2282,10 @@
         }
       ],
       "scope": "Sales practice",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.realpage.letter",
@@ -2315,10 +2315,10 @@
         }
       ],
       "scope": "Joint credit",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.method.sales",
@@ -2354,10 +2354,10 @@
         }
       ],
       "scope": "Practice",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.sales.value",
@@ -2387,10 +2387,10 @@
         }
       ],
       "scope": "Practice",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.value.letter",
@@ -2420,10 +2420,10 @@
         }
       ],
       "scope": "Value",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.value.why",
@@ -2459,10 +2459,10 @@
         }
       ],
       "scope": "Client’s perspective",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.value.client",
@@ -2498,10 +2498,10 @@
         }
       ],
       "scope": "Across roles",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.value.check",
@@ -2531,10 +2531,10 @@
         }
       ],
       "scope": "Intent",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.omission.account",
@@ -2564,10 +2564,10 @@
         }
       ],
       "scope": "Responsibility",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.omission.why",
@@ -2597,10 +2597,10 @@
         }
       ],
       "scope": "Workbook review",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.omission.coverage",
@@ -2642,10 +2642,10 @@
         }
       ],
       "scope": "Coverage",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.omission.check",
@@ -2675,10 +2675,10 @@
         }
       ],
       "scope": "Client labor",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.method.independent",
@@ -2708,10 +2708,10 @@
         }
       ],
       "scope": "Distinct purposes",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.attention.question",
@@ -2765,10 +2765,10 @@
         }
       ],
       "scope": "Research",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.why.attention",
@@ -2828,10 +2828,10 @@
         }
       ],
       "scope": "Research",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.attention.validation",
@@ -2873,10 +2873,10 @@
         }
       ],
       "scope": "Validation burden",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.attention.essay",
@@ -2912,10 +2912,10 @@
         }
       ],
       "scope": "Attention",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.attention.withdrawal",
@@ -2951,10 +2951,10 @@
         }
       ],
       "scope": "Alternative explanations",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.study.illustration",
@@ -2996,10 +2996,10 @@
         }
       ],
       "scope": "Correction counts alone cannot establish withdrawal",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.illustration.canon",
@@ -3035,10 +3035,10 @@
         }
       ],
       "scope": "Hypothetical",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.canon.measure",
@@ -3074,10 +3074,10 @@
         }
       ],
       "scope": "Evidence",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.alignment.essay",
@@ -3113,10 +3113,10 @@
         }
       ],
       "scope": "Organizational alignment",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.alignment.hac",
@@ -3134,10 +3134,10 @@
         }
       ],
       "scope": "Design",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.hac.credit",
@@ -3155,10 +3155,10 @@
         }
       ],
       "scope": "Design",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.hac.unit",
@@ -3182,10 +3182,10 @@
         }
       ],
       "scope": "Method",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.unit.f3",
@@ -3227,10 +3227,10 @@
         }
       ],
       "scope": "F3",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.portfolio.f3",
@@ -3266,10 +3266,10 @@
         }
       ],
       "scope": "Hypothetical comparison under stated assumptions",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.f3.repair",
@@ -3293,10 +3293,10 @@
         }
       ],
       "scope": "Authorized response",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.repair.next",
@@ -3320,10 +3320,10 @@
         }
       ],
       "scope": "Recheck",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.learning.cortex",
@@ -3347,10 +3347,10 @@
         }
       ],
       "scope": "Verified findings",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.f3.cortex",
@@ -3374,10 +3374,10 @@
         }
       ],
       "scope": "A verified Finding may become a Feature at the next level of oversight",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.cortex.design",
@@ -3395,10 +3395,10 @@
         }
       ],
       "scope": "Design",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.cortex.exchange",
@@ -3428,10 +3428,10 @@
         }
       ],
       "scope": "Proposed exchange",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.aperture.project",
@@ -3455,10 +3455,10 @@
         }
       ],
       "scope": "AI implementation",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.aperture.letter",
@@ -3476,10 +3476,10 @@
         }
       ],
       "scope": "Design",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.aperture.career",
@@ -3497,10 +3497,10 @@
         }
       ],
       "scope": "Design",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.tech.sales",
@@ -3518,10 +3518,10 @@
         }
       ],
       "scope": "Applied AI",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.tech.helm",
@@ -3539,10 +3539,10 @@
         }
       ],
       "scope": "Applied AI",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.tech.evaluation",
@@ -3566,10 +3566,10 @@
         }
       ],
       "scope": "Agent evaluation",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.tech.python",
@@ -3593,10 +3593,10 @@
         }
       ],
       "scope": "Learning Python",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.tech.bearing",
@@ -3614,10 +3614,10 @@
         }
       ],
       "scope": "Applied AI",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.seller.sequence",
@@ -3641,10 +3641,10 @@
         }
       ],
       "scope": "Bearing only",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.seller.credit",
@@ -3674,10 +3674,10 @@
         }
       ],
       "scope": "Causality open",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.seller.letter",
@@ -3701,10 +3701,10 @@
         }
       ],
       "scope": "Attribution",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.credit.study",
@@ -3740,10 +3740,10 @@
         }
       ],
       "scope": "Separate comparisons in sales and implementation",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.study.design",
@@ -3779,10 +3779,10 @@
         }
       ],
       "scope": "Proposed study",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.study.essay",
@@ -3812,10 +3812,10 @@
         }
       ],
       "scope": "Unrun proposal",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.study.measure",
@@ -3839,10 +3839,10 @@
         }
       ],
       "scope": "Proposed scoring",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.study.validation",
@@ -3872,10 +3872,10 @@
         }
       ],
       "scope": "Score redundant requests separately from the time clients spend checking",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.study.contrast",
@@ -3899,10 +3899,10 @@
         }
       ],
       "scope": "Primary comparison",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.study.limit",
@@ -3932,10 +3932,10 @@
         }
       ],
       "scope": "Fatigue remains unproved",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.withdrawal.explanation",
@@ -3959,10 +3959,10 @@
         }
       ],
       "scope": "Alternative explanations remain open",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.study.decision",
@@ -3992,10 +3992,10 @@
         }
       ],
       "scope": "Cost and exceptions",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.study.return",
@@ -4025,10 +4025,10 @@
         }
       ],
       "scope": "Fresh portfolios",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.study.wealth",
@@ -4058,10 +4058,10 @@
         }
       ],
       "scope": "Proposed follow-up",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.study.next",
@@ -4085,10 +4085,10 @@
         }
       ],
       "scope": "Proposed recurrence test",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.career.peek",
@@ -4136,10 +4136,10 @@
         }
       ],
       "scope": "Peek · National adoption and expansion",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.career.stealth",
@@ -4205,10 +4205,10 @@
         }
       ],
       "scope": "Stealth Monitoring and ECAM · Atlantic Region contract",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.career.realpage-deal",
@@ -4256,10 +4256,10 @@
         }
       ],
       "scope": "RealPage · 2014 Deal of the Year",
-      "basis": "Read the linked passages together.",
+      "basis": "Linked source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, evidence, contribution, purpose or audience."
+      "recheck": "Passage, evidence, contribution, purpose, audience"
     },
     {
       "id": "bind.interviewer.alignment.authorship",
@@ -4283,10 +4283,10 @@
         }
       ],
       "scope": "Authorship and AI assistance",
-      "basis": "Read the cited passages in context.",
+      "basis": "Cited source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, attribution, evidence or audience."
+      "recheck": "Passage, attribution, evidence, audience"
     },
     {
       "id": "bind.interviewer.alignment.case",
@@ -4310,10 +4310,10 @@
         }
       ],
       "scope": "Fictional case",
-      "basis": "Read the cited passages in context.",
+      "basis": "Cited source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, attribution, evidence or audience."
+      "recheck": "Passage, attribution, evidence, audience"
     },
     {
       "id": "bind.interviewer.alignment.decision-study",
@@ -4349,10 +4349,10 @@
         }
       ],
       "scope": "Unrun proposal",
-      "basis": "Read the cited passages in context.",
+      "basis": "Cited source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, attribution, evidence or audience."
+      "recheck": "Passage, attribution, evidence, audience"
     },
     {
       "id": "bind.interviewer.alignment.transfer",
@@ -4376,10 +4376,10 @@
         }
       ],
       "scope": "Secondary outcome",
-      "basis": "Read the cited passages in context.",
+      "basis": "Cited source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, attribution, evidence or audience."
+      "recheck": "Passage, attribution, evidence, audience"
     },
     {
       "id": "bind.interviewer.alignment.unit",
@@ -4403,10 +4403,10 @@
         }
       ],
       "scope": "Operational Unit",
-      "basis": "Read the cited passages in context.",
+      "basis": "Cited source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, attribution, evidence or audience."
+      "recheck": "Passage, attribution, evidence, audience"
     },
     {
       "id": "bind.interviewer.alignment.theme",
@@ -4424,10 +4424,10 @@
         }
       ],
       "scope": "Research question",
-      "basis": "Read the cited passages in context.",
+      "basis": "Cited source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, attribution, evidence or audience."
+      "recheck": "Passage, attribution, evidence, audience"
     },
     {
       "id": "bind.interviewer.alignment.companion",
@@ -4457,10 +4457,10 @@
         }
       ],
       "scope": "Related research, distinct proposed comparisons",
-      "basis": "Read the cited passages in context.",
+      "basis": "Cited source passages",
       "fromVersion": "agent-edition-06 revision 6",
       "toVersion": "agent-edition-06 revision 6",
-      "recheck": "Reopen on changes to the passage, attribution, evidence or audience."
+      "recheck": "Passage, attribution, evidence, audience"
     }
   ],
   "views": {
@@ -4610,7 +4610,7 @@
         "married-data",
         "correction-transfer"
       ],
-      "source": "Jason Hearne’s Application Cortex R6 · five-document selection",
+      "source": "Jason Hearne’s Application Cortex · five-document selection",
       "rule": "Follow a relationship in either direction, then inspect the cited source. Separate observation, hypothesis and proposed research."
     }
   },
