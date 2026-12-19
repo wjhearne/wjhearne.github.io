@@ -58,7 +58,7 @@
       "file": "exhibits/Assembly-of-Elders.html",
       "title": "Assembly of Elders Walkthrough",
       "credit": "Jason Hearne’s decision tool. The rate discussion and outcome weights are illustrative.",
-      "sha256": "26F05B4E22EB4FE41AF9F0D63449F410533DA4DAF62EF6CC611C23D9404B56B2"
+      "sha256": "DE3F6288EE9E9074FCC9770A013BDF8A9E6C957A336836CFE3654C073D8FE01A"
     }
   },
   "nodes": {
@@ -1242,7 +1242,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason built MyBearing, called Bearing in his application, to help a car buyer and a salesperson start with the same financial picture. A buyer trading in a vehicle needs to know what may remain after the outstanding loan is paid off. In the customer experience called MyBearing, the buyer can confirm mileage and condition, consider the next vehicle and share a report with the salesperson. Bearing compares the estimated market value of the current vehicle with the amount needed to pay off the loan or buy out the lease. The difference is estimated equity. A negative figure means the payoff is higher than the vehicle’s estimated value. The salesperson can review the buyer’s answers and an equity estimate before calling. Instead of opening with a generic offer, the seller can ask which features matter enough to change the buyer’s monthly payment. Jason designed Compass and directed its development as a separate guide for comparing vehicles on the dealership floor. It helps the seller explain differences among model years and equipment packages. The salesperson reported his monthly results directly to Jason by text. His experience concerned Bearing. Compass served a different purpose on the sales floor.",
+          "context": "Jason built MyBearing to help drivers and salespeople see how much a car may be worth after paying off a loan or buying out a lease. That difference is estimated equity. If the driver owes more than the car is worth, the estimate is negative. The salesperson sends a link. The driver checks the mileage, describes the car’s condition and explores other vehicles. Before the visit, the salesperson can review the driver’s preferences and ask which features are worth a higher payment. Jason designed Compass and directed its development. A salesperson can open it on a tablet beside a buyer to answer a question like “Which Camry has heated seats?” A trim is a version of a model with a particular set of features. Compass puts the differences side by side.",
           "bindingIds": [
             "bind.interviewer.tech.bearing",
             "bind.interviewer.seller.sequence"
@@ -1253,7 +1253,7 @@
       "exhibit": {
         "title": "MyBearing & Compass Walkthrough",
         "path": "exhibits/MyBearing-Compass.html",
-        "sha256": "F0B27CF672057C267AD2EFCEB631E24DBE767FB1970318460E56FAD25188F082",
+        "sha256": "285A960C027622D14A1317FB14F35C0512E26439DBCDD14BF3F383D46FD08BFC",
         "slides": 17,
         "context": "The dealership prepares a report. The buyer checks the estimate and chooses a vehicle. Compass compares features on the sales floor.",
         "chapters": [
@@ -2049,13 +2049,13 @@
             "ref": "assembly",
             "line": 153,
             "heading": "Council Hall",
-            "anchor": "A software company wants to raise the rate on a national contract. Its client manages properties for several owners. The account team thinks the relationship is strong."
+            "anchor": "A software company wants to charge more for its service. Its client manages properties nationwide for several owners. What will the manager tell each owner about the higher bill?"
           },
           {
             "ref": "assembly",
             "line": 162,
             "heading": "Illustrative Debate",
-            "anchor": "Our contact may like the software and still be wary of the increase. They have to hear our case, then make it to each owner."
+            "anchor": "The national manager may like the software and still question the increase. In this example the company’s sales team asks the council how the manager might react."
           },
           {
             "ref": "assembly",
@@ -2065,19 +2065,19 @@
           },
           {
             "ref": "assembly",
-            "line": 202,
+            "line": 194,
             "heading": "Council Brief",
-            "anchor": "Example weights for one decision at day 30. No council run or client data supplied these figures."
+            "anchor": "These example percentages show how the council would present a forecast. No client data or council run produced them."
           },
           {
             "ref": "assembly",
             "line": 205,
             "heading": "Council Brief",
-            "anchor": "03 Council TLDR Expect a guarded response. Your client may like the software and still resent having to defend a higher bill. Give them a case they can take to each owner before you ask them to back the increase."
+            "anchor": "03 Council Takeaway Expect a guarded response. The manager has to justify the higher bill to owners whose properties see different results. Show what each owner gets before asking the manager to support the increase."
           }
         ],
         "Semantics": {
-          "context": "Jason built Assembly of Elders as a decision tool. Seven AI roles examine the same question from different perspectives. The person consulting the council retains the decision. The rate discussion is illustrative.",
+          "context": "Jason built Assembly of Elders and defined the questions its AI council should address. Seven AI roles consider the same decision separately, then challenge each other’s reasoning. The person asking the question makes the decision. The discussion and percentages are illustrative.",
           "bindingIds": [
             "bind.interviewer.aoe.sales-cortex",
             "bind.interviewer.aoe.evaluation"
@@ -2088,7 +2088,7 @@
       "exhibit": {
         "title": "Assembly of Elders Walkthrough",
         "path": "exhibits/Assembly-of-Elders.html",
-        "sha256": "26F05B4E22EB4FE41AF9F0D63449F410533DA4DAF62EF6CC611C23D9404B56B2",
+        "sha256": "DE3F6288EE9E9074FCC9770A013BDF8A9E6C957A336836CFE3654C073D8FE01A",
         "slides": 3,
         "context": "Two product screens and an illustrative council brief on a national contract rate increase.",
         "chapters": [
@@ -4242,7 +4242,7 @@
           "ref": "assembly",
           "line": 153,
           "heading": "Council Hall",
-          "anchor": "A software company wants to raise the rate on a national contract. Its client manages properties for several owners. The account team thinks the relationship is strong."
+          "anchor": "A software company wants to charge more for its service. Its client manages properties nationwide for several owners. What will the manager tell each owner about the higher bill?"
         },
         {
           "ref": "interviewResume",
@@ -4266,7 +4266,7 @@
           "ref": "assembly",
           "line": 162,
           "heading": "Illustrative Debate",
-          "anchor": "Our contact may like the software and still be wary of the increase. They have to hear our case, then make it to each owner."
+          "anchor": "The national manager may like the software and still question the increase. In this example the company’s sales team asks the council how the manager might react."
         },
         {
           "ref": "interviewResume",
@@ -5286,9 +5286,9 @@
       "tech.compass": {
         "title": "Compass",
         "text": [
-          "Jason designed Compass and directed its development. He wanted a salesperson on the dealership floor to be able to answer a buyer’s question about two vehicles, side by side, on a tablet. Bearing helps a buyer estimate the value left in a trade-in after the payoff. Compass helps the buyer and salesperson compare what comes next.",
-          "A trim is a particular equipment package for a vehicle model. Two versions of a car can share a model name and differ in features, engine or transmission. Compass lets the seller compare vehicles side by side by model year, model, trim and powertrain, the system that delivers power to the wheels.",
-          "The practical question is whether the buyer needs to move up a trim level to get a particular feature. The example about a colleague’s sales concerns Bearing."
+          "Jason designed Compass and directed its development. A salesperson can open it on a tablet beside a buyer to answer a question like “Which Camry has heated seats?”",
+          "A trim is a version of a car with a particular set of features. The buyer and salesperson choose two vehicles by year, model and trim, then compare equipment, engines and approximate prices.",
+          "In the walkthrough, the 2026 Camry XLE has heated front seats and the 2025 SE does not. The two cars differ in both year and trim, so the price gap covers more than that one feature."
         ],
         "related": [
           "tech.bearing",
