@@ -18,7 +18,6 @@
     white-space: nowrap;
   }
   .cortex-header { justify-content: space-between; gap: 8px; }
-  #cortex-agent-entry { padding-block: 0; border: 0; }
   .cortex-header #cortex-theme {
     margin: 0 0 0 auto;
     padding: 0;
@@ -38,13 +37,22 @@
   :root[data-cortex-view="ask"] .cortex-caret { display: none; }
   :root[data-cortex-view="ask"] #filter { padding-inline: 2px; font-size: 16px; }
 }
-/* Leave room for the public reader's 44px disclosure above the workspace. */
+/* Keep the disclosure below the workspace, even when the questions wrap. */
+@media screen {
+  :root[data-cortex-view] body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+  #cortex-app { display: flow-root; }
+}
 @media screen and (min-width: 846px) and (min-height: 560px) {
   :root[data-cortex-view="reader"] .cortex-react-screen {
-    height: calc(100dvh - 44px - 2 * var(--workspace-gap));
+    height: calc(100dvh - var(--workspace-gap) - 44px);
+    margin-bottom: 0;
   }
 }
-@media print { #cortex-theme { display: none; } }
+@media print { #cortex-theme, #cortex-agent-entry { display: none; } }
 @media (forced-colors: active) { #cortex-theme[aria-checked] span::before { background: ButtonText; } }
 
 .cortex-question-picker{--card: var(--cortex-panel);--font-header: Urbanist, Arial, sans-serif;--line: var(--cortex-control);--muted: var(--cortex-copy);--teal: var(--cortex-key);--teal-dark: var(--cortex-key);--teal-soft: var(--cortex-tint);--shadow-panel: var(--cortex-small-shadow)}#nav .cortex-question-picker>label{color:var(--cortex-copy);font-size:13px;letter-spacing:0;text-transform:none}#nav .cortex-question-picker .pk{margin-top:5px}#nav .cortex-question-picker .pk-field{min-height:44px;border-radius:var(--wjh-radius-button)}#nav .cortex-question-picker #questions{margin:0}#nav .cortex-question-picker .pk-pop{position:relative;top:auto;margin-top:4px}#nav .cortex-question-picker .pk-opt{white-space:normal}#nav .cortex-question-picker .pk-optlab{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
@@ -54,20 +62,51 @@
 .paper .cortex-document-links a,.paper .cortex-series a{display:inline-block;padding-block:.35rem}
 .paper table th,.paper table td{font-size:1rem}
 #cortex-agent-entry {
-  box-sizing: border-box;
-  max-width: 70rem;
-  margin-inline: auto;
-  padding-inline: 1rem;
+  position: relative;
+  z-index: 3;
+  align-self: flex-start;
+  margin: auto 0 0 clamp(14px, 2vw, 32px);
+  padding: 0;
+  border: 0;
 }
 #cortex-agent-entry summary {
-  display: list-item;
-  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   min-height: 44px;
-  line-height: 44px;
+  color: var(--cortex-copy);
+  font-size: 14px;
   font-weight: 700;
   cursor: pointer;
+  list-style: none;
 }
-#cortex-agent-entry div { max-width: 72ch; padding-bottom: .5rem; }
+#cortex-agent-entry summary::-webkit-details-marker { display: none; }
+#cortex-agent-entry summary::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border: solid var(--cortex-key);
+  border-width: 2px 2px 0 0;
+  transform: rotate(-45deg);
+}
+#cortex-agent-entry[open] summary::before { transform: rotate(135deg); }
+#cortex-agent-entry summary:is(:hover, :focus-visible) { color: var(--cortex-key); }
+#cortex-agent-entry div {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  width: min(34rem, calc(100vw - 2 * clamp(14px, 2vw, 32px)));
+  max-height: min(65dvh, calc(100dvh - 60px));
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 16px;
+  border: 1px solid var(--cortex-line);
+  border-radius: var(--wjh-radius-panel);
+  background: var(--cortex-panel);
+  color: var(--cortex-copy);
+  box-shadow: var(--cortex-shadow);
+}
+#cortex-agent-entry p + p { margin-top: .75rem; }
 #cortex-agent-entry code { overflow-wrap: anywhere; }
 .cortex-exhibit {
   margin-block: 1rem 1.5rem;
@@ -138,6 +177,7 @@
 </style></head>
 <body>
 
+<div id="cortex-app"></div>
 <details id="cortex-agent-entry">
   <summary>For Agents</summary>
   <div>
@@ -147,7 +187,6 @@
     <p><a href="./">Return to Ask and Explore</a></p>
   </div>
 </details>
-<div id="cortex-app"></div>
 
 <noscript><p>Ask and Explore require JavaScript. The application and walkthroughs are available directly.</p>
 <ul>
@@ -209,7 +248,18 @@ Error generating stack: `+o.message+`
   const viewport = document.getElementById('cortex-walkthrough-viewport');
   const close = document.getElementById('cortex-walkthrough-close');
   const fullView = document.getElementById('cortex-walkthrough-full');
+  const agents = document.getElementById('cortex-agent-entry');
   let opener;
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && agents.open) {
+      agents.open = false;
+      agents.querySelector('summary').focus({preventScroll: true});
+    }
+  });
+  document.addEventListener('focusin', (event) => {
+    if (agents.open && !agents.contains(event.target)) agents.open = false;
+  });
 
   dialog.addEventListener('close', () => {
     viewport.replaceChildren();
@@ -218,10 +268,12 @@ Error generating stack: `+o.message+`
   });
   close.addEventListener('click', () => dialog.close());
   window.addEventListener('hashchange', () => {
+    agents.open = false;
     if (dialog.open) dialog.close();
   });
 
   document.addEventListener('click', (event) => {
+    if (agents.open && !agents.contains(event.target)) agents.open = false;
     const button = event.target.closest?.('button[data-cortex-walkthrough]');
     if (!button || dialog.open) return;
     const fallback = button.nextElementSibling;
