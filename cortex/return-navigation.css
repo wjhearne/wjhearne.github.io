@@ -56,9 +56,14 @@
   padding-inline: .6rem;
 }
 
-.cortex-back-label {
+#cortex-reader-return .cortex-back-label {
   grid-column: 2;
   text-align: center;
+  color: var(--wjh-teal, #04d2c6);
+}
+
+:root[data-theme="light"] #cortex-reader-return .cortex-back-label {
+  color: color-mix(in srgb, var(--wjh-teal-ink, #146b69) 85%, var(--wjh-ink, #0d0c1f));
 }
 
 .cortex-back-arrow {
