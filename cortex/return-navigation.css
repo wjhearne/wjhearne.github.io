@@ -47,6 +47,53 @@
   gap: .45rem;
 }
 
+#cortex-reader-return {
+  display: inline-grid;
+  grid-template-columns: 1.25rem auto 1.25rem;
+  justify-content: center;
+  justify-items: center;
+  gap: .35rem;
+  padding-inline: .6rem;
+}
+
+.cortex-back-label {
+  grid-column: 2;
+  text-align: center;
+}
+
+.cortex-back-arrow {
+  --arrow-shape: polygon(0 50%, 47% 0, 47% 28%, 100% 28%, 100% 72%, 47% 72%, 47% 100%);
+  position: relative;
+  grid-column: 1;
+  inline-size: 1.125rem;
+  block-size: .875rem;
+}
+
+.cortex-back-arrow::before,
+.cortex-back-arrow::after {
+  position: absolute;
+  inset: 0;
+  clip-path: var(--arrow-shape);
+  content: "";
+}
+
+.cortex-back-arrow::before {
+  background: #145354;
+  transform: translate(1px, 2px);
+}
+
+.cortex-back-arrow::after {
+  background: linear-gradient(180deg, #91f6ee 0%, var(--wjh-teal, #04d2c6) 47%, #138a88 100%);
+}
+
+@media (forced-colors: active) {
+  .cortex-back-arrow::before { display: none; }
+  .cortex-back-arrow::after {
+    forced-color-adjust: none;
+    background: LinkText;
+  }
+}
+
 @media print {
   .cortex-return.cortex-return { display: none; }
 }
