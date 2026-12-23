@@ -71,10 +71,12 @@ dialog::backdrop{background:#0d0c1fe0}.dialog-head{display:flex;justify-content:
 /* Lift the light app surfaces in the slide view. The inspection dialog shows the original PNG. */
 .capture img.light-capture{filter:brightness(1.024) contrast(1.045)}
 </style>
+<link rel="stylesheet" href="../return-navigation.css">
 </head>
 <body>
 <header class="bar">
   <nav class="nav" aria-label="Presentation controls">
+    <a class="cortex-return" href="../index.html#portfolio-decision-tool"><span aria-hidden="true">←</span> Return to Cortex</a>
     <span class="mark"><i>.</i>wjh <b>Aperture</b></span>
     <label><span>Jump to chapter</span><select id="chapter"><option value="opening">Choose the Focus</option><option value="vault">The Vault</option><option value="roi">Single Site ROI</option><option value="brief">Performance Brief</option><option value="storyboard">Storyboard</option><option value="budget">Budget Simulator</option><option value="p">/P Portfolio Page</option><option value="close">Takeaway</option></select></label>
     <div class="tools"><button type="button" id="full">Full screen</button></div>

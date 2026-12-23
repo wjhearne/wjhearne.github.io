@@ -1,0 +1,52 @@
+.cortex-return.cortex-return {
+  display: inline-flex;
+  align-items: center;
+  gap: .45em;
+  box-sizing: border-box;
+  min-block-size: 44px;
+  padding: .4em .75em;
+  border: 1px solid var(--cortex-control, #77768b);
+  border-radius: var(--wjh-radius-button, 10px);
+  background: var(--cortex-raised, #1d1c38);
+  color: var(--cortex-copy, #fff);
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 750;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cortex-return.cortex-return:hover,
+.cortex-return.cortex-return:focus-visible {
+  border-color: var(--cortex-key, #04d2c6);
+  color: var(--cortex-copy, #fff);
+}
+
+.cortex-return.cortex-return:focus-visible {
+  outline: 2px solid var(--cortex-key, #04d2c6);
+  outline-offset: 3px;
+}
+
+.cortex-return > [aria-hidden] {
+  font-family: system-ui, sans-serif;
+}
+
+.cortex-header:has(.cortex-header-actions) {
+  flex-wrap: wrap;
+}
+
+.nav:has(> .cortex-return) {
+  flex-wrap: wrap;
+}
+
+.cortex-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem;
+}
+
+@media print {
+  .cortex-return.cortex-return { display: none; }
+}
