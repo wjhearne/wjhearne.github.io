@@ -229,8 +229,7 @@
             "bind.interviewer.realpage.letter",
             "bind.interviewer.value.letter",
             "bind.interviewer.aperture.letter",
-            "bind.interviewer.tech.python",
-            "bind.interviewer.seller.letter"
+            "bind.interviewer.tech.python"
           ],
           "terms": []
         }
@@ -749,7 +748,6 @@
         "Semantics": {
           "context": "A colleague of Jason’s began using Bearing, a tool for preparing conversations with car buyers. Jason asked the salesperson by text about his monthly quota attainment. The salesperson reported that his monthly sales had risen from about 17 vehicles into the thirties after he began using Bearing. The report establishes the order of events. Several explanations still fit. A salesperson who receives more leads can sell more cars even if the share of buyers who sign stays the same. Jason would ask the seller what changed and compare the number of leads and the share that became purchases with those of peers before and after adoption. The report establishes the order of events. It leaves the effect of Bearing unresolved.",
           "bindingIds": [
-            "bind.interviewer.seller.credit",
             "bind.interviewer.credit.study"
           ],
           "terms": [
@@ -1244,8 +1242,7 @@
         "Semantics": {
           "context": "Jason built MyBearing to help drivers and salespeople see how much a car may be worth after paying off a loan or buying out a lease. Estimated equity is the vehicle’s estimated market value minus the amount needed to settle the loan or buy out the lease. If the payoff exceeds the vehicle’s estimated value, the driver has negative equity. The salesperson sends the driver a link to the report. The driver checks the mileage, describes the car’s condition and explores other vehicles. Before the visit, the salesperson can review the driver’s preferences and ask which features are worth a higher payment. Jason designed Compass and directed its development. A salesperson can open it on a tablet beside a buyer to answer a question like “Which Camry has heated seats?” A trim is a version of a model with a particular set of features. Compass puts the differences side by side.",
           "bindingIds": [
-            "bind.interviewer.tech.bearing",
-            "bind.interviewer.seller.sequence"
+            "bind.interviewer.tech.bearing"
           ],
           "terms": []
         }
@@ -1273,38 +1270,6 @@
             "anchor": "compass"
           }
         ]
-      }
-    },
-    "case.seller": {
-      "kind": "experience",
-      "label": "One seller’s monthly vehicle sales",
-      "status": "What one salesperson reported after adopting Bearing",
-      "layers": {
-        "Source": [
-          {
-            "ref": "interviewLetter",
-            "line": 27,
-            "heading": "# Additional Information",
-            "anchor": "I built Bearing to help car buyers understand their equity and Compass to compare trims. I gave Bearing to a colleague who helped train me. He went from selling 15–25 cars a month to 30–40 after he started using it."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 29,
-            "heading": "# Additional Information",
-            "anchor": "I’d love to replace “after” with “because.” I don’t have the evidence to do so."
-          }
-        ],
-        "Semantics": {
-          "context": "Jason gave a colleague who had helped train him a personal version of Bearing, his tool for estimating a car buyer’s equity. Jason asked the salesperson by text how he was performing against his monthly target. The salesperson reported averaging about 17 vehicles a month before adopting the tool and selling in the thirties afterward. For the period from August through October 2026, he reported two monthly totals of 33 and 37 vehicles. Those are vehicle counts. To calculate the share of quota achieved, a reviewer would also need the target for each month. To interpret that change, a reviewer would need lead volume, the fraction of leads converted, seasonal demand and comparable sellers’ results. The increase gives a reviewer a starting point for that comparison. The salesperson’s report alone cannot establish how much Bearing contributed.",
-          "bindingIds": [
-            "bind.interviewer.seller.sequence",
-            "bind.interviewer.seller.credit",
-            "bind.interviewer.seller.letter"
-          ],
-          "terms": [
-            "attribution"
-          ]
-        }
       }
     },
     "tech.sales-cortex": {
@@ -1697,7 +1662,7 @@
     },
     "case.peek": {
       "kind": "experience",
-      "label": "How a regional meeting became a budget request",
+      "label": "From a Regional Presentation to an Owner’s Budget Decision",
       "status": "Reopening a dormant national account",
       "layers": {
         "Source": [
@@ -1739,7 +1704,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason describes taking over a national account at Peek after more than a year without contact. He reports no adoption and no previous meetings with the client in person or by video. By his account, property owners received briefs covering $857,000 in potential business for budget consideration. The team initially opened roughly $8 million in opportunities, according to Jason. He tracked the value of the briefs within that pipeline. Jason met regional marketing managers through 11 in-person Lunch & Learn sessions. His résumé reports just over 300 attendees. According to Jason, the managers’ portfolios did not overlap. The team opened one opportunity for each manager’s entire portfolio. In one session, 17 attendees represented 17 distinct portfolios, so the team opened 17 opportunities. Jason’s résumé describes a national pipeline built over 90 days. Jason reports that the team pursued $6.33 million after setting aside a region with little client follow-up. That total already includes the $857,000 associated with briefs sent to owners. When the team moved the relevant contacts and properties into a separate deal, it reduced the original opportunity by the same amount. Jason used Aperture to show marketing managers how virtual tours of individual apartments might reduce the number of days a unit spent on the market. Those marketing managers introduced him to the regional property managers responsible for operating performance. The property managers wanted to know how a shorter vacancy would affect income. If an apartment leased sooner, how much additional rent might remain after operating expenses? Jason estimates that he sent about 375 briefs across the campaign. He reports well over 100 commitments from regional marketing managers to take a brief to ownership and seek 2027 funding to replace the incumbent. A manager’s commitment to brief an owner, delivery of the brief and approval of a purchase are separate milestones. Separate campaigns for asset managers and regional property managers used personalized portfolio pages. Jason used Aperture’s Storyboard in business reviews with existing site contacts and created separate materials for onboarding and automatic tour scheduling.",
+          "context": "Jason reports that regional lunch & learn presentations in a national multifamily campaign generated portfolio opportunities. He tracked owner briefs generated from Aperture and commitments to seek funding as milestones. The result was $857,000 in opportunity across 77 contacts.\n\nJason describes taking over a national account at Peek after more than a year without contact. He reports no adoption and no previous meetings with the client in person or by video. By his account, property owners received briefs covering $857,000 in potential business for budget consideration. The team initially opened roughly $8 million in opportunities, according to Jason. He tracked the value of the briefs within that pipeline. Jason met regional marketing managers through 11 in-person Lunch & Learn sessions. His résumé reports just over 300 attendees. According to Jason, the managers’ portfolios did not overlap. The team opened one opportunity for each manager’s entire portfolio. In one session, 17 attendees represented 17 distinct portfolios, so the team opened 17 opportunities. Jason’s résumé describes a national pipeline built over 90 days. Jason reports that the team pursued $6.33 million after setting aside a region with little client follow-up. That total already includes the $857,000 associated with briefs sent to owners. When the team moved the relevant contacts and properties into a separate deal, it reduced the original opportunity by the same amount. Jason used Aperture to show marketing managers how virtual tours of individual apartments might reduce the number of days a unit spent on the market. Those marketing managers introduced him to the regional property managers responsible for operating performance. The property managers wanted to know how a shorter vacancy would affect income. If an apartment leased sooner, how much additional rent might remain after operating expenses? Jason estimates that he sent about 375 briefs across the campaign. He reports well over 100 commitments from regional marketing managers to take a brief to ownership and seek 2027 funding to replace the incumbent. A manager’s commitment to brief an owner, delivery of the brief and approval of a purchase are separate milestones. Separate campaigns for asset managers and regional property managers used personalized portfolio pages. Jason used Aperture’s Storyboard in business reviews with existing site contacts and created separate materials for onboarding and automatic tour scheduling.",
           "bindingIds": [
             "bind.interviewer.career.peek"
           ],
@@ -1749,7 +1714,7 @@
     },
     "case.stealth": {
       "kind": "experience",
-      "label": "One contract for an entire region",
+      "label": "Decision by Committee · Accelerating Approval through ROI",
       "status": "Stealth Monitoring and ECAM · one regional contract",
       "layers": {
         "Source": [
@@ -1809,7 +1774,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason reports that his team at Stealth Monitoring replaced the incumbent video monitoring provider across a logistics customer’s Atlantic Region fulfillment centers under one contract. The buyer’s sponsor needed an investment case that would withstand internal review. Jason built a five-year model using the buyer’s own calculations and approval format so the sponsor could defend the investment. The people installing the system needed a different kind of detail, so he mapped the components and cable runs in an Excel template. He also helped define gate procedures, built a form for prioritizing responses and trained client teams in StealthConnect, where they managed instructions for the people monitoring each site. After the acquisition, Jason continued managing national accounts at ECAM.",
+          "context": "At StealthMonitoring, Jason’s primary client was under a national corporate mandate to reduce spending across its warehouse and fulfillment centers. Using the client’s internal procurement, IT and facilities approval format, Jason created a five-year ROI analysis to help territory directors and regional leaders identify the assets offering the highest return. The client incorporated the analysis into its approval workflow, using it to demonstrate potential cost savings and expedite internal approvals.\n\nJason reports that his team at Stealth Monitoring replaced the incumbent video monitoring provider across a logistics customer’s Atlantic Region fulfillment centers under one contract. The buyer’s sponsor needed an investment case that would withstand internal review. Jason built a five-year model using the buyer’s own calculations and approval format so the sponsor could defend the investment. The people installing the system needed a different kind of detail, so he mapped the components and cable runs in an Excel template. He also helped define gate procedures, built a form for prioritizing responses and trained client teams in StealthConnect, where they managed instructions for the people monitoring each site. After the acquisition, Jason continued managing national accounts at ECAM.",
           "bindingIds": [
             "bind.interviewer.career.stealth"
           ],
@@ -1819,7 +1784,7 @@
     },
     "case.realpage-deal": {
       "kind": "experience",
-      "label": "RealPage’s 2014 Deal of the Year",
+      "label": "MSA and Technology Consolidation",
       "status": "What happened after the agreements were signed?",
       "layers": {
         "Source": [
@@ -1861,7 +1826,7 @@
           }
         ],
         "Semantics": {
-          "context": "Jason’s résumé describes two agreements that he and RealPage’s East Coast vice president of sales closed together. The agreements covered hundreds of affordable housing properties. The résumé identifies that work as a 2014 Deal of the Year. Properties covered by the same agreement could still require different software configurations. Jason assessed requirements at each site and designed its mix of products. During rollout, he worked with program managers on both sides to check delivery against those requirements. The award recognized the commercial agreement. The implementation review asked whether each property received the combination of products its staff needed.",
+          "context": "At RealPage, Jason brought disparate product agreements, billing schedules and renewal dates into alignment, creating a standardized technology stack across the portfolio. The consolidation established consistent pricing, products and services under a synchronized renewal date. It also created an opportunity to identify gaps, add products and extend agreements to multi-year terms in exchange for bundled discounts.\n\nJason’s résumé describes two agreements that he and RealPage’s East Coast vice president of sales closed together. The agreements covered hundreds of affordable housing properties. The résumé identifies that work as a 2014 Deal of the Year. Properties covered by the same agreement could still require different software configurations. Jason assessed requirements at each site and designed its mix of products. During rollout, he worked with program managers on both sides to check delivery against those requirements. The award recognized the commercial agreement. The implementation review asked whether each property received the combination of products its staff needed.",
           "bindingIds": [
             "bind.interviewer.career.realpage-deal"
           ],
@@ -3463,84 +3428,6 @@
       "explanation": "Jason built Bearing to help buyers estimate their equity. He designed Compass and directed its development as a comparison tool for salespeople."
     },
     {
-      "id": "bind.interviewer.seller.sequence",
-      "from": "tech.bearing",
-      "relation": "bearing_use_preceded",
-      "inverse": "followed_use_of_bearing",
-      "to": "case.seller",
-      "source": "interviewLetter",
-      "passages": [
-        {
-          "ref": "interviewLetter",
-          "line": 27,
-          "heading": "# Additional Information",
-          "anchor": "I built Bearing to help car buyers understand their equity and Compass to compare trims. I gave Bearing to a colleague who helped train me. He went from selling 15–25 cars a month to 30–40 after he started using it."
-        },
-        {
-          "ref": "interviewLetter",
-          "line": 29,
-          "heading": "# Additional Information",
-          "anchor": "I’d love to replace “after” with “because.” I don’t have the evidence to do so."
-        }
-      ],
-      "scope": "Bearing only",
-      "explanation": "The salesperson reported higher monthly sales directly to Jason by text after adopting Bearing. The report does not establish what caused the increase."
-    },
-    {
-      "id": "bind.interviewer.seller.credit",
-      "from": "case.seller",
-      "relation": "raises",
-      "inverse": "prompted_by",
-      "to": "question.credit",
-      "source": "interviewLetter",
-      "passages": [
-        {
-          "ref": "interviewLetter",
-          "line": 27,
-          "heading": "# Additional Information",
-          "anchor": "I built Bearing to help car buyers understand their equity and Compass to compare trims. I gave Bearing to a colleague who helped train me. He went from selling 15–25 cars a month to 30–40 after he started using it."
-        },
-        {
-          "ref": "interviewLetter",
-          "line": 29,
-          "heading": "# Additional Information",
-          "anchor": "I’d love to replace “after” with “because.” I don’t have the evidence to do so."
-        },
-        {
-          "ref": "interviewLetter",
-          "line": 31,
-          "heading": "# Additional Information",
-          "anchor": "I’d start by asking him what he thought accounted for the difference. Then I’d compare his lead volume and closing rate with those of his peers before and after adoption."
-        }
-      ],
-      "scope": "Causality open",
-      "explanation": "The increase in one colleague’s vehicle sales after adopting Bearing raises a question that would need more evidence about lead volume, conversion and comparable sellers."
-    },
-    {
-      "id": "bind.interviewer.seller.letter",
-      "from": "doc.letter",
-      "relation": "questions_causality_in",
-      "inverse": "qualified_in",
-      "to": "case.seller",
-      "source": "interviewLetter",
-      "passages": [
-        {
-          "ref": "interviewLetter",
-          "line": 27,
-          "heading": "# Additional Information",
-          "anchor": "I built Bearing to help car buyers understand their equity and Compass to compare trims. I gave Bearing to a colleague who helped train me. He went from selling 15–25 cars a month to 30–40 after he started using it."
-        },
-        {
-          "ref": "interviewLetter",
-          "line": 29,
-          "heading": "# Additional Information",
-          "anchor": "I’d love to replace “after” with “because.” I don’t have the evidence to do so."
-        }
-      ],
-      "scope": "Attribution",
-      "explanation": "Jason Hearne’s cover letter uses one colleague’s sales increase after adopting Bearing to explain why timing alone cannot establish what caused the change."
-    },
-    {
       "id": "bind.interviewer.credit.study",
       "from": "question.credit",
       "relation": "offers_an_analogy_for",
@@ -4309,7 +4196,6 @@
         "tech.cortex",
         "tech.aperture",
         "tech.bearing",
-        "case.seller",
         "tech.sales-cortex",
         "tech.helm",
         "method.evaluation",
@@ -4376,9 +4262,6 @@
         "bind.interviewer.tech.evaluation",
         "bind.interviewer.tech.python",
         "bind.interviewer.tech.bearing",
-        "bind.interviewer.seller.sequence",
-        "bind.interviewer.seller.credit",
-        "bind.interviewer.seller.letter",
         "bind.interviewer.credit.study",
         "bind.interviewer.study.design",
         "bind.interviewer.study.essay",
@@ -5035,7 +4918,7 @@
           "because"
         ],
         "scope": "Current fellowship application",
-        "meaning": "Attribution asks how much of an observed change a particular intervention caused. A salesperson told Jason by text that his monthly sales had increased after he began using Bearing. That sequence alone cannot establish the cause.",
+        "meaning": "Attribution asks how much of an observed change a particular intervention caused.",
         "sources": [
           {
             "ref": "interviewLetter",
@@ -5064,7 +4947,6 @@
         ],
         "usedBy": [
           "question.credit",
-          "case.seller",
           "study.contrast"
         ]
       },
@@ -5130,7 +5012,6 @@
       "nodes": [
         "case.realpage",
         "case.omission",
-        "case.seller",
         "method.sales",
         "case.peek",
         "case.stealth",
@@ -5290,8 +5171,7 @@
           "In the walkthrough, the 2026 Camry XLE has heated front seats and the 2025 SE does not. Because both the model year and the trim changed, the price difference cannot be attributed to heated seats alone."
         ],
         "related": [
-          "tech.bearing",
-          "case.seller"
+          "tech.bearing"
         ],
         "route": "index.html#tech.compass"
       },
@@ -5546,10 +5426,6 @@
         "title": "MyBearing & Compass"
       },
       {
-        "id": "case.seller",
-        "title": "One seller’s monthly vehicle sales"
-      },
-      {
         "id": "tech.sales-cortex",
         "title": "Sales Cortex"
       },
@@ -5591,15 +5467,15 @@
       },
       {
         "id": "case.peek",
-        "title": "How a regional meeting became a budget request"
+        "title": "From a Regional Presentation to an Owner’s Budget Decision"
       },
       {
         "id": "case.stealth",
-        "title": "One contract for an entire region"
+        "title": "Decision by Committee · Accelerating Approval through ROI"
       },
       {
         "id": "case.realpage-deal",
-        "title": "RealPage’s 2014 Deal of the Year"
+        "title": "MSA and Technology Consolidation"
       },
       {
         "id": "case.account-recovery",
@@ -5723,5 +5599,10 @@
       ]
     }
   },
-  "workflowReference": {"url":"workflow.json","title":"Cortex Workflow Reference","edition":"2026-12-23","purpose":"Locate workflow definitions, diagrams, and their exact readable connections."}
+  "workflowReference": {
+    "url": "workflow.json",
+    "title": "Cortex Workflow Reference",
+    "edition": "2026-12-23",
+    "purpose": "Locate workflow definitions, diagrams, and their exact readable connections."
+  }
 }
