@@ -5722,5 +5722,6 @@
         "tech.aoe"
       ]
     }
-  }
+  },
+  "workflowReference": {"url":"workflow.json","title":"Cortex Workflow Reference","edition":"2026-12-23","purpose":"Locate workflow definitions, diagrams, and their exact readable connections."}
 }

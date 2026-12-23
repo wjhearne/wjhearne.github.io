@@ -1,0 +1,695 @@
+{
+  "title": "Cortex Workflow Reference",
+  "edition": "2026-12-23",
+  "audience": "Readers and agents using the public Cortex portfolio",
+  "purpose": "Locate workflow definitions, diagrams, and their exact readable connections.",
+  "use": "Follow the section URL for human-readable evidence and qualifications. Keep original examples, reported outcomes, and proposed or locally checked capabilities distinct. Missing evidence stays open.",
+  "authority": "This reference describes the workflow. Permission to read, act, or publish follows the governing owner and grant.",
+  "entry": "https://wjhearne.github.io/cortex/#apex-workflow",
+  "definitions": [
+    {
+      "term": "Action Envelope",
+      "definition": "The record that identifies the permitted effect, scope, destination, and authority.",
+      "url": "https://wjhearne.github.io/cortex/#cortex--authority-and-work"
+    },
+    {
+      "term": "Action Queue",
+      "definition": "The authoritative board for deciding which queued obligation is ready to take next.",
+      "url": "https://wjhearne.github.io/cortex/#cortex--authority-and-work"
+    },
+    {
+      "term": "Agent Activity Tracker (AAT)",
+      "definition": "The record of agent attempts, actual actor, effort, resources, and lineage.",
+      "url": "https://wjhearne.github.io/cortex/#agent-roles--attempt-and-handoff"
+    },
+    {
+      "term": "APEX",
+      "definition": "The workflow for framing work, examining evidence and options, producing the chosen result, and reading back what happened.",
+      "url": "https://wjhearne.github.io/cortex/#apex-workflow"
+    },
+    {
+      "term": "Cortex",
+      "definition": "Cortex connects questions and decisions to the purpose, sources, evidence, and people responsible. This portfolio reader makes those relationships inspectable for people and agents.",
+      "url": "https://wjhearne.github.io/cortex/#cortex"
+    },
+    {
+      "term": "Fork",
+      "definition": "A distinct successor Frame for an extended purpose or a different path. The predecessor remains inspectable.",
+      "url": "https://wjhearne.github.io/cortex/#correction-and-redesign--choose-the-lineage"
+    },
+    {
+      "term": "Frame",
+      "definition": "The record of purpose, intended outcome, accountable owner, scope, authority, and the evidence needed to finish.",
+      "url": "https://wjhearne.github.io/cortex/#apex-workflow--frame-and-enumerate"
+    },
+    {
+      "term": "Operational Unit (OU)",
+      "definition": "A bounded evaluation of whether qualified observations satisfy an intended outcome criterion. It can stand alone or use evidence from contributing work.",
+      "url": "https://wjhearne.github.io/cortex/#bounded-work--settle-the-criterion"
+    },
+    {
+      "term": "OPEN",
+      "definition": "The state of an outcome evaluation when material proof is unresolved. It carries an evidence obligation and next action.",
+      "url": "https://wjhearne.github.io/cortex/#bounded-work--settle-the-criterion"
+    },
+    {
+      "term": "Repair",
+      "definition": "A new revision of the same Frame for the same purpose with changed Features. The earlier outcome record remains inspectable.",
+      "url": "https://wjhearne.github.io/cortex/#correction-and-redesign--choose-the-lineage"
+    },
+    {
+      "term": "Skill",
+      "definition": "A reusable, versioned method that a Ticket can use.",
+      "url": "https://wjhearne.github.io/cortex/#bounded-work--scope-and-contribution"
+    },
+    {
+      "term": "Ticket",
+      "definition": "A bounded assignment with an owner, criterion, limits, and expected output. Its results can provide evidence for an outcome.",
+      "url": "https://wjhearne.github.io/cortex/#agent-roles--ticket-and-authority"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "cortex",
+      "title": "Cortex",
+      "url": "https://wjhearne.github.io/cortex/#cortex",
+      "summary": "Cortex connects questions and decisions to the purpose, sources, evidence, and people responsible. This portfolio reader makes those relationships inspectable for people and agents.",
+      "diagram": {
+        "title": "Cortex Data Layers",
+        "url": "https://wjhearne.github.io/cortex/exhibits/workflow/cortex-data-layers.svg",
+        "caption": "One execution has one identity even when several views refer to it. The OU stays usable for human work without a Ticket or agent. The index is a projection of retained, qualified evidence. Historical SAT and Claude records and synthetic Vendor-50 records remain in their own environments.",
+        "evidenceScope": "Operating map for Local Cortex. The portfolio is a local reader. Its diagrams do not establish native dispatch, enterprise integration, or operator benefit.",
+        "connectionsUrl": "https://wjhearne.github.io/cortex/#cortex--cortex-data-layers-connections",
+        "connections": [
+          "Human purpose, intent and decision rights → Frame and effective authority.",
+          "Frame and effective authority → Operational Unit · input and intent → output and outcome.",
+          "Operational Unit · input and intent → output and outcome → Action Queue · one authoritative work board.",
+          "Action Queue · one authoritative work board → Action Envelope · scope, effect and Stamp / Mint / Publish decisions.",
+          "Action Envelope · scope, effect and Stamp / Mint / Publish decisions → Ticket · bounded agent assignment.",
+          "Ticket · bounded agent assignment → Task and versioned Skill.",
+          "Task and versioned Skill → Agent Activity Tracker · actual actor, effort, resources and lineage.",
+          "Agent Activity Tracker · actual actor, effort, resources and lineage → Append-only episodes and evidence.",
+          "Append-only episodes and evidence → Typed bindings · source, subject, conclusion and time.",
+          "Typed bindings · source, subject, conclusion and time → Operational Unit · input and intent → output and outcome.",
+          "Typed bindings · source, subject, conclusion and time → Rebuildable SQLite index.",
+          "Rebuildable SQLite index → Human view.",
+          "Rebuildable SQLite index → Agent view.",
+          "Operational Unit · input and intent → output and outcome → Criterion resolved?.",
+          "Criterion resolved? → PASS or FAIL (yes).",
+          "Criterion resolved? → OPEN obligation (missing evidence).",
+          "PASS or FAIL → Learning and next comparable use.",
+          "OPEN obligation → Action Queue · one authoritative work board.",
+          "Learning and next comparable use → Frame and effective authority."
+        ]
+      },
+      "sections": [
+        {
+          "title": "Authority and Work",
+          "url": "https://wjhearne.github.io/cortex/#cortex--authority-and-work",
+          "paragraphs": [
+            "Human purpose and decision rights govern the Frame. The Action Queue is the single coordination board for queued work. The Action Envelope describes the exact permitted effect, destination and scope. Stamp, Mint and Publish are separate decisions when applicable.",
+            "A Ticket gives an owner a bounded assignment and binds its task and applicable Skill edition. The Agent Activity Tracker records actual attempts, effort, resources and lineage. The Operational Unit evaluates the intended outcome and can stand on its own for human work."
+          ]
+        },
+        {
+          "title": "Evidence and Views",
+          "url": "https://wjhearne.github.io/cortex/#cortex--evidence-and-views",
+          "paragraphs": [
+            "Append-only evidence and typed bindings preserve identity, source, time and the relationship to a conclusion. SQLite provides a rebuildable projection for the human and agent views. A single execution remains one occurrence when it appears in multiple views or contributes to multiple evaluations."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apex-workflow",
+      "title": "APEX Workflow",
+      "url": "https://wjhearne.github.io/cortex/#apex-workflow",
+      "summary": "Start with the purpose, intended outcome, owner, authority, and finish level. Follow the established procedure when the decision is settled. Use the thought path when the outcome, scope, or plan still needs a material decision.",
+      "diagram": {
+        "title": "APEX Worktree; Two Sides",
+        "url": "https://wjhearne.github.io/cortex/exhibits/workflow/apex-worktree.svg",
+        "caption": "Gauntlet exists for a thought Ticket. Monte Carlo, Markov and adversarial reasoning are possible instruments within that branch, chosen for a defined question. The deterministic path uses its existing procedure. Crucible has no work assigned by this diagram. Stamp, Mint and Publish retain their distinct decision rights wherever the Action Envelope applies. A selected Flagship level states the intended finish line and does not imply that all three levels run.",
+        "evidenceScope": "Current operating practice and design reference. The diagram assigns no Crucible run and establishes no native automation or provider authority.",
+        "connectionsUrl": "https://wjhearne.github.io/cortex/#apex-workflow--apex-worktree-connections",
+        "connections": [
+          "Frame intent, subject, authority and finish level → DRAGNET · eligible sources and unknowns.",
+          "DRAGNET · eligible sources and unknowns → CONCLAVE · compare viable courses.",
+          "CONCLAVE · compare viable courses → GAUNTLET · challenge outcome, scope or plan.",
+          "GAUNTLET · challenge outcome, scope or plan → Owner decision.",
+          "Owner decision → FLAGSHIP · bounded production plan.",
+          "FLAGSHIP · bounded production plan → Finish level selected.",
+          "Finish level selected → MVP · exists.",
+          "Finish level selected → Flagship Code · functions.",
+          "Finish level selected → Flagship Design · form.",
+          "Qualified intent and current source → Existing procedure and Action Envelope.",
+          "Existing procedure and Action Envelope → Execute bounded steps.",
+          "Execute bounded steps → Record actual output and disposition.",
+          "MVP · exists → MARK · actual evidence and outcome.",
+          "Flagship Code · functions → MARK · actual evidence and outcome.",
+          "Flagship Design · form → MARK · actual evidence and outcome.",
+          "Record actual output and disposition → MARK · actual evidence and outcome.",
+          "MARK · actual evidence and outcome → FUSE and BIND · source, owner, revision, obligations and next consumer.",
+          "FUSE and BIND · source, owner, revision, obligations and next consumer → Next lawful action.",
+          "FLAGSHIP · bounded production plan → CRUCIBLE · reserved stress branch (Separate later authorization)."
+        ]
+      },
+      "sections": [
+        {
+          "title": "Frame and Enumerate",
+          "url": "https://wjhearne.github.io/cortex/#apex-workflow--frame-and-enumerate",
+          "paragraphs": [
+            "Start with verified intake or recovery. Recover the current purpose and owning record. Name the output and intended outcome, accountable owner, scope, authority, authoritative sources and completion evidence. DRAGNET enumerates the eligible universe and retains material unknowns.",
+            "Use deterministic tools for fixed, source-qualified steps. For a material choice, CONCLAVE compares viable courses and preserves objections. Use the strongest credible contrary case in GAUNTLET to challenge the outcome, plan or scope when a thought Ticket warrants it. A responsible owner settles the decision."
+          ]
+        },
+        {
+          "title": "Finish and Assurance",
+          "url": "https://wjhearne.github.io/cortex/#apex-workflow--finish-and-assurance",
+          "paragraphs": [
+            "Select the finish level at Frame time. MVP establishes existence. Flagship Code establishes function. Flagship Design establishes form for the intended audience. Bound the assignment and its evidence before execution. The owner judges form.",
+            "GAUNTLET challenges the reasoning. Independent validation checks the frozen result and its evidence. Crucible Release QA addresses a named assurance gap. Stress requires direct authority for the exact candidate."
+          ]
+        },
+        {
+          "title": "Readback and Bind",
+          "url": "https://wjhearne.github.io/cortex/#apex-workflow--readback-and-bind",
+          "paragraphs": [
+            "OUTSET DRAGNET reopens the destination and accounts for actual effects, missing outputs and open obligations. MARK records what happened. FUSE closes the accountable log and required upkeep. BIND ties the output and evidence to the exact source, owner, revision, remaining obligation and next lawful action. Delivery and operator benefit have separate evidence."
+          ]
+        },
+        {
+          "title": "Local Implementation",
+          "url": "https://wjhearne.github.io/cortex/#apex-workflow--local-implementation",
+          "paragraphs": [
+            "The local APEX adapter can represent an approved route, bind evidence, and rebuild a read-only view. The adapter has been checked against static evidence, and the journal has been checked in a synthetic case. An ordinary end-to-end run and native enforcement require separate evidence.",
+            "Use the current provider catalog to establish listed model and effort options. The role default, results from a prior frozen trial, and permission to dispatch the exact current Ticket are separate facts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agent-roles",
+      "title": "Roles in Delegated Work",
+      "url": "https://wjhearne.github.io/cortex/#agent-roles",
+      "summary": "A Ticket turns one intended result into a bounded assignment. It identifies the owner, criterion, dependencies, limits and expected output. The agent’s execution record and the operator’s outcome evaluation answer different questions.",
+      "diagram": {
+        "title": "One Ticket, One Purpose; Intent to Outcome",
+        "url": "https://wjhearne.github.io/cortex/exhibits/workflow/one-ticket.svg",
+        "caption": "The Agent Activity Tracker answers what work and resources produced an output. The OU answers whether the intended criterion was satisfied. The Action Queue coordinates the next obligation. The Action Envelope constrains the effect.",
+        "evidenceScope": "This map follows an agent Ticket. Human-only work can go directly from a qualified Frame and observations to OU evaluation.",
+        "connectionsUrl": "https://wjhearne.github.io/cortex/#agent-roles--one-ticket-connections",
+        "connections": [
+          "Human purpose → Intent and expected outcome.",
+          "Intent and expected outcome → Frame.",
+          "Frame → Action Queue · next ready obligation.",
+          "Action Queue · next ready obligation → Action Envelope · exact authority and effect.",
+          "Action Envelope · exact authority and effect → Ticket · owner, criterion, dependency and limits.",
+          "Ticket · owner, criterion, dependency and limits → Task.",
+          "Task → Skill edition.",
+          "Skill edition → Execution or attempt.",
+          "Execution or attempt → Agent Activity Tracker.",
+          "Agent Activity Tracker → Evidence and resource record.",
+          "Evidence and resource record → OU evaluation.",
+          "OU evaluation → PASS (criterion met).",
+          "OU evaluation → FAIL (criterion missed).",
+          "OU evaluation → OPEN (evidence unavailable).",
+          "PASS → Learning and later use.",
+          "FAIL → Repair or Fork decision.",
+          "OPEN → Action Queue · next ready obligation.",
+          "Repair or Fork decision → Action Queue · next ready obligation.",
+          "Learning and later use → Action Queue · next ready obligation."
+        ]
+      },
+      "sections": [
+        {
+          "title": "Ticket and Authority",
+          "url": "https://wjhearne.github.io/cortex/#agent-roles--ticket-and-authority",
+          "paragraphs": [
+            "Confirm purpose and expected outcome in the Frame. The queue identifies the next ready obligation. Recheck the Action Envelope against the effect before proceeding. Define the task and pin its applicable Skill edition or procedure. Select only a callable model and effort admitted for the role and exact assignment when an agent is needed."
+          ]
+        },
+        {
+          "title": "Attempt and Handoff",
+          "url": "https://wjhearne.github.io/cortex/#agent-roles--attempt-and-handoff",
+          "paragraphs": [
+            "Record actual work under its attempt identity. The AAT shows actor, effort, resources and lineage. The OU compares the resulting evidence with the intended criterion. PASS can support learning and later use. FAIL may need a Repair or Fork decision. OPEN carries an evidence obligation, owner and next action. Each next agent obligation returns to the existing queue."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bounded-work",
+      "title": "Purpose to Outcome",
+      "url": "https://wjhearne.github.io/cortex/#bounded-work",
+      "summary": "An Operational Unit evaluates whether a specific intended outcome was achieved. Compare qualified input and intent with observed output and outcome against an owner-defined criterion and time window. A Ticket can finish while the benefit remains open.",
+      "diagram": {
+        "title": "Operational Unit and Work Hierarchy",
+        "url": "https://wjhearne.github.io/cortex/exhibits/workflow/operational-unit.svg",
+        "caption": "An Operational Unit answers whether the intended outcome was achieved. It can stand alone or link to evidence from one or more contributing runs. A completed Ticket records work done. The OU settles its own criterion using qualified evidence, an owner decision, and independent review. Each parent evaluates its own criterion and counts a shared effect once at its declared grain. Bind the evidence, decision or open obligation, owner, and lineage.",
+        "evidenceScope": "Local evidence model and work hierarchy. A parent settles its own criterion with qualified contribution evidence. A completed child or shared occurrence is never a second outcome by itself.",
+        "connectionsUrl": "https://wjhearne.github.io/cortex/#bounded-work--operational-unit-connections",
+        "connections": [
+          "Frame · purpose, subject, accountable owner and authority → Intended Conditions · qualified input and intent, expected outcome, criterion and time window.",
+          "Work and Observations · human, agent, or shared work → Observed Conditions · actual output and outcome, qualified source evidence.",
+          "Intended Conditions · qualified input and intent, expected outcome, criterion and time window → OU Evaluation · compare intended and observed conditions against the criterion. Owner decision and independent review settle the result.",
+          "Observed Conditions · actual output and outcome, qualified source evidence → OU Evaluation · compare intended and observed conditions against the criterion. Owner decision and independent review settle the result.",
+          "OU Evaluation · compare intended and observed conditions against the criterion. Owner decision and independent review settle the result → PASS · verified satisfaction (criterion met).",
+          "OU Evaluation · compare intended and observed conditions against the criterion. Owner decision and independent review settle the result → FAIL · verified breach (criterion missed).",
+          "OU Evaluation · compare intended and observed conditions against the criterion. Owner decision and independent review settle the result → OPEN · evidence obligation and next action (material proof unresolved).",
+          "Skill · reusable, versioned method → Ticket · bounded assignment with a criterion and expected output (used by).",
+          "Ticket · bounded assignment with a criterion and expected output → Mission · coordinated Tickets for one outcome (contributes to).",
+          "Mission · coordinated Tickets for one outcome → Campaign · Missions serving a shared objective (contributes to).",
+          "Campaign · Missions serving a shared objective → Epic · strategic purpose pursued through Campaigns (contributes to)."
+        ]
+      },
+      "sections": [
+        {
+          "title": "Settle the Criterion",
+          "url": "https://wjhearne.github.io/cortex/#bounded-work--settle-the-criterion",
+          "paragraphs": [
+            "Bind intended conditions from the owner’s Frame and commitment. Derive observed conditions from qualified evidence. A settled result is PASS or FAIL, with the owner’s decision and independent review. Use OPEN when material proof, authority or coverage is unresolved. Record the specific obligation and what would resolve it.",
+            "A human, agent, or both can contribute qualifying evidence. The OU can stand alone. When an occurrence supports several OUs, retain its execution identity and link it to each relevant evaluation."
+          ]
+        },
+        {
+          "title": "Scope and Contribution",
+          "url": "https://wjhearne.github.io/cortex/#bounded-work--scope-and-contribution",
+          "paragraphs": [
+            "A Ticket can use a versioned Skill. Tickets contribute to a Mission, Missions to a Campaign, and Campaigns to an Epic. The parent has its own purpose, owner, criterion and contribution rule. Reconcile shared effects once at the parent’s declared grain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "correction-and-redesign",
+      "title": "Correction and Redesign",
+      "url": "https://wjhearne.github.io/cortex/#correction-and-redesign",
+      "summary": "Repair reissues the same Frame for the same purpose with modified Features. Fork creates a successor Frame for extended purpose or a distinct path. Both preserve the original record and outcome evidence.",
+      "diagram": {
+        "title": "Fork and Repair Lineage",
+        "url": "https://wjhearne.github.io/cortex/exhibits/workflow/fork-and-repair.svg",
+        "caption": "The original Frame, OU and verdict remain in the linked history for either path.",
+        "evidenceScope": "Lineage rule for the current workflow. Repair and Fork require a qualified owner decision and their own evidence before a new outcome settles.",
+        "connectionsUrl": "https://wjhearne.github.io/cortex/#correction-and-redesign--fork-and-repair-connections",
+        "connections": [
+          "Frame A · original identity and Features → Original OU and verdict retained.",
+          "Original OU and verdict retained → What changed?.",
+          "What changed? → REPAIR · reissue Frame A as a new revision (same purpose, modified Features).",
+          "REPAIR · reissue Frame A as a new revision → New attempt and separate binary verdict.",
+          "What changed? → FORK · successor Frame B (extended purpose or distinct path).",
+          "FORK · successor Frame B → New OU, criterion and separate binary verdict.",
+          "New attempt and separate binary verdict → Linked history, never overwritten.",
+          "New OU, criterion and separate binary verdict → Linked history, never overwritten.",
+          "Original OU and verdict retained → Linked history, never overwritten."
+        ]
+      },
+      "sections": [
+        {
+          "title": "Choose the Lineage",
+          "url": "https://wjhearne.github.io/cortex/#correction-and-redesign--choose-the-lineage",
+          "paragraphs": [
+            "Use Repair when the purpose holds and a changed Feature corrects the scoped work. Reissue Frame A at a new revision. Link the new attempt and evaluation to what they address. Keep the original OU and verdict.",
+            "Use Fork for an extended purpose or distinct successor path. Establish Frame B, the successor OU and its own criterion. Bind the predecessor relationship. A later result preserves every applicable earlier decision and its evidence."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "application-documents",
+      "title": "Application Documents",
+      "url": "https://wjhearne.github.io/cortex/#application-documents"
+    },
+    {
+      "id": "original-why-anthropic",
+      "title": "Why Anthropic?",
+      "url": "https://wjhearne.github.io/cortex/#original-why-anthropic"
+    },
+    {
+      "id": "portfolio-decision-tool",
+      "title": "Portfolio Decision Tool",
+      "url": "https://wjhearne.github.io/cortex/#portfolio-decision-tool"
+    },
+    {
+      "id": "decision-environment",
+      "title": "Work, Authority, and Evidence",
+      "url": "https://wjhearne.github.io/cortex/#decision-environment"
+    },
+    {
+      "id": "decision-reporting",
+      "title": "Decision Reporting",
+      "url": "https://wjhearne.github.io/cortex/#decision-reporting"
+    },
+    {
+      "id": "responsibility-map",
+      "title": "Responsibility Map",
+      "url": "https://wjhearne.github.io/cortex/#responsibility-map"
+    },
+    {
+      "id": "cortex",
+      "title": "Cortex",
+      "url": "https://wjhearne.github.io/cortex/#cortex"
+    },
+    {
+      "id": "sales-workspace",
+      "title": "Sales Decision Workspace",
+      "url": "https://wjhearne.github.io/cortex/#sales-workspace"
+    },
+    {
+      "id": "relationship-record",
+      "title": "Organizational Relationships",
+      "url": "https://wjhearne.github.io/cortex/#relationship-record"
+    },
+    {
+      "id": "portfolio-reader",
+      "title": "Source-Linked Portfolio",
+      "url": "https://wjhearne.github.io/cortex/#portfolio-reader"
+    },
+    {
+      "id": "vehicle-equity",
+      "title": "Vehicle Equity Tool",
+      "url": "https://wjhearne.github.io/cortex/#vehicle-equity"
+    },
+    {
+      "id": "vehicle-comparison",
+      "title": "Vehicle Feature Comparison",
+      "url": "https://wjhearne.github.io/cortex/#vehicle-comparison"
+    },
+    {
+      "id": "independent-perspectives",
+      "title": "Independent Perspectives",
+      "url": "https://wjhearne.github.io/cortex/#independent-perspectives"
+    },
+    {
+      "id": "bounded-work",
+      "title": "Purpose to Outcome",
+      "url": "https://wjhearne.github.io/cortex/#bounded-work"
+    },
+    {
+      "id": "question-and-evidence",
+      "title": "Questions, Evidence, and Findings",
+      "url": "https://wjhearne.github.io/cortex/#question-and-evidence"
+    },
+    {
+      "id": "completeness-review",
+      "title": "Completeness Review",
+      "url": "https://wjhearne.github.io/cortex/#completeness-review"
+    },
+    {
+      "id": "correction-and-redesign",
+      "title": "Correction and Redesign",
+      "url": "https://wjhearne.github.io/cortex/#correction-and-redesign"
+    },
+    {
+      "id": "testing-a-correction",
+      "title": "Testing a Correction",
+      "url": "https://wjhearne.github.io/cortex/#testing-a-correction"
+    },
+    {
+      "id": "organizational-alignment",
+      "title": "Organizational Alignment",
+      "url": "https://wjhearne.github.io/cortex/#organizational-alignment"
+    },
+    {
+      "id": "knowledge-reuse",
+      "title": "Inheritable Knowledge",
+      "url": "https://wjhearne.github.io/cortex/#knowledge-reuse"
+    },
+    {
+      "id": "withdrawal",
+      "title": "Withdrawal",
+      "url": "https://wjhearne.github.io/cortex/#withdrawal"
+    },
+    {
+      "id": "fatigue",
+      "title": "Cognitive Fatigue",
+      "url": "https://wjhearne.github.io/cortex/#fatigue"
+    },
+    {
+      "id": "practice-and-policy",
+      "title": "When a Pattern Becomes a Rule",
+      "url": "https://wjhearne.github.io/cortex/#practice-and-policy"
+    },
+    {
+      "id": "consultative-selling",
+      "title": "Consultative Selling",
+      "url": "https://wjhearne.github.io/cortex/#consultative-selling"
+    },
+    {
+      "id": "decision-evaluation",
+      "title": "Evaluating an Agent’s Decision",
+      "url": "https://wjhearne.github.io/cortex/#decision-evaluation"
+    },
+    {
+      "id": "value",
+      "title": "Who Receives the Value?",
+      "url": "https://wjhearne.github.io/cortex/#value"
+    },
+    {
+      "id": "validation",
+      "title": "Who Did the Checking?",
+      "url": "https://wjhearne.github.io/cortex/#validation"
+    },
+    {
+      "id": "checking-time",
+      "title": "Whose Time Did AI Save?",
+      "url": "https://wjhearne.github.io/cortex/#checking-time"
+    },
+    {
+      "id": "attribution",
+      "title": "What Caused the Change?",
+      "url": "https://wjhearne.github.io/cortex/#attribution"
+    },
+    {
+      "id": "two-corrections",
+      "title": "Two Corrections, Two Outcomes",
+      "url": "https://wjhearne.github.io/cortex/#two-corrections"
+    },
+    {
+      "id": "source-records-study",
+      "title": "Testing Access to Source Records",
+      "url": "https://wjhearne.github.io/cortex/#source-records-study"
+    },
+    {
+      "id": "scoring-decisions",
+      "title": "Scoring a Decision",
+      "url": "https://wjhearne.github.io/cortex/#scoring-decisions"
+    },
+    {
+      "id": "workload-comparison",
+      "title": "Workload and the Value of Source Links",
+      "url": "https://wjhearne.github.io/cortex/#workload-comparison"
+    },
+    {
+      "id": "memo-decision",
+      "title": "When a Plain Memo Is Enough",
+      "url": "https://wjhearne.github.io/cortex/#memo-decision"
+    },
+    {
+      "id": "returning-learning",
+      "title": "Returning What Colleagues Learn",
+      "url": "https://wjhearne.github.io/cortex/#returning-learning"
+    },
+    {
+      "id": "account-recovery",
+      "title": "When an Account Has Recovered",
+      "url": "https://wjhearne.github.io/cortex/#account-recovery"
+    },
+    {
+      "id": "day-59",
+      "title": "What the Team Could Know by Day 59",
+      "url": "https://wjhearne.github.io/cortex/#day-59"
+    },
+    {
+      "id": "correction-transfer",
+      "title": "Would the Correction Survive a Handoff?",
+      "url": "https://wjhearne.github.io/cortex/#correction-transfer"
+    },
+    {
+      "id": "jason-hearne",
+      "title": "W. Jason Hearne",
+      "url": "https://wjhearne.github.io/cortex/#jason-hearne"
+    },
+    {
+      "id": "authorship",
+      "title": "Design, Development, and Responsibility",
+      "url": "https://wjhearne.github.io/cortex/#authorship"
+    },
+    {
+      "id": "learning-python",
+      "title": "Learning Python",
+      "url": "https://wjhearne.github.io/cortex/#learning-python"
+    },
+    {
+      "id": "performance-review",
+      "title": "Platform Performance Review",
+      "url": "https://wjhearne.github.io/cortex/#performance-review"
+    },
+    {
+      "id": "realpage-agreements",
+      "title": "RealPage’s 2014 Agreements",
+      "url": "https://wjhearne.github.io/cortex/#realpage-agreements"
+    },
+    {
+      "id": "regional-monitoring-case",
+      "title": "A Regional Video Monitoring Agreement",
+      "url": "https://wjhearne.github.io/cortex/#regional-monitoring-case"
+    },
+    {
+      "id": "regional-owner-decision",
+      "title": "From a Regional Meeting to an Owner’s Budget Decision",
+      "url": "https://wjhearne.github.io/cortex/#regional-owner-decision"
+    },
+    {
+      "id": "incomplete-property-list",
+      "title": "The Incomplete Property List",
+      "url": "https://wjhearne.github.io/cortex/#incomplete-property-list"
+    },
+    {
+      "id": "sales-report",
+      "title": "One Salesperson’s Account After Adoption",
+      "url": "https://wjhearne.github.io/cortex/#sales-report"
+    },
+    {
+      "id": "original-cover-letter",
+      "title": "Cover Letter",
+      "url": "https://wjhearne.github.io/cortex/#original-cover-letter"
+    },
+    {
+      "id": "original-resume",
+      "title": "Résumé",
+      "url": "https://wjhearne.github.io/cortex/#original-resume"
+    },
+    {
+      "id": "what-are-we-scaling",
+      "title": "What Are We Scaling?",
+      "url": "https://wjhearne.github.io/cortex/#what-are-we-scaling"
+    },
+    {
+      "id": "alignment-paper",
+      "title": "Organizational Alignment · Writing Sample",
+      "url": "https://wjhearne.github.io/cortex/#alignment-paper"
+    },
+    {
+      "id": "technology-background",
+      "title": "Property Management Technology Background",
+      "url": "https://wjhearne.github.io/cortex/#technology-background"
+    },
+    {
+      "id": "owner-investment",
+      "title": "Investment and Procurement",
+      "url": "https://wjhearne.github.io/cortex/#owner-investment"
+    },
+    {
+      "id": "development-handoff",
+      "title": "Development and Design Handoff",
+      "url": "https://wjhearne.github.io/cortex/#development-handoff"
+    },
+    {
+      "id": "implementation",
+      "title": "Systems and Implementation",
+      "url": "https://wjhearne.github.io/cortex/#implementation"
+    },
+    {
+      "id": "adoption",
+      "title": "Training and Adoption",
+      "url": "https://wjhearne.github.io/cortex/#adoption"
+    },
+    {
+      "id": "outcomes",
+      "title": "Realized Outcomes",
+      "url": "https://wjhearne.github.io/cortex/#outcomes"
+    },
+    {
+      "id": "ready-for-move-in",
+      "title": "A Unit Ready for Move-In",
+      "url": "https://wjhearne.github.io/cortex/#ready-for-move-in"
+    },
+    {
+      "id": "realpage",
+      "title": "RealPage",
+      "url": "https://wjhearne.github.io/cortex/#realpage"
+    },
+    {
+      "id": "inhabit",
+      "title": "Inhabit / Streamline",
+      "url": "https://wjhearne.github.io/cortex/#inhabit"
+    },
+    {
+      "id": "stealth",
+      "title": "Stealth Monitoring",
+      "url": "https://wjhearne.github.io/cortex/#stealth"
+    },
+    {
+      "id": "ecam",
+      "title": "ECAM",
+      "url": "https://wjhearne.github.io/cortex/#ecam"
+    },
+    {
+      "id": "peek",
+      "title": "Peek",
+      "url": "https://wjhearne.github.io/cortex/#peek"
+    },
+    {
+      "id": "flora",
+      "title": "Flora Biosciences",
+      "url": "https://wjhearne.github.io/cortex/#flora"
+    },
+    {
+      "id": "sprint",
+      "title": "Sprint",
+      "url": "https://wjhearne.github.io/cortex/#sprint"
+    },
+    {
+      "id": "infosys",
+      "title": "Infosys",
+      "url": "https://wjhearne.github.io/cortex/#infosys"
+    },
+    {
+      "id": "systems-advisory",
+      "title": "Independent Systems Advisory",
+      "url": "https://wjhearne.github.io/cortex/#systems-advisory"
+    },
+    {
+      "id": "home-performance",
+      "title": "Independent Home Performance",
+      "url": "https://wjhearne.github.io/cortex/#home-performance"
+    },
+    {
+      "id": "agent-roles",
+      "title": "Roles in Delegated Work",
+      "url": "https://wjhearne.github.io/cortex/#agent-roles"
+    },
+    {
+      "id": "applying-cortex",
+      "title": "Applying Cortex Across Domains",
+      "url": "https://wjhearne.github.io/cortex/#applying-cortex"
+    },
+    {
+      "id": "library",
+      "title": "Browse Topics",
+      "url": "https://wjhearne.github.io/cortex/#library"
+    },
+    {
+      "id": "glossary",
+      "title": "Definitions",
+      "url": "https://wjhearne.github.io/cortex/#glossary"
+    },
+    {
+      "id": "career-systems-map",
+      "title": "Systems Experience",
+      "url": "https://wjhearne.github.io/cortex/#career-systems-map"
+    },
+    {
+      "id": "review-workflow",
+      "title": "How Jason Worked Through a Decision",
+      "url": "https://wjhearne.github.io/cortex/#review-workflow"
+    },
+    {
+      "id": "apex-workflow",
+      "title": "APEX Workflow",
+      "url": "https://wjhearne.github.io/cortex/#apex-workflow"
+    }
+  ]
+}
