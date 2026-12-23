@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Document · .wjh Cortex</title>
   <link rel="stylesheet" href="return-navigation.css">
+  <link rel="stylesheet" href="vendor/pdfjs/pdf_viewer.css">
   <style>
     body {
       margin: 0;
-      min-height: 100dvh;
+      height: 100dvh;
       display: grid;
       grid-template-rows: auto 1fr;
       background: #0d0c1f;
@@ -26,23 +27,52 @@
       border-bottom: 1px solid #77768b;
     }
     h1 { margin: 0; flex: 1 1 14rem; font-size: 1.1rem; }
-    #open-pdf { color: #fff; padding: .65rem .2rem; text-underline-offset: .2em; }
-    #open-pdf:focus-visible { outline: 2px solid #04d2c6; outline-offset: 3px; }
-    main { display: grid; min-height: 0; }
-    iframe { display: block; width: 100%; height: 100%; min-height: 15rem; border: 0; }
-    [hidden] { display: none; }
-    #document-status { margin: 1rem clamp(.75rem, 3vw, 2rem); }
+    .reader-controls, #zoom-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .4rem;
+    }
+    #zoom-controls button { cursor: pointer; min-inline-size: 44px; }
+    main { position: relative; min-height: 0; }
+    #scroll-view, #native-view { position: absolute; inset: 0; }
+    #scroll-view { overflow: auto; background: #4a4960; }
+    #scroll-view:focus-visible { outline: 2px solid #04d2c6; outline-offset: -2px; }
+    #native-view { width: 100%; height: 100%; border: 0; }
+    [hidden] { display: none !important; }
+    #document-status {
+      position: absolute;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .6rem;
+      margin: 1rem clamp(.75rem, 3vw, 2rem);
+    }
+    #open-original { color: #fff; text-underline-offset: .2em; }
   </style>
 </head>
 <body>
   <header>
     <a id="return-to-cortex" class="cortex-return" href="index.html"><span aria-hidden="true">←</span> Return to Cortex</a>
     <h1 id="document-title">Document</h1>
-    <a id="open-pdf" target="_blank" rel="noopener" hidden>Open original PDF (new tab)</a>
+    <div class="reader-controls">
+      <div id="zoom-controls" role="group" aria-label="Zoom" hidden>
+        <button type="button" class="cortex-return" id="zoom-out" aria-label="Zoom out">−</button>
+        <button type="button" class="cortex-return" id="fit-width">Fit width</button>
+        <button type="button" class="cortex-return" id="zoom-in" aria-label="Zoom in">+</button>
+      </div>
+      <a id="download-pdf" class="cortex-return" download hidden>Download PDF</a>
+    </div>
   </header>
   <main>
-    <iframe id="document-preview" title="PDF preview" hidden></iframe>
-    <p id="document-status">Use Cortex to choose a document.</p>
+    <div id="scroll-view" role="region" aria-label="Document pages" tabindex="0" hidden>
+      <div class="pdfViewer"></div>
+    </div>
+    <iframe id="native-view" title="Original PDF" hidden></iframe>
+    <div id="document-status">
+      <span id="status-message" role="status">Use Cortex to choose a document.</span>
+      <a id="open-original" target="_blank" rel="noopener" hidden>Open PDF in a new tab</a>
+    </div>
   </main>
   <script>
     const documents = new Map([
@@ -55,22 +85,37 @@
     const selected = documents.get(new URLSearchParams(location.search).get('id'));
     if (selected) {
       const [title, filename, returnRoute] = selected;
-      const pdf = 'documents/' + filename;
-      const open = document.getElementById('open-pdf');
-      const preview = document.getElementById('document-preview');
-      const status = document.getElementById('document-status');
+      const pdf = new URL('documents/' + filename, location.href);
+      const download = document.getElementById('download-pdf');
+      const open = document.getElementById('open-original');
+      const message = document.getElementById('status-message');
       document.title = title + ' · .wjh Cortex';
       document.getElementById('document-title').textContent = title;
       document.getElementById('return-to-cortex').href = 'index.html#' + returnRoute;
+      download.href = pdf;
+      download.hidden = false;
       open.href = pdf;
-      open.hidden = false;
-      if (navigator.pdfViewerEnabled !== false) {
-        preview.title = title + ' PDF preview';
-        preview.src = pdf;
-        preview.hidden = false;
-        status.hidden = true;
+
+      function openFallback() {
+        if (navigator.pdfViewerEnabled) {
+          const nativeView = document.getElementById('native-view');
+          nativeView.title = title + ' PDF';
+          nativeView.src = pdf;
+          nativeView.hidden = false;
+          document.getElementById('document-status').hidden = true;
+        } else {
+          message.textContent = 'The in-page reader is unavailable.';
+          open.hidden = false;
+        }
+      }
+
+      if (location.protocol === 'file:') {
+        openFallback();
       } else {
-        status.textContent = 'Open the original PDF in a new tab to read it.';
+        message.textContent = 'Loading document…';
+        import('./document-reader.mjs')
+          .then(({ openDocument }) => openDocument(pdf))
+          .catch(() => openFallback());
       }
     }
   </script>
