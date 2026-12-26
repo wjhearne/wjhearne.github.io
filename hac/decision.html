@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0D0C1F">
+  <title>Make the call · Regional portfolio review · Helm</title>
+  <link rel="icon" href="atlas-brand-studio/atlas-web-big-bird-fog-2.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="brand.css">
+  <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="decision.css">
+  <link rel="stylesheet" href="case-brand.css">
+</head>
+<body class="decision-page">
+  <a class="skip" href="#workspace">Skip to the Decision</a>
+  <header class="decision-mast"><div class="desk-wrap">
+    <a class="identity" href="index.html#top"><img src="atlas-brand-studio/atlas-web-big-bird-fog-2.svg" width="40" height="40" alt=""><span>HAC</span><small>Helm</small></a>
+    <a class="back-link" href="index.html#top"><span aria-hidden="true">←</span> Back to HAC</a>
+  </div></header>
+  <main id="workspace" class="desk-wrap">
+    <header class="case-heading">
+      <div><p class="case-context"><span id="case-scope">Austin NW portfolio</span> <i></i> November 2026 baseline</p><h1>Make the call.</h1></div>
+      <p id="case-intro">Which properties need leasing support or budget approval?</p>
+    </header>
+    <noscript><p>This interactive case uses JavaScript. <a href="index.html#example">Read the Laurel House portfolio example.</a></p></noscript>
+    <div class="case-topics" role="group" aria-label="Choose a Review">
+      <button type="button" data-topic="occupancy" aria-pressed="true"><strong>Occupancy</strong><span></span></button>
+      <button type="button" data-topic="renewals" aria-pressed="false"><strong>Renewals</strong><span></span></button>
+      <button type="button" data-topic="budget" aria-pressed="false"><strong>Maintenance Budget</strong><span></span></button>
+    </div>
+    <div class="decision-layout">
+      <section class="globe-room" aria-labelledby="room-title">
+        <header class="room-heading">
+          <div><p class="context-label">Atlas</p><h2 id="room-title">Knowledge Cloud</h2></div>
+          <button class="reset-view" id="reset-view" type="button" aria-label="Reset Atlas Knowledge Cloud"><span aria-hidden="true">⟲</span> Reset View</button>
+        </header>
+        <div class="network-stage" role="group" aria-label="Explore the linked record, policy, and decision owner">
+          <canvas aria-hidden="true"></canvas>
+          <button class="network-node" type="button" data-globe-node="record" aria-controls="node-detail" aria-pressed="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z M4 9h16 M9 9v11 M9 14h11"/></svg><span><small>Source Record</small><strong>Occupancy Report</strong></span>
+          </button>
+          <button class="network-node" type="button" data-globe-node="policy" aria-controls="node-detail" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h13v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z M8 3v18 M11 8h5 M11 12h5"/></svg><span><small>Policy</small><strong>Review Threshold</strong></span>
+          </button>
+          <button class="network-node" type="button" data-globe-node="owner" aria-controls="node-detail" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h4v4H3z M3 16h4v4H3z M17 10h4v4h-4z M7 6h3l4 6h3 M7 18h3l4-6"/></svg><span><small>Decision Owner</small><strong>Regional Manager</strong></span>
+          </button>
+        </div>
+        <div class="focus-selector">
+          <p id="focus-label">Communities below the occupancy threshold</p>
+          <div id="case-list" role="group" aria-labelledby="focus-label"></div>
+        </div>
+      </section>
+      <section class="seat-desk" aria-labelledby="seat-title">
+        <header class="seat-header">
+          <div class="seat-kicker"><p class="context-label">Helm</p><a class="mobile-globe-link" href="#room-title">Explore Atlas ↑</a></div><h2 id="seat-title">Regional Review</h2>
+          <div class="seat-switch" role="group" aria-label="Choose Your Seat">
+            <button type="button" data-seat="regional" aria-pressed="true">Regional Property Manager</button>
+            <button type="button" data-seat="community" aria-pressed="false">Community Manager</button>
+            <button type="button" data-seat="owner" aria-pressed="false">Property Owner</button>
+          </div>
+        </header>
+        <div id="node-detail" class="node-detail">
+          <p id="node-kind" class="context-label"></p><h3 id="detail-title" tabindex="-1"></h3>
+          <p id="detail-copy"></p><dl id="detail-rows"></dl>
+          <details id="evidence"><summary id="evidence-title"></summary><div id="evidence-body"></div></details>
+          <details id="case-history" hidden><summary>Decisions and work so far</summary><ol></ol></details>
+        </div>
+        <div class="call-footer">
+          <p class="context-label">Decision</p><p id="action-why"></p>
+          <label id="response-field">Response<select id="response"></select></label>
+          <div id="proposal-brief" hidden><h3 id="proposal-title"></h3><p id="proposal-summary"></p><details id="proposal-detail"><summary>What to review before and after approval</summary><dl id="proposal-facts"></dl></details></div>
+          <label id="event-field" hidden>Community Event<select id="event-format"><option>Taco Tuesday</option><option>Ice Cream Social</option><option>Pool Party</option></select></label>
+          <button id="make-call" class="primary-call" type="button"></button>
+          <p id="decision-status" role="status"></p>
+        </div>
+      </section>
+    </div>
+    <footer class="decision-foot"><span>Illustrative Portfolio · Local Simulation</span><a href="index.html#decisions">Explore Another Decision <span aria-hidden="true">↗</span></a><a href="index.html#example">Back to the portfolio example <span aria-hidden="true">↗</span></a></footer>
+    <p id="view-status" class="sr" role="status"></p>
+  </main>
+  <script src="decision-globe.js"></script><script src="portfolio-case.js?v=renewal-context"></script><script src="decision-options.js?v=property-operations"></script><script src="resident-social.js"></script><script src="decision-stories.js"></script><script src="title-case.js?v=copy-case"></script><script src="decision.js?v=copy-case"></script>
+</body>
+</html>

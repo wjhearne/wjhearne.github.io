@@ -1,0 +1,42 @@
+.renewal-page{background:#101625;color:#eef2f8}
+.renewal-page .mast-inner{min-height:64px;flex-wrap:wrap;padding-block:8px}
+.renewal-main{max-width:1080px}
+.renewal-intro{padding:clamp(38px,7vw,88px) 0 30px}
+.renewal-intro h1{font-size:clamp(2.65rem,6.5vw,5.2rem);max-width:16ch}
+.renewal-intro>p:last-of-type,.renewal-section header>p:last-child{max-width:70ch;color:#d1daea;font-size:1.08rem}
+.renewal-label{color:#b9d0fa;font-weight:720;font-size:.875rem}
+.renewal-nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px}
+.renewal-nav a,.renewal-footer a{color:#bed4ff;text-underline-offset:.22em;padding-block:8px}
+.renewal-section{padding:clamp(24px,5vw,48px) 0;border-top:1px solid #39465e;scroll-margin-top:16px}
+.renewal-section h2{font-size:clamp(1.9rem,4vw,3.2rem);line-height:1.1;margin:6px 0 10px}
+.renewal-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.renewal-cards article,.renewal-detail{background:#1c2840;border:1px solid #40516e;border-radius:8px;padding:16px}
+.renewal-cards h3,.renewal-cards h4,.renewal-report h3{margin:0 0 8px;font-size:1.12rem}
+.renewal-report{background:#f1f4fa;color:#19283e;padding:clamp(13px,2.8vw,26px);border-radius:9px;margin-top:16px}
+.renewal-report h3 span{font-weight:550;color:#48546a;font-size:.89rem;margin-inline-start:.4em}
+#handoff-next{font:inherit;font-weight:720;cursor:pointer}
+#handoff-next[hidden]{display:none}
+.handoff-records dt,.handoff-task dt{font-weight:750;margin-top:10px}
+.handoff-records dd{color:#d1daea}
+.handoff-records a,.handoff-task a{text-underline-offset:.2em}
+.handoff-work-label{margin-bottom:4px;color:#48546a;font-size:.88rem;font-weight:720}
+.handoff-task-title{margin:10px 0 0;font-size:1.16rem}
+.renewal-report .renewal-cards article{background:#fff;border-color:#c2ccdd}
+.renewal-detail{margin-top:14px}
+.renewal-detail summary{cursor:pointer;color:#d2e1ff;font-weight:730;padding-block:4px}
+.renewal-detail p{margin-block:10px}
+.renewal-page table{width:100%;table-layout:fixed}
+.renewal-page caption{text-align:left;padding:3px 0 10px;font-weight:700}
+.renewal-page th,.renewal-page td{text-align:left;padding:9px clamp(4px,1.5vw,14px);overflow-wrap:anywhere;vertical-align:top}
+.renewal-page th:first-child{width:44%}
+.renewal-page td{font-variant-numeric:tabular-nums;font-weight:750}
+.renewal-page td small{display:block;font-weight:550}
+.renewal-detail thead{background:#263752;color:#eef2f8}
+.renewal-detail tr+tr{border-color:#52617b}
+.report-note,.renewal-outlook{margin-top:13px}
+.report-note{font-size:.91rem;color:#43516a}
+.renewal-assumptions{border-top:1px solid #c2ccdd;margin-top:14px;padding-top:8px}
+.renewal-assumptions summary{cursor:pointer;font-weight:720;padding-block:5px}
+.renewal-assumptions p{margin-top:8px;max-width:76ch}
+.renewal-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #39465e;padding-block:18px}
+@media(max-width:620px){.renewal-cards{grid-template-columns:1fr}.renewal-page th,.renewal-page td{font-size:.84rem}}
