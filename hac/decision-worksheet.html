@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A one-page HAC worksheet for evaluating a decision from your own operation.">
   <title>Decision Worksheet · HAC</title>
-  <link rel="icon" href="atlas-brand-studio/atlas-web-big-bird-fog-2.svg" type="image/svg+xml">
+  <link rel="icon" href="atlas-brand-studio/xtlas/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="brand.css">
   <style>
     body { background: var(--fog); color: var(--ink); }
@@ -20,6 +20,7 @@
       box-shadow: var(--lift);
     }
     .kicker { color: var(--teal-ink); font-size: .77rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+    .worksheet-brand { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
     h1 { margin: .15em 0 .24em; font-size: clamp(2rem, 6vw, 4.2rem); letter-spacing: -.05em; line-height: .95; }
     .lead { max-width: 53ch; }
     .fields { margin-top: 20px; }
@@ -45,6 +46,7 @@
       html, body, .worksheet { background: #fff; color: #000; }
       .worksheet { width: auto; margin: 0; padding: 0; border: 0; box-shadow: none; }
       h1 { font-size: 30pt; }
+      .worksheet-brand img { width: 32mm; height: auto; }
       .field h2 { font-size: 13pt; }
       .field { padding-block: 9pt 6pt; }
       .writing span { min-height: 17pt; }
@@ -55,7 +57,10 @@
 <body>
   <main class="worksheet" aria-labelledby="worksheet-title">
     <header>
-      <p class="kicker">HAC · Evaluation Worksheet</p>
+      <div class="worksheet-brand">
+        <p class="kicker">HAC · Evaluation Worksheet</p>
+        <img src="atlas-brand-studio/xtlas/wordmark-primary.svg" width="120" height="100" alt="Xtlas">
+      </div>
       <h1 id="worksheet-title">One operating decision</h1>
       <p class="lead">Use a decision your team already reviews. Take the completed page into your next operating review.</p>
     </header>

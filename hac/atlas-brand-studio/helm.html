@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas | HELM</title>
 <meta name="application-name" content="HELM"><meta name="apple-mobile-web-app-title" content="HELM"><meta name="theme-color" content="#1D1C38">
-<link rel="icon" type="image/svg+xml" href="atlas-web-big-bird-fog-2.svg">
+<link rel="icon" type="image/svg+xml" href="xtlas/favicon.svg">
 <script>
 const helmWeb = false;
 const helmDisplay = matchMedia('(display-mode: standalone), (display-mode: fullscreen), (display-mode: minimal-ui), (display-mode: window-controls-overlay)');
@@ -1290,7 +1290,7 @@ if(state.layout==="Desk")return `<div class="work"><section class="selector"><di
 if(state.layout==="Collections"){const groups=[...new Set(list.map(v=>v.section))];return `<section class="shelf"><div class="toolbar">${colsSelect()}</div><div class="shelfGroups">${groups.map(g=>`<section class="collectionGroup"><h2 class="collectionHeading">${headingHtml(g)}</h2><div class="gallery">${list.filter(x=>x.section===g).map(tile).join("")}</div></section>`).join("")}</div></section>${inspector(r)}`;}
 return `<div class="readerwrap"><div class="readerbar">${colsSelect()}<label class="small">Read <select data-field="report" class="filter">${list.map(x=>`<option value="${x.id}" ${x.id===r.id?"selected":""}>${headingHtml(x.title)}</option>`).join("")}</select></label></div>${inspector(r)}</div>`;}
 function paintBody(){byId("surface").innerHTML=body();if(isBrief())window.HelmPortfolio.bindBrief();else if(state.page==="Waterfall")window.HelmPortfolio.bindWaterfall();hashWrite();window.HelmMotion?.sync();}
-const helmWordmark="<button class=\"atlas-lockup\" type=\"button\" data-atlas-motion aria-label=\"HELM · replay the Atlas mark\" title=\"Replay the Atlas mark\"><span class=\"atlas-symbol\" aria-hidden=\"true\"><img src=\"atlas-web-big-bird-fog-2.svg\" width=\"52\" height=\"52\" alt=\"\"></span><span class=\"lockup-divider\" aria-hidden=\"true\"></span><span class=\"helm-name\">helm</span></button>";
+const helmWordmark="<button class=\"atlas-lockup\" type=\"button\" data-atlas-motion aria-label=\"HELM · replay the Atlas mark\" title=\"Replay the Atlas mark\"><span class=\"atlas-symbol\" aria-hidden=\"true\"><img src=\"xtlas/mark-reverse.svg\" width=\"52\" height=\"52\" alt=\"\"></span><span class=\"lockup-divider\" aria-hidden=\"true\"></span><span class=\"helm-name\">helm</span></button>";
 function render(){
   const analytics=state.page==="Performance Analytics",listPage=["Library","Saved","Source index"].includes(state.page),reader=state.page==="Report";
   const nav=(key,icon,label)=>`<button class="navitem sub ${state.page===key?"active":""}" data-page="${key}" ${state.page===key?'aria-current="page"':""}>${helmIcon(icon)} ${headingHtml(label)}</button>`;

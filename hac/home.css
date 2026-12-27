@@ -228,6 +228,7 @@ section[id], article[id], #trace { scroll-margin-top: 18px; }
 .footer nav a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 .personal-mark { font-size: 29px; font-weight: 800; letter-spacing: -.055em; padding: 8px 12px; text-decoration: none; }
 .personal-mark span { color: var(--teal); }
+.footer-xtlas { gap: 8px; }
 
 @media (max-width: 790px) {
   .helm-invitation { grid-template-columns: 1fr; }
