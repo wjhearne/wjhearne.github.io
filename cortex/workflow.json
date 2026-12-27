@@ -328,22 +328,22 @@
     },
     {
       "id": "portfolio-decision-tool",
-      "title": "Portfolio Decision Tool",
+      "title": "Aperture",
       "url": "https://wjhearne.github.io/cortex/#portfolio-decision-tool"
     },
     {
       "id": "decision-environment",
-      "title": "Work, Authority, and Evidence",
+      "title": "HAC - Helm, Atlas & Cortex",
       "url": "https://wjhearne.github.io/cortex/#decision-environment"
     },
     {
       "id": "decision-reporting",
-      "title": "Decision Reporting",
+      "title": "HELM",
       "url": "https://wjhearne.github.io/cortex/#decision-reporting"
     },
     {
       "id": "responsibility-map",
-      "title": "Responsibility Map",
+      "title": "Atlas",
       "url": "https://wjhearne.github.io/cortex/#responsibility-map"
     },
     {
@@ -353,32 +353,22 @@
     },
     {
       "id": "sales-workspace",
-      "title": "Sales Decision Workspace",
+      "title": "Sales Cortex",
       "url": "https://wjhearne.github.io/cortex/#sales-workspace"
     },
     {
-      "id": "relationship-record",
-      "title": "Organizational Relationships",
-      "url": "https://wjhearne.github.io/cortex/#relationship-record"
-    },
-    {
-      "id": "portfolio-reader",
-      "title": "Source-Linked Portfolio",
-      "url": "https://wjhearne.github.io/cortex/#portfolio-reader"
-    },
-    {
       "id": "vehicle-equity",
-      "title": "Vehicle Equity Tool",
+      "title": "MyBearing",
       "url": "https://wjhearne.github.io/cortex/#vehicle-equity"
     },
     {
       "id": "vehicle-comparison",
-      "title": "Vehicle Feature Comparison",
+      "title": "Compass",
       "url": "https://wjhearne.github.io/cortex/#vehicle-comparison"
     },
     {
       "id": "independent-perspectives",
-      "title": "Independent Perspectives",
+      "title": "Assembly of Elders",
       "url": "https://wjhearne.github.io/cortex/#independent-perspectives"
     },
     {
@@ -387,24 +377,9 @@
       "url": "https://wjhearne.github.io/cortex/#bounded-work"
     },
     {
-      "id": "question-and-evidence",
-      "title": "Questions, Evidence, and Findings",
-      "url": "https://wjhearne.github.io/cortex/#question-and-evidence"
-    },
-    {
-      "id": "completeness-review",
-      "title": "Completeness Review",
-      "url": "https://wjhearne.github.io/cortex/#completeness-review"
-    },
-    {
       "id": "correction-and-redesign",
       "title": "Correction and Redesign",
       "url": "https://wjhearne.github.io/cortex/#correction-and-redesign"
-    },
-    {
-      "id": "testing-a-correction",
-      "title": "Testing a Correction",
-      "url": "https://wjhearne.github.io/cortex/#testing-a-correction"
     },
     {
       "id": "organizational-alignment",
@@ -413,98 +388,13 @@
     },
     {
       "id": "knowledge-reuse",
-      "title": "Inheritable Knowledge",
+      "title": "Inheritable Wealth",
       "url": "https://wjhearne.github.io/cortex/#knowledge-reuse"
-    },
-    {
-      "id": "withdrawal",
-      "title": "Withdrawal",
-      "url": "https://wjhearne.github.io/cortex/#withdrawal"
-    },
-    {
-      "id": "fatigue",
-      "title": "Cognitive Fatigue",
-      "url": "https://wjhearne.github.io/cortex/#fatigue"
-    },
-    {
-      "id": "practice-and-policy",
-      "title": "When a Pattern Becomes a Rule",
-      "url": "https://wjhearne.github.io/cortex/#practice-and-policy"
     },
     {
       "id": "consultative-selling",
       "title": "Consultative Selling",
       "url": "https://wjhearne.github.io/cortex/#consultative-selling"
-    },
-    {
-      "id": "decision-evaluation",
-      "title": "Evaluating an Agent’s Decision",
-      "url": "https://wjhearne.github.io/cortex/#decision-evaluation"
-    },
-    {
-      "id": "value",
-      "title": "Who Receives the Value?",
-      "url": "https://wjhearne.github.io/cortex/#value"
-    },
-    {
-      "id": "validation",
-      "title": "Who Did the Checking?",
-      "url": "https://wjhearne.github.io/cortex/#validation"
-    },
-    {
-      "id": "checking-time",
-      "title": "Whose Time Did AI Save?",
-      "url": "https://wjhearne.github.io/cortex/#checking-time"
-    },
-    {
-      "id": "attribution",
-      "title": "What Caused the Change?",
-      "url": "https://wjhearne.github.io/cortex/#attribution"
-    },
-    {
-      "id": "two-corrections",
-      "title": "Two Corrections, Two Outcomes",
-      "url": "https://wjhearne.github.io/cortex/#two-corrections"
-    },
-    {
-      "id": "source-records-study",
-      "title": "Testing Access to Source Records",
-      "url": "https://wjhearne.github.io/cortex/#source-records-study"
-    },
-    {
-      "id": "scoring-decisions",
-      "title": "Scoring a Decision",
-      "url": "https://wjhearne.github.io/cortex/#scoring-decisions"
-    },
-    {
-      "id": "workload-comparison",
-      "title": "Workload and the Value of Source Links",
-      "url": "https://wjhearne.github.io/cortex/#workload-comparison"
-    },
-    {
-      "id": "memo-decision",
-      "title": "When a Plain Memo Is Enough",
-      "url": "https://wjhearne.github.io/cortex/#memo-decision"
-    },
-    {
-      "id": "returning-learning",
-      "title": "Returning What Colleagues Learn",
-      "url": "https://wjhearne.github.io/cortex/#returning-learning"
-    },
-    {
-      "id": "account-recovery",
-      "title": "When an Account Has Recovered",
-      "url": "https://wjhearne.github.io/cortex/#account-recovery"
-    },
-    {
-      "id": "day-59",
-      "title": "What the Team Could Know by Day 59",
-      "url": "https://wjhearne.github.io/cortex/#day-59"
-    },
-    {
-      "id": "correction-transfer",
-      "title": "Would the Correction Survive a Handoff?",
-      "url": "https://wjhearne.github.io/cortex/#correction-transfer"
     },
     {
       "id": "jason-hearne",

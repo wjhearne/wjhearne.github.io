@@ -67,32 +67,7 @@
       "label": "W. Jason Hearne",
       "status": "Technology sales and applied AI",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewResume",
-            "line": 3,
-            "heading": "# W. Jason Hearne",
-            "anchor": "Enterprise Technology Sales and Applied AI · For 20 years, I’ve helped clients decide which technologies to buy, put them to work and measure what changed."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 35,
-            "heading": "# Additional Information",
-            "anchor": "The person who authorized a software purchase, the person who implemented it and the person who uses it every day may have three entirely different opinions of its value."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 39,
-            "heading": "# Additional Information",
-            "anchor": "I want to help your team design and conduct studies, interview the people doing the work, test what we hear against operating records and publish what we learn, particularly when it surprises us."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 41,
-            "heading": "# Additional Information",
-            "anchor": "Whatever question we pursue, I’d like the people whose work we study to read our findings and recognize their profession in them."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "I spent twenty years helping companies choose and use technology. After a purchase, I had a question for the executive who approved it, the consultant who installed the software and the employee who used it every day. What changed? That question now shapes my interest in AI. When an assistant saves me an hour, how much of the checking have I passed on to someone else? I’ve seen colleagues and customers spend time checking work that looked finished. I don’t know how often that happens beyond the teams I’ve worked with, or when the time saved outweighs the extra effort. I’m new to formal research. I want to join a team where I can bring questions from the field and learn to design studies that could change my mind. Jason asked Claude to compile a client’s property list and sent it after the assistant described it as complete. The client recognized the omissions from knowledge of the portfolio. The list covered only half the communities. The essay asks how much time the error cost the client. It gives no estimate of that time.",
           "bindingIds": [
@@ -381,26 +356,7 @@
       "label": "Should this customer buy anything?",
       "status": "Selling software to property managers",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewLetter",
-            "line": 11,
-            "heading": "# Additional Information",
-            "anchor": "I often say I’m an accidental salesman. I studied psychology, and I’ve always enjoyed helping people solve their problems. Representing RealPage’s entire line of more than 100 products afforded me a luxury. I could sit down with a client without having decided what, if anything, they ought to buy."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 13,
-            "heading": "# Additional Information",
-            "anchor": "I had to listen and earn their trust. I’ve found that the ideal time to ask one more question is the moment I’m reasonably certain I understand the problem."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 19,
-            "heading": "# Additional Information",
-            "anchor": "Sometimes the only thing that needed adjusting was my understanding of their business. Our small and midsize business division adopted the review."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "At RealPage, Jason advised apartment owners and managers on more than 100 software products. With that many products available, he could begin the meeting by asking what the customer was trying to accomplish. Sometimes the customer already owned everything needed. Suppose an apartment owner expects a fee to appear on a tenant’s account, but the charge is missing. A seller might see a need for new billing software. One question for the owner could change that recommendation. Had someone deliberately waived the fee? If the owner had approved a waiver, automating the charge would undo that decision. The answer determines whether the seller should recommend a change at all. The client’s intended policy came first, followed by a check of what the existing software could already do.",
           "bindingIds": [
@@ -416,32 +372,7 @@
       "label": "The Platform Performance Review",
       "status": "What the operator bought, installed and used",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewLetter",
-            "line": 15,
-            "heading": "# Additional Information",
-            "anchor": "A colleague in Client Care and I developed the Platform Performance Review. We compared what clients had purchased with what they’d configured and what they actually used. If a client wasn’t collecting a particular fee, was it an oversight or a perfectly good business decision?"
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 17,
-            "heading": "# Additional Information",
-            "anchor": "Well, we asked them."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 19,
-            "heading": "# Additional Information",
-            "anchor": "Sometimes the only thing that needed adjusting was my understanding of their business. Our small and midsize business division adopted the review."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 51,
-            "heading": "#### 2014 Deal of the Year",
-            "anchor": "Platform Performance Review · Co-developed a review with Client Care comparing what operators purchased, configured and used. When a fee went uncollected, we asked whether the operator had waived it deliberately. Sometimes the best recommendation required no new purchase. The small and midsize business division adopted the review."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "Jason and a colleague in RealPage’s Client Care team developed a way to check whether property managers were getting what they expected from their software. They called it the Platform Performance Review. They checked the purchase, configuration and activity records for the same capability. The contract showed what the operator had bought. The settings showed what the software was configured to do. Activity records showed whether employees used that capability in daily work. A missing fee could mean that a setting was wrong or that the owner had deliberately waived it. The operator could say which explanation applied and whether a change was warranted. Jason reports that RealPage’s small and midsize business division adopted the review he developed with Client Care. That is evidence of adoption within the company. The financial benefit to clients would require a separate measurement.",
           "bindingIds": [
@@ -462,26 +393,7 @@
       "label": "The missing apartment communities",
       "status": "How half a portfolio disappeared from a report",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewWhy",
-            "line": 13,
-            "heading": "# Why Anthropic?",
-            "anchor": "For a business review, I asked Claude to list every apartment community in my client’s portfolio using their Excel workbook."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 15,
-            "heading": "# Why Anthropic?",
-            "anchor": "Claude assured me the list was complete. I believed it. I sent it."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 17,
-            "heading": "# Why Anthropic?",
-            "anchor": "My client very graciously pointed out that I’d accounted for only half of their communities."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "Jason asked Claude, an AI assistant, to list every apartment community in a client’s Excel workbook for a business review. Claude said the list was complete. Jason relied on that assurance and sent the list to the client. The client recognized the omissions from knowledge of the portfolio. The list covered only half the communities. Every row on the list could have been accurate. Checking those rows alone would still have left the missing communities out of sight. A completeness check has to start with the source. The account leaves open how many omitted names the workbook itself could have supplied. Jason asked Claude how it would have approached the request. Claude suggested identifying every place a community might appear. Jason asked for a single word for that instruction. They developed the resulting method under the name Dragnet.",
           "bindingIds": [
@@ -502,38 +414,7 @@
       "label": "Dragnet",
       "status": "How to check for missing records",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewWhy",
-            "line": 25,
-            "heading": "# Why Anthropic?",
-            "anchor": "Claude suggested identifying every place a community might appear in the workbook. I asked for one word to convey that intent."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 27,
-            "heading": "# Why Anthropic?",
-            "anchor": "Dragnet."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 29,
-            "heading": "# Why Anthropic?",
-            "anchor": "We built a skill around it. We document where we looked and what we couldn’t verify. A second agent searches the original workbook for omissions."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 31,
-            "heading": "# Why Anthropic?",
-            "anchor": "After all, I could have verified every community on that list and still sent my client half a list."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 33,
-            "heading": "# Why Anthropic?",
-            "anchor": "Knowing is half the battle."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "Dragnet checks a result for omissions by searching the original material again, this time looking for records the result left out. Which communities appear in the source workbook but never made it onto the client’s list? Jason developed the method with Claude after his client found omissions in a list of apartment properties. The person preparing the list first identifies where a community could appear, records which parts were checked and flags entries that cannot yet be resolved. A second AI agent searches the original workbook independently and compares what it finds with the proposed list. Checking each name on a list can establish that it belongs there. It cannot tell you whose name is missing.",
           "bindingIds": [
@@ -551,32 +432,7 @@
       "label": "Who received the value of the sale?",
       "status": "What did the software purchase change for the client?",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewLetter",
-            "line": 5,
-            "heading": "# Additional Information",
-            "anchor": "In 2013, I finished at 286% of quota at RealPage, a leading ERP SaaS provider for multifamily real estate operators. I knew, to the dollar, what the contracts I’d sold were worth to my employer."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 7,
-            "heading": "# Additional Information",
-            "anchor": "What were they worth to my clients? Did they realize the value we’d projected together?"
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 35,
-            "heading": "# Additional Information",
-            "anchor": "The person who authorized a software purchase, the person who implemented it and the person who uses it every day may have three entirely different opinions of its value."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 9,
-            "heading": "# Why Anthropic?",
-            "anchor": "I sold smartphones in the early days of mobile data. The first time you walked through my door, I could tell you which features I thought you’d value. The second time, you could tell me."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "Jason’s résumé reports reaching 286% of his 2013 sales quota at RealPage. Quota attainment compares the sales credited to a seller with the target for the period. The figure tells us how Jason performed against his employer’s target. To judge the investment, the customer would need evidence of what changed after the purchase. Imagine a property manager buying software to reduce time spent approving invoices. The executive may know the price, the implementation team may know the installation date, and the employee may still have to ask a supervisor for help on every invoice. Jason proposes asking each person what changed and checking their answers against operating records. A contract records a purchase. Installation records show what was delivered. Changes in staff workload require separate evidence.",
           "bindingIds": [
@@ -598,22 +454,10 @@
       "layers": {
         "Source": [
           {
-            "ref": "interviewWhy",
-            "line": 17,
-            "heading": "# Why Anthropic?",
-            "anchor": "My client very graciously pointed out that I’d accounted for only half of their communities."
-          },
-          {
             "ref": "interviewEssay",
             "line": 69,
             "heading": "## How do we measure good?",
             "anchor": "The first time I ask my client how they intend to run their business, I’m consulting. When I ask them to reconcile my work to the answer they’ve already given me, I’ve put them to work."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 53,
-            "heading": "# Why Anthropic?",
-            "anchor": "Then you could have called my client and asked, “How much time did Jason’s mistake cost you?”"
           }
         ],
         "Semantics": {
@@ -655,52 +499,10 @@
             "anchor": "What interests me is whether we can scale the number of clients we serve well without requiring each of them to assume a greater share of the responsibility for validating our work."
           },
           {
-            "ref": "interviewWhy",
-            "line": 37,
-            "heading": "# Why Anthropic?",
-            "anchor": "I’d given considerable thought to how many more clients I could serve. Considerably less to how much of my job I might be asking them to do."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 51,
-            "heading": "# Why Anthropic?",
-            "anchor": "You could have called me and asked, “How much time did Claude save you?”"
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 53,
-            "heading": "# Why Anthropic?",
-            "anchor": "Then you could have called my client and asked, “How much time did Jason’s mistake cost you?”"
-          },
-          {
             "ref": "interviewEssay",
             "line": 115,
             "heading": "## What would persuade me?",
             "anchor": "Across all files, how many properties did we serve to that standard in the same period? How many minutes did the client contribute per property? I’d also count repeat errors, everyone’s labor, upkeep and the cost of the agent."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 55,
-            "heading": "# Why Anthropic?",
-            "anchor": "**As an Economics Fellow at the Anthropic Institute, I’d like to make that second call.**"
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 39,
-            "heading": "# Why Anthropic?",
-            "anchor": "Suppose Claude saves me an hour preparing reports for ten clients. Each spends six additional minutes checking my work."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 41,
-            "heading": "# Why Anthropic?",
-            "anchor": "I’ve saved an hour."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 43,
-            "heading": "# Why Anthropic?",
-            "anchor": "We haven’t."
           }
         ],
         "Semantics": {
@@ -725,26 +527,7 @@
       "label": "Did Bearing cause the increase in sales?",
       "status": "Did the tool cause the increase in vehicle sales?",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewLetter",
-            "line": 27,
-            "heading": "# Additional Information",
-            "anchor": "I built Bearing to help car buyers understand their equity and Compass to compare trims. I gave Bearing to a colleague who helped train me. He went from selling 15–25 cars a month to 30–40 after he started using it."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 29,
-            "heading": "# Additional Information",
-            "anchor": "I’d love to replace “after” with “because.” I don’t have the evidence to do so."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 31,
-            "heading": "# Additional Information",
-            "anchor": "I’d start by asking him what he thought accounted for the difference. Then I’d compare his lead volume and closing rate with those of his peers before and after adoption."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "A colleague of Jason’s began using Bearing, a tool for preparing conversations with car buyers. Jason asked the salesperson by text about his monthly quota attainment. The salesperson reported that his monthly sales had risen from about 17 vehicles into the thirties after he began using Bearing. The report establishes the order of events. Several explanations still fit. A salesperson who receives more leads can sell more cars even if the share of buyers who sign stays the same. Jason would ask the seller what changed and compare the number of leads and the share that became purchases with those of peers before and after adoption. The report establishes the order of events. It leaves the effect of Bearing unresolved.",
           "bindingIds": [
@@ -1188,20 +971,7 @@
       "label": "Aperture",
       "status": "Where would a virtual tour justify its cost?",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewLetter",
-            "line": 21,
-            "heading": "# Additional Information",
-            "anchor": "At Peek, I designed Aperture and directed the AI agents that built it. What began as an Excel analysis became a tool my client could use to show an owner what we’d measured at one community, what I’d modeled for another and the assumptions behind my recommendation."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 19,
-            "heading": "### National Account Executive · Peek · 2026",
-            "anchor": "Aperture · Designed a portfolio analysis tool and directed its AI-assisted development. Defined how to reconcile property records and separate observed use from projected returns. Buyers and sellers could change pricing assumptions and compare budgets together."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "Aperture is a sales tool for comparing the cost of virtual tours with the income an apartment property might recover by leasing vacant units sooner. Jason designed it at Peek after building the initial analysis in Excel. He specified how to match properties across records, which assumptions buyers could change and how to separate recorded performance from a forecast. He directed the AI agents that built the software. At a property that already offers tours, the buyer and seller can compare which units were scanned with how long those units remained vacant. A recorded zero describes an observation. A missing record leaves the amount of activity unknown. The buyer can then model how much a shorter vacancy might be worth at a second property. The saved screens show how a buyer could change the proposed price and compare budgets in Aperture before taking a recommendation to ownership. Each scenario depends on the assumptions the buyer selects. Operating records after the investment would be needed to establish what the property actually earned.",
           "bindingIds": [
@@ -1225,20 +995,7 @@
       "label": "MyBearing & Compass",
       "status": "What can the driver afford to change?",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewResume",
-            "line": 65,
-            "heading": "## Applied AI Projects and Engineering Leadership",
-            "anchor": "Bearing and Compass · Built Bearing to show buyers their estimated equity and brief sellers on each buyer’s needs. Designed Compass to help sellers compare vehicle models and trims."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 27,
-            "heading": "# Additional Information",
-            "anchor": "I built Bearing to help car buyers understand their equity and Compass to compare trims. I gave Bearing to a colleague who helped train me. He went from selling 15–25 cars a month to 30–40 after he started using it."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "Jason built MyBearing to help drivers and salespeople see how much a car may be worth after paying off a loan or buying out a lease. Estimated equity is the vehicle’s estimated market value minus the amount needed to settle the loan or buy out the lease. If the payoff exceeds the vehicle’s estimated value, the driver has negative equity. The salesperson sends the driver a link to the report. The driver checks the mileage, describes the car’s condition and explores other vehicles. Before the visit, the salesperson can review the driver’s preferences and ask which features are worth a higher payment. Jason designed Compass and directed its development. A salesperson can open it on a tablet beside a buyer to answer a question like “Which Camry has heated seats?” A trim is a version of a model with a particular set of features. Compass puts the differences side by side.",
           "bindingIds": [
@@ -1277,14 +1034,7 @@
       "label": "Sales Cortex",
       "status": "Two deals in the same stage can require different calls",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewResume",
-            "line": 67,
-            "heading": "## Applied AI Projects and Engineering Leadership",
-            "anchor": "Sales Cortex · Designed and directed development of an AI-assisted workspace to help sellers use deal history and customer commitments to prioritize follow-up and review forecasts."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "Sales Cortex helps a seller find the buyer’s last commitment, decide whom to call and check whether a forecast still holds. Jason designed the workspace and directed its development. Two opportunities in HubSpot had reached the same stage, “Executive Validation.” One buyer had discussed price. The other wanted to proceed and needed approval. A customer relationship management system (CRM) tracks accounts, contacts and sales opportunities. The stage grouped the deals together. The conversations pointed to different next steps. The first seller needed to establish whether the buyer wanted to proceed. The second needed to identify the approver and learn what that person needed to decide. Sales Cortex connected each forecast to the exchange behind it. A seller could reopen the conversation, see when it was last checked and distinguish a completed sales task from a promise the buyer had made. I sent the proposal The buyer agreed to take it to the investment committee on Tuesday The first note records an action. The second gives the seller a reason to follow up on Wednesday.",
           "bindingIds": [
@@ -1300,14 +1050,7 @@
       "label": "HELM",
       "status": "Reporting, analytics and decisions",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewResume",
-            "line": 69,
-            "heading": "## Applied AI Projects and Engineering Leadership",
-            "anchor": "HELM · Designed a decision and analytics board for managers to trace a performance measure to its source, identify who owns the decision and see who acts next."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "HELM is the part of the design where a manager can inspect a reported figure before deciding what to do about an individual account. Jason designed it to work with Atlas, which maps responsibility, and Cortex, which preserves the evidence behind the measure. Suppose a report says a group of apartment properties is ready for rollout. A manager needs to know which properties were counted, what qualified each one as ready and who can resolve an exception. HELM would show the readiness measure alongside the decision still waiting for the manager. Atlas would identify who could resolve each exception and who should confirm the result. Cortex would supply the record used to count each site. A sign-in record shows that the employee logged in. If the site needs a working export, the next check is whether the employee can produce and open the file.",
           "bindingIds": [
@@ -1322,20 +1065,7 @@
       "label": "Checking an AI agent’s decision",
       "status": "Two small tests of how AI readers use source material",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewResume",
-            "line": 61,
-            "heading": "## Applied AI Projects and Engineering Leadership",
-            "anchor": "I decide which tasks to automate and where human judgment is essential. I translate business rules into software requirements and acceptance tests, direct AI agents to build individual components and assign independent agents to verify the results against source records."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 63,
-            "heading": "## Applied AI Projects and Engineering Leadership",
-            "anchor": "Agent evaluation · Directed two blind comparisons. Reviewers did not know which method produced each answer. One agent cited the right source but missed its rule to choose the cheaper option for equal outcomes."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "Jason directed two small comparisons to find out whether giving an AI reader a guide to the source material would improve its answers. Each comparison used a fresh pair of AI readers, six questions and passages from twelve original sources. A separate AI evaluator scored coded answers without knowing which reading method produced each one. The scoring sheet specified 18 facts the answers needed to get right. The evaluator scored factual accuracy separately from the evidence offered in support. In the first exercise, the reader using the sources directly earned 15 of 18 factual points. The reader with a navigation guide earned 13. Neither reader reached the minimum of 16 factual points. In the second exercise, the direct reader earned 10 of 18. The reader with a task-based guide earned 17 of 18 factual points. It missed a relationship between two tools and exceeded the answer limit twice. In the first exercise both readers reached the same text limit, and both received incomplete excerpts. In the second, they retrieved different amounts of material. Each comparison involved just two readers, and the second revisited familiar material. Those limits leave open whether another guide would help different readers on unfamiliar questions. One answer illustrates the difference between finding a rule and applying it. The reader had the complete rule and cited the passage that stated it. If the simpler memo worked just as well and cost less, the author would choose it. The answer discussed the trade-off but omitted the author’s choice of the simpler memo. A check limited to the citation would have found the right source. Only a comparison with the decision required by that source exposed the omission. This example shows one way a review can miss an error. It does not tell us how often that happens.",
           "bindingIds": [
@@ -1352,20 +1082,7 @@
       "label": "Learning Python",
       "status": "Python practice and current limits",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewLetter",
-            "line": 23,
-            "heading": "# Additional Information",
-            "anchor": "It took me a while to realize I’d begun at the end."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 25,
-            "heading": "# Additional Information",
-            "anchor": "I could walk a client through my spreadsheet, formula by formula. I want to do the same with the code, line by line. I’m not fluent in Python, so I started a course to learn the language from the ground up."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "Jason could explain the spreadsheet behind an Aperture recommendation formula by formula. He wants to be able to inspect, change and verify the software with the same independence. He is learning Python with an AI tutor and types each line of practice code himself. His first 30 days of practice focus on syntax, vocabulary and basic programming concepts. In guided exercises, he has written simple expressions, assigned variables, performed calculations, inspected values, interpreted errors and written checks that return true or false. He is still developing the ability to turn an analytical question into working code consistently. For more complex implementation, statistical programming and independent technical review, he relies on AI or technical collaborators. His current strength is specifying the rule a program should follow and checking the output against the business requirement. Writing and debugging the underlying code independently is a separate skill he is developing. Independent fluency is the longer-term goal of his daily practice.",
           "bindingIds": [
@@ -1522,12 +1239,6 @@
             "line": 115,
             "heading": "## What would persuade me?",
             "anchor": "Across all files, how many properties did we serve to that standard in the same period? How many minutes did the client contribute per property? I’d also count repeat errors, everyone’s labor, upkeep and the cost of the agent."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 45,
-            "heading": "# Why Anthropic?",
-            "anchor": "I’d like to study whether linking conclusions to their sources helps us resolve more cases correctly without asking clients to repeat themselves."
           }
         ],
         "Semantics": {
@@ -1665,44 +1376,7 @@
       "label": "From a Regional Presentation to an Owner’s Budget Decision",
       "status": "Reopening a dormant national account",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewResume",
-            "line": 9,
-            "heading": "### National Account Executive · Peek · 2026",
-            "anchor": "### National Account Executive · Peek · 2026"
-          },
-          {
-            "ref": "interviewResume",
-            "line": 11,
-            "heading": "### National Account Executive · Peek · 2026",
-            "anchor": "First national account executive dedicated to one of the nation’s largest apartment managers. Led national prospecting and worked with regional teams to expand coverage."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 13,
-            "heading": "### National Account Executive · Peek · 2026",
-            "anchor": "Account strategy · Met just over 300 people at 11 in-person Lunch & Learns. Each attendee became an individual sales opportunity. In 90 days, I built a national pipeline from those opportunities."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 15,
-            "heading": "### National Account Executive · Peek · 2026",
-            "anchor": "Regional adoption · Prepared briefs for marketing and operations leaders showing which communities lacked coverage and where to expand."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 17,
-            "heading": "### National Account Executive · Peek · 2026",
-            "anchor": "Helped customers in New York City, Florida and California adopt AutoScan. Reviewed usage and results with clients before renewals."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 19,
-            "heading": "### National Account Executive · Peek · 2026",
-            "anchor": "Aperture · Designed a portfolio analysis tool and directed its AI-assisted development. Defined how to reconcile property records and separate observed use from projected returns. Buyers and sellers could change pricing assumptions and compare budgets together."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "Jason reports that regional lunch & learn presentations in a national multifamily campaign generated portfolio opportunities. He tracked owner briefs generated from Aperture and commitments to seek funding as milestones. The result was $857,000 in opportunity across 77 contacts.\n\nJason describes taking over a national account at Peek after more than a year without contact. He reports no adoption and no previous meetings with the client in person or by video. By his account, property owners received briefs covering $857,000 in potential business for budget consideration. The team initially opened roughly $8 million in opportunities, according to Jason. He tracked the value of the briefs within that pipeline. Jason met regional marketing managers through 11 in-person Lunch & Learn sessions. His résumé reports just over 300 attendees. According to Jason, the managers’ portfolios did not overlap. The team opened one opportunity for each manager’s entire portfolio. In one session, 17 attendees represented 17 distinct portfolios, so the team opened 17 opportunities. Jason’s résumé describes a national pipeline built over 90 days. Jason reports that the team pursued $6.33 million after setting aside a region with little client follow-up. That total already includes the $857,000 associated with briefs sent to owners. When the team moved the relevant contacts and properties into a separate deal, it reduced the original opportunity by the same amount. Jason used Aperture to show marketing managers how virtual tours of individual apartments might reduce the number of days a unit spent on the market. Those marketing managers introduced him to the regional property managers responsible for operating performance. The property managers wanted to know how a shorter vacancy would affect income. If an apartment leased sooner, how much additional rent might remain after operating expenses? Jason estimates that he sent about 375 briefs across the campaign. He reports well over 100 commitments from regional marketing managers to take a brief to ownership and seek 2027 funding to replace the incumbent. A manager’s commitment to brief an owner, delivery of the brief and approval of a purchase are separate milestones. Separate campaigns for asset managers and regional property managers used personalized portfolio pages. Jason used Aperture’s Storyboard in business reviews with existing site contacts and created separate materials for onboarding and automatic tour scheduling.",
           "bindingIds": [
@@ -1717,62 +1391,7 @@
       "label": "Decision by Committee · Accelerating Approval through ROI",
       "status": "Stealth Monitoring and ECAM · one regional contract",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewResume",
-            "line": 21,
-            "heading": "### Director of Strategic Accounts · ECAM · 2024–2025",
-            "anchor": "### Director of Strategic Accounts · ECAM · 2024–2025"
-          },
-          {
-            "ref": "interviewResume",
-            "line": 23,
-            "heading": "### National Account Executive · Stealth Monitoring · 2023–2024",
-            "anchor": "### National Account Executive · Stealth Monitoring · 2023–2024"
-          },
-          {
-            "ref": "interviewResume",
-            "line": 25,
-            "heading": "### National Account Executive · Stealth Monitoring · 2023–2024",
-            "anchor": "Managed national video monitoring accounts at Stealth and continued that work at ECAM after the acquisition. Negotiated master agreements with security, IT, legal, procurement and operations teams."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 27,
-            "heading": "### National Account Executive · Stealth Monitoring · 2023–2024",
-            "anchor": "Atlantic Region contract · At Stealth, we displaced the incumbent and won a single contract covering every fulfillment center in a logistics provider’s Atlantic Region. I built a five-year model using the buyer’s calculations, terminology and approval format so the sponsor could defend the investment."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 29,
-            "heading": "### National Account Executive · Stealth Monitoring · 2023–2024",
-            "anchor": "Onboarding and go-live · Built an Excel template mapping components and cable runs for the buyer’s integrators. Created a form for operator responses and escalations by priority, helped design gate procedures and trained client teams to manage post orders in StealthConnect."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 31,
-            "heading": "### National Account Executive · Stealth Monitoring · 2023–2024",
-            "anchor": "Portfolio performance · Reached 137% of my 2024 quota at Stealth across the national portfolio."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 33,
-            "heading": "### National Account Executive · Stealth Monitoring · 2023–2024",
-            "anchor": "Telecommunications · Combined vandalism costs across departments, linked them to service disruptions and helped secure a pilot that grew from four to 50 towers."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 35,
-            "heading": "### National Account Executive · Stealth Monitoring · 2023–2024",
-            "anchor": "Field performance · Met with sponsors and local directors every two weeks to compare weekly incident trends with field reports and coordinate deployments."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 37,
-            "heading": "### National Account Executive · Stealth Monitoring · 2023–2024",
-            "anchor": "Sales tools · Built reusable proposals, financial models and executive briefs. Used AI for competitive research and analysis of operating data."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "At StealthMonitoring, Jason’s primary client was under a national corporate mandate to reduce spending across its warehouse and fulfillment centers. Using the client’s internal procurement, IT and facilities approval format, Jason created a five-year ROI analysis to help territory directors and regional leaders identify the assets offering the highest return. The client incorporated the analysis into its approval workflow, using it to demonstrate potential cost savings and expedite internal approvals.\n\nJason reports that his team at Stealth Monitoring replaced the incumbent video monitoring provider across a logistics customer’s Atlantic Region fulfillment centers under one contract. The buyer’s sponsor needed an investment case that would withstand internal review. Jason built a five-year model using the buyer’s own calculations and approval format so the sponsor could defend the investment. The people installing the system needed a different kind of detail, so he mapped the components and cable runs in an Excel template. He also helped define gate procedures, built a form for prioritizing responses and trained client teams in StealthConnect, where they managed instructions for the people monitoring each site. After the acquisition, Jason continued managing national accounts at ECAM.",
           "bindingIds": [
@@ -1787,44 +1406,7 @@
       "label": "MSA and Technology Consolidation",
       "status": "What happened after the agreements were signed?",
       "layers": {
-        "Source": [
-          {
-            "ref": "interviewResume",
-            "line": 39,
-            "heading": "### Enterprise and Corporate Account Executive · RealPage · 2012–2021",
-            "anchor": "### Enterprise and Corporate Account Executive · RealPage · 2012–2021"
-          },
-          {
-            "ref": "interviewResume",
-            "line": 41,
-            "heading": "### Enterprise and Corporate Account Executive · RealPage · 2012–2021",
-            "anchor": "Partnered with the East Coast vice president of sales to manage relationships with some of the nation’s largest apartment owners and operators. Advised clients across more than 100 products spanning accounting, procurement, revenue management and building technology."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 43,
-            "heading": "### Enterprise and Corporate Account Executive · RealPage · 2012–2021",
-            "anchor": "Sales performance · Reached 286% of my 2013 quota. Earned Rookie of the Year, six Achievers Club honors and two Deal of the Year awards."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 45,
-            "heading": "#### 2014 Deal of the Year",
-            "anchor": "#### 2014 Deal of the Year"
-          },
-          {
-            "ref": "interviewResume",
-            "line": 47,
-            "heading": "#### 2014 Deal of the Year",
-            "anchor": "The vice president and I closed two related agreements covering hundreds of affordable housing properties."
-          },
-          {
-            "ref": "interviewResume",
-            "line": 49,
-            "heading": "#### 2014 Deal of the Year",
-            "anchor": "Assessed each property’s requirements and designed its technology mix. During rollout, worked with client and RealPage program managers to check implementation against those requirements."
-          }
-        ],
+        "Source": [],
         "Semantics": {
           "context": "At RealPage, Jason brought disparate product agreements, billing schedules and renewal dates into alignment, creating a standardized technology stack across the portfolio. The consolidation established consistent pricing, products and services under a synchronized renewal date. It also created an opportunity to identify gaps, add products and extend agreements to multi-year terms in exchange for bundled discounts.\n\nJason’s résumé describes two agreements that he and RealPage’s East Coast vice president of sales closed together. The agreements covered hundreds of affordable housing properties. The résumé identifies that work as a 2014 Deal of the Year. Properties covered by the same agreement could still require different software configurations. Jason assessed requirements at each site and designed its mix of products. During rollout, he worked with program managers on both sides to check delivery against those requirements. The award recognized the commercial agreement. The implementation review asked whether each property received the combination of products its staff needed.",
           "bindingIds": [
@@ -4382,26 +3964,7 @@
         ],
         "scope": "Current fellowship application",
         "meaning": "Realized value is the benefit a customer can demonstrate after putting a purchase to use. Start with the problem the buyer meant to solve. Then check whether the people doing the work can complete it with less time, expense or risk.",
-        "sources": [
-          {
-            "ref": "interviewLetter",
-            "line": 5,
-            "heading": "# Additional Information",
-            "anchor": "In 2013, I finished at 286% of quota at RealPage, a leading ERP SaaS provider for multifamily real estate operators. I knew, to the dollar, what the contracts I’d sold were worth to my employer."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 7,
-            "heading": "# Additional Information",
-            "anchor": "What were they worth to my clients? Did they realize the value we’d projected together?"
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 9,
-            "heading": "# Why Anthropic?",
-            "anchor": "I sold smartphones in the early days of mobile data. The first time you walked through my door, I could tell you which features I thought you’d value. The second time, you could tell me."
-          }
-        ],
+        "sources": [],
         "usedBy": [
           "question.value",
           "case.realpage"
@@ -4480,12 +4043,6 @@
         "meaning": "Validation means checking the claim against a record or observation that could establish whether it is true. Checking each name on a returned list can reveal a wrong entry. To detect omissions, start from the workbook and ask which communities never appeared on the returned list.",
         "sources": [
           {
-            "ref": "interviewWhy",
-            "line": 17,
-            "heading": "# Why Anthropic?",
-            "anchor": "My client very graciously pointed out that I’d accounted for only half of their communities."
-          },
-          {
             "ref": "interviewEssay",
             "line": 69,
             "heading": "## How do we measure good?",
@@ -4511,26 +4068,7 @@
         ],
         "scope": "Current fellowship application",
         "meaning": "Jason developed Dragnet with Claude after a client found missing properties in a report. The preparer identifies the places a record could appear and records what was examined, what was excluded and what remains unresolved. A second reviewer starts with the original records and looks for items the first pass missed.",
-        "sources": [
-          {
-            "ref": "interviewWhy",
-            "line": 25,
-            "heading": "# Why Anthropic?",
-            "anchor": "Claude suggested identifying every place a community might appear in the workbook. I asked for one word to convey that intent."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 29,
-            "heading": "# Why Anthropic?",
-            "anchor": "We built a skill around it. We document where we looked and what we couldn’t verify. A second agent searches the original workbook for omissions."
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 31,
-            "heading": "# Why Anthropic?",
-            "anchor": "After all, I could have verified every community on that list and still sent my client half a list."
-          }
-        ],
+        "sources": [],
         "usedBy": [
           "method.dragnet",
           "case.omission"
@@ -4773,12 +4311,6 @@
         "meaning": "A Cortex connects subjects and the dated records that support a decision. Someone reviewing an invoice can follow the result back to the contract clause that applied at that property.",
         "sources": [
           {
-            "ref": "interviewResume",
-            "line": 69,
-            "heading": "## Applied AI Projects and Engineering Leadership",
-            "anchor": "HELM · Designed a decision and analytics board for managers to trace a performance measure to its source, identify who owns the decision and see who acts next."
-          },
-          {
             "ref": "interviewEssay",
             "line": 89,
             "heading": "## How do we measure good?",
@@ -4882,18 +4414,6 @@
         "meaning": "In Jason’s proposed study, scale means serving more clients to an agreed standard within the same period. Include the time each client contributes to finding and correcting errors.",
         "sources": [
           {
-            "ref": "interviewWhy",
-            "line": 51,
-            "heading": "# Why Anthropic?",
-            "anchor": "You could have called me and asked, “How much time did Claude save you?”"
-          },
-          {
-            "ref": "interviewWhy",
-            "line": 53,
-            "heading": "# Why Anthropic?",
-            "anchor": "Then you could have called my client and asked, “How much time did Jason’s mistake cost you?”"
-          },
-          {
             "ref": "interviewEssay",
             "line": 33,
             "heading": "## Organizational alignment",
@@ -4920,24 +4440,6 @@
         "scope": "Current fellowship application",
         "meaning": "Attribution asks how much of an observed change a particular intervention caused.",
         "sources": [
-          {
-            "ref": "interviewLetter",
-            "line": 27,
-            "heading": "# Additional Information",
-            "anchor": "I built Bearing to help car buyers understand their equity and Compass to compare trims. I gave Bearing to a colleague who helped train me. He went from selling 15–25 cars a month to 30–40 after he started using it."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 29,
-            "heading": "# Additional Information",
-            "anchor": "I’d love to replace “after” with “because.” I don’t have the evidence to do so."
-          },
-          {
-            "ref": "interviewLetter",
-            "line": 31,
-            "heading": "# Additional Information",
-            "anchor": "I’d start by asking him what he thought accounted for the difference. Then I’d compare his lead volume and closing rate with those of his peers before and after adoption."
-          },
           {
             "ref": "interviewEssay",
             "line": 105,
