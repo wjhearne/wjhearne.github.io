@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="launch.css">
   <link rel="stylesheet" href="purpose-editorial.css">
   <script src="example-links.js" defer></script>
+  <script src="atlas-film-v2.js" defer></script>
   <link rel="canonical" href="https://wjhearne.github.io/xtlas/">
 </head>
 <body>
@@ -46,7 +47,34 @@
         </div>
       </div>
     </section>
-    <section class="purpose-process" aria-labelledby="purpose-process-title">
+    <section class="atlas-opening" aria-label="Atlas Opening" data-atlas-arrival="9.8">
+      <div class="atlas-prologue">
+        <div class="atlas-script">
+          <p data-atlas-cue="0">It starts with a single idea.</p>
+          <p data-atlas-cue="1.7">Intent travels.</p>
+          <p data-atlas-cue="3.6">Purpose aligns.</p>
+          <p data-atlas-cue="6.48">Reach becomes global.</p>
+        </div>
+        <div class="atlas-stage">
+          <div class="hero-art">
+            <img src="atlas-film-c/atlas-rest.webp" width="2560" height="1199" fetchpriority="high" alt="Atlas and the globe stand in the foreground against a distant mountain horizon.">
+            <video class="atlas-transition" width="2560" height="1199" poster="atlas-film-c/atlas-marble.webp"
+              src="atlas-film-c/atlas-awakening.webm" data-finale-start="6.05" preload="none" muted playsinline aria-hidden="true" hidden></video>
+            <svg class="globe-entries" viewBox="0 0 2560 1199" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><g class="atlas-entry-figure" transform="translate(656 1115) scale(1.035) translate(-656 -1115)"></g></svg>
+          </div>
+        </div>
+        <div class="hero-motion-controls" role="group" aria-label="Atlas playback">
+          <button class="button button--primary atlas-play" type="button" hidden>Replay Atlas</button>
+          <button class="button globe-play" type="button" hidden>Replay Hero Signals</button>
+          <button class="button atlas-stop" type="button" hidden>Stop animation</button>
+        </div>
+        <div class="atlas-closing">
+          <p><span>Atlas held the world.</span> <strong>You hold its purpose.</strong></p>
+          <a class="atlas-enter" href="#engagement">Start with one objective <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="purpose-process" id="engagement" aria-labelledby="purpose-process-title">
       <div class="wrap">
         <h2 id="purpose-process-title">Start with one objective</h2>
         <ol class="purpose-steps">
