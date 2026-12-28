@@ -83,6 +83,9 @@
 .atlas-opening[data-playing]:not([data-arrived]) .atlas-closing strong { color: var(--white); }
 
 .atlas-action {
+  position: relative;
+  z-index: 3;
+  isolation: isolate;
   display: flex;
   justify-content: center;
   padding: clamp(14px, 2vw, 25px) var(--atlas-gutter);
@@ -194,4 +197,19 @@
   .atlas-stage { position: relative; inset: auto; width: min(100%, 700px); aspect-ratio: 2560 / 1199; }
   .atlas-opening[data-playing] .hero-art img { visibility: visible; }
   .atlas-transition, .globe-entries, .hero-motion-controls { display: none !important; }
+}
+
+/* Keep the homepage action independent of the film treatment. */
+.atlas-action > .atlas-enter.button--primary {
+  color: var(--ink);
+  background: var(--teal);
+  border-color: var(--teal);
+}
+
+@media (forced-colors: active) {
+  .atlas-action > .atlas-enter.button--primary {
+    color: ButtonText;
+    background: ButtonFace;
+    border-color: ButtonText;
+  }
 }
