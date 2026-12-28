@@ -1,0 +1,85 @@
+.hac-intro {
+  max-width: 64ch;
+  margin-block-end: var(--space-8);
+}
+
+.hac-intro h1,
+.assembly-intro h2 {
+  font-size: clamp(2.2rem, 5vw, 4.4rem);
+  margin: var(--space-2) 0 var(--space-4);
+}
+
+.case-mast #hero-title {
+  font-size: clamp(1.95rem, 4.1vw, 3.75rem);
+  margin: .2em 0 .23em;
+  line-height: .99;
+  letter-spacing: -.047em;
+  max-width: 22ch;
+}
+
+.hac-intro > p:last-child,
+.assembly-intro > p {
+  font-size: clamp(1.06rem, 1.55vw, 1.32rem);
+  max-width: 53ch;
+}
+
+.assembly {
+  background: var(--ink);
+  color: var(--white);
+  padding-block: clamp(48px, 8vw, 112px);
+  scroll-margin-top: var(--space-6);
+}
+
+.assembly-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: end;
+  margin-block-end: var(--space-6);
+}
+
+.assembly-intro h2,
+.assembly-intro > p { margin-block-end: 0; }
+
+.assembly-panorama {
+  margin: 0;
+  border: 1px solid var(--frame);
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.assembly-panorama img { display: block; width: 100%; height: auto; }
+
+.assembly-details { margin-block-start: var(--space-4); }
+
+.assembly-details summary {
+  min-height: 44px;
+  width: fit-content;
+  padding: var(--space-3) var(--space-2);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.assembly-details summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+
+.assembly-roster {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  column-gap: var(--space-6);
+  list-style-type: decimal-leading-zero;
+  margin: var(--space-2) 0 0;
+  padding-inline-start: 2.8em;
+}
+
+.assembly-roster li { padding: var(--space-3) 0; border-block-start: 1px solid var(--frame); }
+.assembly-roster li::marker { color: var(--teal); font-weight: 800; }
+.assembly-roster strong { display: block; }
+
+@media (max-width: 680px) {
+  .assembly-intro { grid-template-columns: 1fr; gap: var(--space-3); }
+}
+
+@media print {
+  .assembly { color: var(--ink); background: var(--white); padding-block: var(--space-6); }
+}

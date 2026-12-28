@@ -1,0 +1,14 @@
+.decision-page, .renewal-page { background: var(--ink); color: var(--white); font-family: var(--font-body); }
+.decision-mast, .renewal-page .mast { position: relative; background: var(--navy); border-color: var(--slate); }
+.decision-mast::before, .renewal-page .mast::before { position: absolute; inset: 0 0 auto; height: 2px; background: var(--signature); content: ''; }
+.decision-page .case-context, .renewal-page .renewal-label, .decision-page .globe-room .context-label { color: var(--teal); }
+.decision-page .decision-layout { border-color: var(--frame); border-radius: var(--radius-panel); }
+.decision-page .globe-room { background: var(--navy); }
+.decision-page .seat-desk, .renewal-page .renewal-report { background: var(--fog); color: var(--ink); --focus: var(--deep-purple); }
+.decision-page .seat-desk .context-label, .renewal-page .handoff-work-label { color: var(--teal-ink); }
+.decision-page .primary-call, .renewal-page .renewal-report button.action { color: var(--ink); background: var(--teal); border-color: var(--teal-ink); border-radius: var(--radius-button); }
+.decision-page .primary-call:hover, .renewal-page .renewal-report button.action:hover { color: var(--ink); background: var(--teal); box-shadow: inset 0 0 0 2px var(--ink); }
+.decision-page .decision-foot, .renewal-page .renewal-detail { color: var(--white); }
+.renewal-page .renewal-detail { background: var(--navy); border-color: var(--frame); border-radius: var(--radius-panel); }
+.renewal-page .renewal-report { border-radius: var(--radius-panel); }
+.renewal-page .report-note { color: var(--ink); }

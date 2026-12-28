@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A printable Xtlas worksheet for preparing a decision and measuring its outcome.">
+  <title>Decision Worksheet · Xtlas</title>
+  <link rel="icon" href="atlas-brand-studio/xtlas/favicon-ink.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="brand.css">
+  <style>
+    body { background: var(--fog); color: var(--ink); }
+    h1, h2, p { margin: 0; }
+    .worksheet {
+      width: min(100% - 32px, 820px);
+      margin: clamp(16px, 5vw, 60px) auto;
+      padding: clamp(20px, 5vw, 52px);
+      border-top: 3px solid transparent;
+      border-image: var(--signature) 1;
+      background: var(--white);
+      box-shadow: var(--lift);
+    }
+    .kicker { color: var(--teal-ink); font-size: .77rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+    .worksheet-brand { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+    h1 { margin: .15em 0 .24em; font-size: clamp(2rem, 6vw, 4.2rem); letter-spacing: -.05em; line-height: .95; }
+    .lead { max-width: 53ch; }
+    .fields { margin-top: 20px; }
+    .field { padding: 13px 0 9px; border-top: 1px solid var(--line); break-inside: avoid; }
+    .field h2 { font-size: 1.16rem; letter-spacing: -.02em; }
+    .field p { margin-top: 4px; }
+    .writing span { display: block; min-height: 25px; border-bottom: 1px solid var(--line); }
+    .example { margin-top: 14px; color: var(--ink); font-size: .92rem; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding-top: 15px; }
+    .controls button, .controls a { min-height: 44px; font-weight: 800; }
+    .controls a { display: inline-flex; align-items: center; }
+    .controls button {
+      padding: 7px 16px;
+      border: 1px solid var(--teal-ink);
+      border-radius: var(--radius-button);
+      color: var(--ink);
+      background: var(--teal);
+      cursor: pointer;
+    }
+    .controls button[hidden] { display: none; }
+    @page { size: letter; margin: .55in; }
+    @media print {
+      html, body, .worksheet { background: #fff; color: #000; }
+      .worksheet { width: auto; margin: 0; padding: 0; border: 0; box-shadow: none; }
+      h1 { font-size: 30pt; }
+      .worksheet-brand img { width: 32mm; height: auto; }
+      .field h2 { font-size: 13pt; }
+      .field { padding-block: 9pt 6pt; }
+      .writing span { min-height: 17pt; }
+      .controls { display: none; }
+    }
+  </style>
+  <link rel="canonical" href="https://wjhearne.github.io/xtlas/decision-worksheet.html">
+</head>
+<body>
+  <main class="worksheet" aria-labelledby="worksheet-title">
+    <header>
+      <div class="worksheet-brand">
+        <p class="kicker">Xtlas · Decision Worksheet</p>
+        <img src="atlas-brand-studio/xtlas/wordmark-space-fog.svg" width="120" height="100" alt="Xtlas">
+      </div>
+      <h1 id="worksheet-title">One operating decision</h1>
+      <p class="lead">Choose a decision that affects an objective you or your organization are working toward. Use this sheet for your own review or to prepare for a consultation.</p>
+    </header>
+    <div class="fields">
+      <section class="field" aria-labelledby="decision-title">
+        <h2 id="decision-title">1. What needs a decision?</h2>
+        <p>Name the objective, the decision or task that affects it, and the outcome you want.</p>
+        <div class="writing" aria-hidden="true"><span></span><span></span></div>
+      </section>
+      <section class="field" aria-labelledby="basis-title">
+        <h2 id="basis-title">2. What evidence could change the choice?</h2>
+        <p>Record the source and date, what it supports, and what still needs checking.</p>
+        <div class="writing" aria-hidden="true"><span></span><span></span></div>
+      </section>
+      <section class="field" aria-labelledby="authority-title">
+        <h2 id="authority-title">3. Who can decide and who receives the work?</h2>
+        <p>Name the decision owner, any required approver, and the role that would carry out the action.</p>
+        <div class="writing" aria-hidden="true"><span></span><span></span></div>
+      </section>
+      <section class="field" aria-labelledby="result-title">
+        <h2 id="result-title">4. How will you verify what changed?</h2>
+        <p>Choose the measure, what you’ll compare it with, when to check, and who will review it.</p>
+        <div class="writing" aria-hidden="true"><span></span><span></span></div>
+      </section>
+    </div>
+    <p class="example">Worked reference · <a href="examples.html#trace">REN-026, the fictional renewal example</a></p>
+    <nav class="controls" aria-label="Worksheet actions">
+      <button type="button" id="print-worksheet" hidden>Print worksheet</button>
+      <noscript><p>Use your browser’s Print command to print the worksheet.</p></noscript>
+      <a href="consultation.html#prepare">Prepare for consultation</a>
+      <a href="examples.html#system">Back to the examples</a>
+    </nav>
+  </main>
+  <script>
+    const printWorksheet = document.getElementById('print-worksheet');
+    printWorksheet.addEventListener('click', () => window.print());
+    printWorksheet.hidden = false;
+  </script>
+</body>
+</html>
