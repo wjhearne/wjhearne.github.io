@@ -1,0 +1,50 @@
+/* Decision folio; the canvas and node positions remain with the existing stage. */
+.decision-page { --folio-inset: clamp(20px, 2.4vw, 34px); }
+.decision-page .decision-mast .desk-wrap { flex-wrap: wrap; padding-block: 8px; }
+.decision-page .decision-mast nav { display: flex; align-items: center; flex-wrap: wrap; gap: 0 22px; }
+.decision-page .decision-mast nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--fog); font-weight: 700; text-decoration: none; }
+.decision-page .decision-mast nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.decision-page .decision-mast .assembly-nav-link { padding-inline: 14px; border: 1px solid var(--lavender); border-radius: var(--radius-button); color: var(--white); }
+.decision-page .case-heading { display: grid; justify-items: center; gap: 8px; text-align: center; padding: clamp(20px, 2.5vw, 32px) 0 20px; }
+.decision-page .case-context { justify-content: center; flex-wrap: wrap; }
+.decision-page .case-heading h1 { font-size: clamp(2.35rem, 3.4vw, 3.4rem); line-height: 1.03; letter-spacing: -.025em; margin: 8px 0 2px; }
+.decision-page .case-heading > p { max-width: 48ch; margin: 0; font-size: clamp(1.05rem, 1.4vw, 1.25rem); }
+.decision-page .case-topics { gap: 8px; }
+.decision-page .case-topics button { min-width: min(100%, 180px); min-height: 44px; border-radius: var(--radius-button); }
+.decision-page .case-topics button[aria-pressed="true"] { border-color: var(--teal); background: linear-gradient(90deg, rgba(4,210,198,.20), rgba(4,210,198,.09) 18%, rgba(4,210,198,.03) 36%, transparent 66%), var(--navy); box-shadow: inset 3px 0 var(--teal); }
+.decision-page .decision-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-color: var(--frame); border-left: 4px solid var(--teal); box-shadow: var(--wjh-cast); }
+.decision-page .globe-room { background: radial-gradient(ellipse at 0 0, rgba(123,97,255,.18), transparent 65%), linear-gradient(135deg, var(--navy), var(--ink)); }
+.decision-page .room-heading { padding: var(--folio-inset) var(--folio-inset) 0; gap: 12px; }
+.decision-page .room-heading h2, .decision-page .seat-header h2 { font-size: clamp(1.65rem, 2.2vw, 2.2rem); line-height: 1.08; letter-spacing: -.025em; margin-top: 5px; }
+.decision-page .context-label { font-size: .75rem; }
+.decision-page .focus-selector { margin-inline: var(--folio-inset); }
+.decision-page .seat-desk { padding: var(--folio-inset); background: var(--fog); }
+.decision-page .reset-view, .decision-page select, .decision-page summary { min-height: 44px; }
+.decision-page .reset-view, .decision-page .seat-switch button, .decision-page .focus-selector button { border-radius: var(--radius-button); }
+.decision-page #response, .decision-page #event-format { border-radius: var(--radius-field); }
+.decision-page :is(#evidence, #case-history, #proposal-detail) summary { display: list-item; padding-block: 12px; }
+.decision-page .seat-switch { flex-wrap: wrap; gap: 4px; }
+.decision-page .seat-switch button { min-width: min(100%, 125px); white-space: normal; overflow-wrap: anywhere; }
+.decision-page .seat-switch button[aria-pressed="true"] { background: linear-gradient(90deg, rgba(4,210,198,.18), rgba(4,210,198,.02) 75%), var(--white); border-color: var(--teal-ink); color: var(--ink); }
+.decision-page .focus-selector button[aria-pressed="true"] { background: linear-gradient(90deg, rgba(4,210,198,.22), rgba(4,210,198,.02) 75%), var(--navy); border-color: var(--teal); color: var(--white); }
+.decision-page :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+@media (max-width: 900px) {
+  .decision-page .decision-layout { grid-template-columns: minmax(0, 1fr); }
+  .decision-page .network-stage { height: clamp(270px, 64vw, 370px); min-height: 270px; flex: none; }
+  .decision-page .mobile-globe-link { display: inline-block; }
+  .decision-page .seat-desk { padding: var(--folio-inset); }
+}
+@media (max-width: 480px) {
+  .decision-page .desk-wrap { width: calc(100% - 24px); }
+  .decision-page .decision-mast .desk-wrap { align-items: flex-start; }
+  .decision-page .decision-mast nav { gap: 0 14px; }
+  .decision-page .case-topics button, .decision-page .seat-switch button { flex: 1 1 100%; font-size: 1rem; }
+  .decision-page .case-topics button strong { font-size: 1rem; }
+  .decision-page .seat-switch { flex-direction: column; }
+  .decision-page .network-node { white-space: normal; overflow-wrap: anywhere; max-width: 44%; }
+}
+@media (forced-colors: active) {
+  .decision-page .decision-layout { border-color: CanvasText; box-shadow: none; }
+  .decision-page .case-topics button[aria-pressed="true"], .decision-page .seat-switch button[aria-pressed="true"], .decision-page .focus-selector button[aria-pressed="true"], .decision-page .network-node[aria-pressed="true"] { outline: 2px solid Highlight; outline-offset: -3px; }
+  .decision-page :focus-visible { outline-color: Highlight; }
+}

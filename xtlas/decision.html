@@ -8,17 +8,21 @@
   <link rel="stylesheet" href="brand.css">
   <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="decision.css">
   <link rel="stylesheet" href="case-brand.css">
+  <link rel="stylesheet" href="aperture-form.css">
   <link rel="canonical" href="https://wjhearne.github.io/xtlas/decision.html">
 </head>
 <body class="decision-page">
   <a class="skip" href="#workspace">Skip to the Decision</a>
   <header class="decision-mast"><div class="desk-wrap">
     <a class="identity" href="index.html#top"><img src="atlas-brand-studio/xtlas/mark-ink.svg" width="36" height="36" alt=""><span>Xtlas</span><small>Aperture</small></a>
-    <a class="back-link" href="index.html#top"><span aria-hidden="true">←</span> Back to Xtlas</a>
+    <nav aria-label="Main navigation">
+      <a class="back-link" href="index.html#top"><span aria-hidden="true">←</span> Back to Xtlas</a>
+      <a class="assembly-nav-link" href="index.html#assembly">The Assembly</a>
+    </nav>
   </div></header>
   <main id="workspace" class="desk-wrap">
     <header class="case-heading">
-      <div><p class="case-context"><span id="case-scope">Austin NW portfolio</span> <i></i> November 2026 baseline</p><h1>Make the call.</h1><p>Fictional multifamily example</p></div>
+      <div><p class="case-context"><span id="case-scope">Austin NW portfolio</span> <i></i> November 2026 baseline</p><h1>Make the Call.</h1><p>Fictional multifamily example</p></div>
       <p id="case-intro">Which properties need leasing support or budget approval?</p>
     </header>
     <noscript><p>This interactive case uses JavaScript. <a href="examples.html#example">Read the fictional Laurel House portfolio example.</a></p></noscript>
@@ -31,7 +35,7 @@
       <section class="globe-room" aria-labelledby="room-title">
         <header class="room-heading">
           <div><p class="context-label">Atlas</p><h2 id="room-title">Knowledge Cloud</h2></div>
-          <button class="reset-view" id="reset-view" type="button" aria-label="Reset Atlas Knowledge Cloud"><span aria-hidden="true">⟲</span> Reset View</button>
+          <button class="reset-view" id="reset-view" type="button" aria-label="Reset Atlas Knowledge Cloud"><span aria-hidden="true">⟲</span> Reset view</button>
         </header>
         <div class="network-stage" role="group" aria-label="Explore the linked record, policy, and decision owner">
           <canvas aria-hidden="true"></canvas>
@@ -63,12 +67,12 @@
           <p id="node-kind" class="context-label"></p><h3 id="detail-title" tabindex="-1"></h3>
           <p id="detail-copy"></p><dl id="detail-rows"></dl>
           <details id="evidence"><summary id="evidence-title"></summary><div id="evidence-body"></div></details>
-          <details id="case-history" hidden><summary>Decisions and work so far</summary><ol></ol></details>
+          <details id="case-history" hidden><summary>Decisions and Work So Far</summary><ol></ol></details>
         </div>
         <div class="call-footer">
           <p class="context-label">Decision</p><p id="action-why"></p>
           <label id="response-field">Response<select id="response"></select></label>
-          <div id="proposal-brief" hidden><h3 id="proposal-title"></h3><p id="proposal-summary"></p><details id="proposal-detail"><summary>What to review before and after approval</summary><dl id="proposal-facts"></dl></details></div>
+          <div id="proposal-brief" hidden><h3 id="proposal-title"></h3><p id="proposal-summary"></p><details id="proposal-detail"><summary>What to Review Before and After Approval</summary><dl id="proposal-facts"></dl></details></div>
           <label id="event-field" hidden>Community Event<select id="event-format"><option>Taco Tuesday</option><option>Ice Cream Social</option><option>Pool Party</option></select></label>
           <button id="make-call" class="primary-call" type="button"></button>
           <p id="decision-status" role="status"></p>
