@@ -34,12 +34,14 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: var(--space-6);
-  align-items: end;
+  align-items: center;
   margin-block-end: var(--space-6);
 }
 
 .assembly-intro h2,
 .assembly-intro > p { margin-block-end: 0; }
+.assembly-intro > div { text-align: end; }
+.assembly-intro > p { text-align: start; }
 
 .assembly-panorama {
   margin: 0;
@@ -51,7 +53,10 @@
 
 .assembly-panorama img { display: block; width: 100%; height: auto; }
 
-.assembly-details { margin-block-start: var(--space-4); }
+.assembly-details {
+  container-type: inline-size;
+  margin-block-start: var(--space-4);
+}
 
 .assembly-details summary {
   min-height: 44px;
@@ -76,8 +81,15 @@
 .assembly-roster li::marker { color: var(--teal); font-weight: 800; }
 .assembly-roster strong { display: block; }
 
+@container (min-width: 72rem) {
+  .assembly-roster { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  .assembly-roster > li { grid-column: span 2; }
+  .assembly-roster > li:nth-child(4n + 1):nth-last-child(2) { grid-column: 3 / span 2; }
+}
+
 @media (max-width: 680px) {
   .assembly-intro { grid-template-columns: 1fr; gap: var(--space-3); }
+  .assembly-intro > div { text-align: start; }
 }
 
 @media print {

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 950" width="1440" height="950" role="img" aria-labelledby="cortex-data-layers-title cortex-data-layers-desc">
-    <title id="cortex-data-layers-title">Cortex Data Layers</title><desc id="cortex-data-layers-desc">Human purpose, intent and decision rights → Frame and effective authority. Frame and effective authority → Operational Unit · input and intent → output and outcome. Operational Unit · input and intent → output and outcome → Action Queue · one authoritative work board. Action Queue · one authoritative work board → Action Envelope · scope, effect and Stamp / Mint / Publish decisions. Action Envelope · scope, effect and Stamp / Mint / Publish decisions → Ticket · bounded agent assignment. Ticket · bounded agent assignment → Task and versioned Skill. Task and versioned Skill → Agent Activity Tracker · actual actor, effort, resources and lineage. Agent Activity Tracker · actual actor, effort, resources and lineage → Append-only episodes and evidence. Append-only episodes and evidence → Typed bindings · source, subject, conclusion and time. Typed bindings · source, subject, conclusion and time → Operational Unit · input and intent → output and outcome. Typed bindings · source, subject, conclusion and time → Rebuildable SQLite index. Rebuildable SQLite index → Human view. Rebuildable SQLite index → Agent view. Operational Unit · input and intent → output and outcome → Criterion resolved?. Criterion resolved? → PASS or FAIL (yes). Criterion resolved? → OPEN obligation (missing evidence). PASS or FAIL → Learning and next comparable use. OPEN obligation → Action Queue · one authoritative work board. Learning and next comparable use → Frame and effective authority. One execution has one identity even when several views refer to it. The OU stays usable for human work without a Ticket or agent. The index is a projection of retained, qualified evidence. Historical SAT and Claude records and synthetic Vendor-50 records remain in their own environments.</desc>
+    <title id="cortex-data-layers-title">Constellation Evidence Overview</title><desc id="cortex-data-layers-desc">Illustrative workflow. Define the decision and who owns it. Set up the review and agree how to judge the result. Assign the work and record what happened. Link the result to its evidence. Revisit open questions when information is missing.</desc>
     <!--
 # Urbanist
 
@@ -44,7 +44,7 @@ No attribution is required in the rendered design. Preserve this notice with the
     <rect class="ground" width="1440" height="950" rx="18" fill="url(#cortex-data-layers-ground)"/>
     <rect class="screen-only" width="1440" height="950" rx="18" fill="url(#cortex-data-layers-violet)" opacity=".62"/>
     <rect class="screen-only" x="19" y="19" width="1402" height="912" rx="12" fill="none" stroke="#BBBBC3" stroke-opacity=".26"/>
-    <text x="49" y="83" class="title" text-anchor="start">Cortex Data Layers</text><text x="1361" y="77" class="mark" text-anchor="end">.wjh</text>
+    <text x="49" y="83" class="title" text-anchor="start">Constellation Evidence Overview</text><text x="1361" y="77" class="mark" text-anchor="end">.wjh</text>
     <g aria-hidden="true">
     <g class="screen-only" filter="url(#cortex-data-layers-depth)"><polygon points="42,273 1350,273 1358,285 50,285" fill="url(#cortex-data-layers-lip)"/><polygon points="1375,147 1383,159 1358,285 1350,273" fill="url(#cortex-data-layers-side)"/></g>
     <polygon class="plane" points="67,147 1375,147 1350,273 42,273" fill="url(#cortex-data-layers-plane)" stroke="#BBBBC3" stroke-opacity=".52"/>
@@ -104,15 +104,15 @@ No attribution is required in the rendered design. Preserve this notice with the
     <rect class="panel-outline teal" x="335" y="186" width="208" height="72" rx="7" fill="url(#cortex-data-layers-card)"/>
     <rect class="screen-only" x="336" y="187" width="206" height="70" rx="7" fill="url(#cortex-data-layers-teal)"/>
     <path class="screen-only" d="M343 187.5h69" stroke="#04D2C6" stroke-opacity=".84" stroke-width="1.5"/>
-    <text class="node-title" x="351" y="213">Frame</text>
-    <text x="351" y="235" class="node-sub" text-anchor="start">Effective authority</text>
+    <text class="node-title" x="351" y="213">Decision Context</text>
+    <text x="351" y="235" class="node-sub" text-anchor="start">Who may act</text>
   </g>
 <g data-node="OU">
     <g class="screen-only" filter="url(#cortex-data-layers-contact)"><path d="M597 254l6 9h205l3 -4V195l-6 -9Z" fill="url(#cortex-data-layers-side)"/><path d="M608 264H806" stroke="#04D2C6" stroke-opacity=".35"/></g>
     <rect class="panel-outline teal" x="597" y="186" width="208" height="72" rx="7" fill="url(#cortex-data-layers-card)"/>
     <rect class="screen-only" x="598" y="187" width="206" height="70" rx="7" fill="url(#cortex-data-layers-teal)"/>
     <path class="screen-only" d="M605 187.5h69" stroke="#04D2C6" stroke-opacity=".84" stroke-width="1.5"/>
-    <text class="node-title" x="613" y="213">Operational Unit</text>
+    <text class="node-title" x="613" y="213">Outcome Review</text>
     <text x="613" y="235" class="node-sub" text-anchor="start">Input and intent →</text><text x="613" y="251" class="node-sub" text-anchor="start">output and outcome</text>
   </g>
 <g data-node="AQ">
@@ -120,23 +120,23 @@ No attribution is required in the rendered design. Preserve this notice with the
     <rect class="panel-outline " x="859" y="186" width="208" height="72" rx="7" fill="url(#cortex-data-layers-card)"/>
     
     <path class="screen-only" d="M867 187.5h34" stroke="#BBBBC3" stroke-opacity=".84" stroke-width="1.5"/>
-    <text class="node-title" x="875" y="213">Action Queue</text>
-    <text x="875" y="235" class="node-sub" text-anchor="start">One authoritative work board</text>
+    <text class="node-title" x="875" y="213">Assigned Work</text>
+    <text x="875" y="235" class="node-sub" text-anchor="start">Work awaiting action</text>
   </g>
 <g data-node="ENV">
     <g class="screen-only" filter="url(#cortex-data-layers-contact)"><path d="M1121 254l4 6h205l3 -4V192l-4 -6Z" fill="url(#cortex-data-layers-side)"/><path d="M1130 261H1328" stroke="#BBBBC3" stroke-opacity=".35"/></g>
     <rect class="panel-outline " x="1121" y="186" width="208" height="72" rx="7" fill="url(#cortex-data-layers-card)"/>
     
     <path class="screen-only" d="M1129 187.5h34" stroke="#BBBBC3" stroke-opacity=".84" stroke-width="1.5"/>
-    <text class="node-title" x="1137" y="213">Action Envelope</text>
-    <text x="1137" y="235" class="node-sub" text-anchor="start">Scope, effect, and Stamp /</text><text x="1137" y="251" class="node-sub" text-anchor="start">Mint / Publish decisions</text>
+    <text class="node-title" x="1137" y="213">Proposed Action</text>
+    <text x="1137" y="235" class="node-sub" text-anchor="start">Scope, effect and approval</text><text x="1137" y="251" class="node-sub" text-anchor="start">Review and release</text>
   </g>
 <g data-node="T">
     <g class="screen-only" filter="url(#cortex-data-layers-contact)"><path d="M1121 423l4 6h205l3 -4V361l-4 -6Z" fill="url(#cortex-data-layers-side)"/><path d="M1130 430H1328" stroke="#BBBBC3" stroke-opacity=".35"/></g>
     <rect class="panel-outline " x="1121" y="355" width="208" height="72" rx="7" fill="url(#cortex-data-layers-card)"/>
     
     <path class="screen-only" d="M1129 356.5h34" stroke="#BBBBC3" stroke-opacity=".84" stroke-width="1.5"/>
-    <text class="node-title" x="1137" y="382">Ticket</text>
+    <text class="node-title" x="1137" y="382">Assignment</text>
     <text x="1137" y="404" class="node-sub" text-anchor="start">Bounded agent assignment</text>
   </g>
 <g data-node="TS">
@@ -144,15 +144,15 @@ No attribution is required in the rendered design. Preserve this notice with the
     <rect class="panel-outline " x="859" y="355" width="208" height="72" rx="7" fill="url(#cortex-data-layers-card)"/>
     
     <path class="screen-only" d="M867 356.5h34" stroke="#BBBBC3" stroke-opacity=".84" stroke-width="1.5"/>
-    <text class="node-title" x="875" y="382">Task &amp; Skill</text>
-    <text x="875" y="404" class="node-sub" text-anchor="start">Versioned Skill</text>
+    <text class="node-title" x="875" y="382">Work Instructions</text>
+    <text x="875" y="404" class="node-sub" text-anchor="start">Version of the method</text>
   </g>
 <g data-node="AAT">
     <g class="screen-only" filter="url(#cortex-data-layers-contact)"><path d="M597 423l4 6h205l3 -4V361l-4 -6Z" fill="url(#cortex-data-layers-side)"/><path d="M606 430H804" stroke="#BBBBC3" stroke-opacity=".35"/></g>
     <rect class="panel-outline " x="597" y="355" width="208" height="72" rx="7" fill="url(#cortex-data-layers-card)"/>
     
     <path class="screen-only" d="M605 356.5h34" stroke="#BBBBC3" stroke-opacity=".84" stroke-width="1.5"/>
-    <text class="node-title" style="font-size:19px" x="613" y="382">Agent Activity Tracker</text>
+    <text class="node-title" style="font-size:19px" x="613" y="382">Work History</text>
     <text x="613" y="404" class="node-sub" text-anchor="start">Actor, effort, resources</text><text x="613" y="420" class="node-sub" text-anchor="start">and lineage</text>
   </g>
 <g data-node="EP">
@@ -160,7 +160,7 @@ No attribution is required in the rendered design. Preserve this notice with the
     <rect class="panel-outline " x="335" y="355" width="208" height="72" rx="7" fill="url(#cortex-data-layers-card)"/>
     
     <path class="screen-only" d="M343 356.5h34" stroke="#BBBBC3" stroke-opacity=".84" stroke-width="1.5"/>
-    <text class="node-title" x="351" y="382">Append-Only Episodes</text>
+    <text class="node-title" x="351" y="382">Saved Records</text>
     <text x="351" y="404" class="node-sub" text-anchor="start">Retained evidence</text>
   </g>
 <g data-node="B">
@@ -168,7 +168,7 @@ No attribution is required in the rendered design. Preserve this notice with the
     <rect class="panel-outline violet" x="73" y="355" width="208" height="72" rx="7" fill="url(#cortex-data-layers-card)"/>
     <rect class="screen-only" x="74" y="356" width="206" height="70" rx="7" fill="url(#cortex-data-layers-violet)"/>
     <path class="screen-only" d="M81 356.5h69" stroke="#BDB0FF" stroke-opacity=".84" stroke-width="1.5"/>
-    <text class="node-title" x="89" y="382">Typed Bindings</text>
+    <text class="node-title" x="89" y="382">Evidence Links</text>
     <text x="89" y="404" class="node-sub" text-anchor="start">Source, subject, conclusion</text><text x="89" y="420" class="node-sub" text-anchor="start">and time</text>
   </g>
 <g data-node="IDX">
@@ -176,8 +176,8 @@ No attribution is required in the rendered design. Preserve this notice with the
     <rect class="panel-outline violet" x="73" y="558" width="208" height="72" rx="7" fill="url(#cortex-data-layers-card)"/>
     <rect class="screen-only" x="74" y="559" width="206" height="70" rx="7" fill="url(#cortex-data-layers-violet)"/>
     <path class="screen-only" d="M81 559.5h69" stroke="#BDB0FF" stroke-opacity=".84" stroke-width="1.5"/>
-    <text class="node-title" x="89" y="585">SQLite Index</text>
-    <text x="89" y="607" class="node-sub" text-anchor="start">Rebuildable projection</text>
+    <text class="node-title" x="89" y="585">Evidence Index</text>
+    <text x="89" y="607" class="node-sub" text-anchor="start">Reopens source records</text>
   </g>
 <g data-node="HV">
     <g class="screen-only" filter="url(#cortex-data-layers-contact)"><path d="M73 778l4 6h145l3 -4V716l-4 -6Z" fill="url(#cortex-data-layers-side)"/><path d="M82 785H220" stroke="#BBBBC3" stroke-opacity=".35"/></g>
@@ -200,7 +200,7 @@ No attribution is required in the rendered design. Preserve this notice with the
     <rect class="panel-outline teal" x="597" y="558" width="208" height="72" rx="7" fill="url(#cortex-data-layers-card)"/>
     <rect class="screen-only" x="598" y="559" width="206" height="70" rx="7" fill="url(#cortex-data-layers-teal)"/>
     <path class="screen-only" d="M605 559.5h69" stroke="#04D2C6" stroke-opacity=".84" stroke-width="1.5"/>
-    <text class="node-title" x="613" y="601">Criterion Resolved?</text>
+    <text class="node-title" x="613" y="601">Result Established?</text>
     
   </g>
 <g data-node="PF">
@@ -216,7 +216,7 @@ No attribution is required in the rendered design. Preserve this notice with the
     <rect class="panel-outline violet" x="920" y="558" width="228" height="72" rx="7" fill="url(#cortex-data-layers-card)"/>
     <rect class="screen-only" x="921" y="559" width="226" height="70" rx="7" fill="url(#cortex-data-layers-violet)"/>
     <path class="screen-only" d="M928 559.5h69" stroke="#BDB0FF" stroke-opacity=".84" stroke-width="1.5"/>
-    <text class="node-title" x="936" y="601">OPEN Obligation</text>
+    <text class="node-title" x="936" y="601">Evidence Still Needed</text>
     
   </g>
 <g data-node="L">

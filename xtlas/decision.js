@@ -318,7 +318,7 @@
       const option=decisionOptions[proposed];
       const facts = proposed==="software" ? [
         ["Why consider it?",option.evidence],
-        ["Already in Cortex","The leasing platform lists available homes. The tour tool shows a model floor plan. Ask the current vendor what it would cost to add tours to the available-unit listings."],
+        ["What the Current Records Show","The leasing platform lists available homes. The tour tool shows a model floor plan. Ask the current vendor what it would cost to add tours to the available-unit listings."],
         ["What we can do now","Send a walkthrough of the available home using existing tools, or shift staff hours to offer live video tours. Compare demand and staff time."],
         ["Vendor proposal","Six apartments for 90 days. $300 setup + three months at $300 = $1,200. The sample technology line has $1,500 available."],
         ["How we’ll judge the pilot","Compare tour hours per lease, vacancy days and collected rent after costs. Confirm who can access prospect data and that the pilot ends without automatic renewal."]
