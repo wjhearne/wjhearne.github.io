@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas | HELM</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aperture · Fictional Portfolio Example</title>
 <meta name="application-name" content="HELM"><meta name="apple-mobile-web-app-title" content="HELM"><meta name="theme-color" content="#1D1C38">
 <link rel="icon" type="image/svg+xml" href="xtlas/favicon-ink.svg">
 <script>
@@ -956,7 +956,7 @@ function helmIcon(name) {
       button('All Communities','data-brief-filter="all"',briefFilter==='all')+
       button('Pinned','data-page="Pinned"')+
       button('Follow-Ups ('+activeFollowUps().length+')','data-brief-filter="followups"',briefFilter==='followups')+'</div>';
-    const stamp = '<p class="hp-pocket-stamp">Nov 30, 2026 · Illustrative Portfolio</p>';
+    const stamp = '<p class="hp-pocket-stamp">Nov 30, 2026 · Fictional Portfolio Example</p>';
     if(!site) return '<section class="hp-pocket">'+stamp+switcher+'<div class="hp-pocket-empty"><h2>'+(followUps.size?'Follow-Ups Are Snoozed':'No Follow-Ups Yet')+'</h2><p>'+(followUps.size?'Next review: '+esc(wakeLabel(Math.min(...[...followUps.values()].map(item=>item.until)))):'Snoozed reminders return here when they’re due.')+'</p>'+button('View communities','data-brief-filter="all"')+'</div></section>';
     state.site=site.id;
     const index = deck.indexOf(site);
@@ -1306,7 +1306,7 @@ function render(){
   const context=state.page==="Waterfall"&&!isBrief()?libraryButton:"";
   const heading=reader?`<div class="head single-head"><button class="back-action" data-return>${helmIcon("previous")} ${h(titles[state.from]||"Portfolio Waterfall")}</button>${libraryButton}</div>`:`<div class="head"><h1>${h(title)}</h1>${(search||context)?`<div class="head-controls">${search}${context}</div>`:""}</div>`;
   root.innerHTML=`<div class="shell${roomyTouch()?" hp-roomy-touch":""}">${rail}<main class="main">${chrome}<div class="wrap${isBrief()?" hp-brief-wrap":""}">${heading}<div id="surface"></div>${isBrief()?'<span id="brief-status" class="sr" role="status"></span>':""}</div></main></div>`;
-  document.title=title+" · Atlas | HELM";paintBody();
+  document.title=title+" · Aperture Fictional Example";paintBody();
 }
 function choose(id){state.selected=id;state.tab="Report";state.row=null;state.scope="Manager";}
 function focusMatch(selector){root.querySelector(selector)?.focus({preventScroll:true});}

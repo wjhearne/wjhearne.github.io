@@ -75,7 +75,7 @@ download.addEventListener('click', () => {
     ? '27 late or missing timely-offer records. Delivery remains uncertain where a record is missing.'
     : 'Offer records withheld in the walkthrough. Do not use timing to support the pilot until the record is available.';
   const brief = [
-    'HELM · Synthetic Decision Brief · REN-026',
+    'Aperture · Fictional Decision Brief · REN-026',
     '',
     'Purpose: retain eligible residents through timely, authorized outreach.',
     'Issued renewal rate: 70.0% versus 75.0% target (84 of 120 eligible expirations across 10 sites).',
@@ -85,12 +85,12 @@ download.addEventListener('click', () => {
     'Decision owner: Regional Operator. If approved, Assigned Community Managers would run weekly early-offer checks within scheduled hours.',
     'Outcome: observation pending. The Outcome Analyst would verify the result using a separate cohort of eligible expirations.',
     '',
-    'Illustrative walkthrough. This brief records a draft choice in the demonstration.'
+    'Fictional example. This brief records a draft choice from the demonstration.'
   ].join('\n');
   const url = URL.createObjectURL(new Blob([brief], { type: 'text/plain;charset=utf-8' }));
   const link = document.createElement('a');
   link.href = url;
-  link.download = 'HELM-REN-026-decision-brief.txt';
+  link.download = 'Aperture-REN-026-fictional-decision-brief.txt';
   document.body.append(link);
   link.click();
   link.remove();
