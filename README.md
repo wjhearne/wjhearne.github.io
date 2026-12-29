@@ -1,21 +1,13 @@
 # W. Jason Hearne
 
-[Portfolio](https://wjhearne.github.io/) · [Open Cortex](https://wjhearne.github.io/cortex/#why)
+[Portfolio](https://wjhearne.github.io/) · [Why Anthropic?](https://wjhearne.github.io/cortex/#why)
 
-The portfolio brings together selected work, writing, and demos. Cortex is a reader for exploring that material by question or topic and following the supporting sources.
+When AI saves a team time, some of the work may reappear as checking someone else has to do. The [application portfolio](cortex/index.html#why) follows that question from a motivating incident through the research design and the evidence that would change Jason’s decision. The writing links below go directly to the source material.
 
-## Repository
+1. [Why Anthropic?](cortex/application/why-anthropic.md) introduces the hypothetical hour saved and the hour spent checking. It explains why the second call goes to the people who receive the work.
+2. [What Are We Scaling?](cortex/research/what-are-we-scaling.md#what-would-persuade-me) proposes comparing equivalent memos with and without dated source links at different workloads. The study has yet to run. Its proposal counts unfinished cases, weighs client time and gives the cheaper method a clear path to win.
+3. [The cover letter](cortex/application/cover-letter.md) explains Jason’s contribution and separates outcomes observed after adoption from outcomes that can be attributed to the tool.
 
-| Path | Contents |
-| --- | --- |
-| [`index.html`](index.html) | Portfolio homepage |
-| [`cortex/index.html`](cortex/index.html) | Self-contained React reader with its embedded content index |
-| [`cortex/cortex.json`](cortex/cortex.json) | Public evidence graph |
-| `cortex/application/` and `cortex/research/` | Published writing in Markdown |
-| `cortex/documents/` and `cortex/exhibits/` | PDFs and interactive exhibits |
+The [fictional decision example](https://wjhearne.github.io/cortex/#decision-example) shows what the argument looks like in one domain. It links to the [Organizational Alignment writing sample](cortex/research/organizational-alignment.md#what-the-evidence-changes) and to a decision a visitor can explore.
 
-## Run locally
-
-Keep the repository layout intact and open `cortex/index.html` in a browser. Choose **Why Anthropic?** to open the same entry as the live site. The reader runs from disk without installing dependencies or starting a server.
-
-GitHub Pages serves the checked-in files from `main`. See the [font license](FONT-LICENSE.txt) and [third-party notices](cortex/THIRD-PARTY-NOTICES.txt) for bundled assets.
+The [original documents](https://wjhearne.github.io/cortex/#application-documents) remain available through the portfolio. [Portfolio homepage](index.html) · [Font license](FONT-LICENSE.txt) · [Third-party notices](cortex/THIRD-PARTY-NOTICES.txt).
