@@ -1,0 +1,149 @@
+/* Navigation and link treatments for the public Xtlas surfaces. */
+a[href] { text-decoration-line: none !important; }
+
+.masthead .xtlas-app-nav {
+  display: grid;
+  grid-template-columns: repeat(4, max-content);
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid rgba(189, 176, 255, .24);
+  border-radius: 14px;
+  background: rgba(29, 28, 56, .8);
+}
+.masthead .xtlas-app-nav > a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-block-size: 44px;
+  padding-inline: clamp(9px, 1.25vw, 17px);
+  border: 1px solid transparent;
+  border-radius: 9px;
+  color: var(--white, #fff);
+  text-align: center;
+  font-weight: 760;
+}
+.masthead .xtlas-app-nav > a:hover {
+  background: rgba(189, 176, 255, .13);
+  border-color: rgba(189, 176, 255, .24);
+}
+.masthead .xtlas-app-nav > a[aria-current="page"] {
+  background: var(--fog, #e7e9ee);
+  color: var(--ink, #0d0c1f);
+}
+.masthead .xtlas-app-nav > a.xtlas-nav-cta {
+  background: var(--teal, #04d2c6);
+  border-color: var(--teal, #04d2c6);
+  color: var(--ink, #0d0c1f);
+}
+.masthead .xtlas-app-nav > a.xtlas-nav-cta:hover {
+  box-shadow: inset 0 0 0 2px var(--ink, #0d0c1f);
+}
+
+/* Ordinary destinations remain native links with a recognizable control edge. */
+:is(nav:not(.xtlas-app-nav), .renewal-footer, .decision-mast, .decision-foot) a[href]:not(.identity, .personal-mark, .footer-xtlas, .button),
+:is(a.quiet-link, a.back-link, a.mobile-globe-link) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 44px;
+  gap: .44rem;
+  padding-inline: .72rem;
+  border: 1px solid currentColor;
+  border-radius: 9px;
+  font-weight: 750;
+  text-decoration: none;
+}
+:is(nav:not(.xtlas-app-nav), .renewal-footer, .decision-mast, .decision-foot) a[href]:not(.identity, .personal-mark, .footer-xtlas, .button):hover,
+:is(a.quiet-link, a.back-link, a.mobile-globe-link):hover {
+  box-shadow: inset 0 0 0 1px currentColor;
+}
+:where(main, footer) a[href]:not([class], :has(img, svg), svg a, nav a) {
+  color: inherit;
+  font-weight: 760;
+  border-radius: 4px;
+  padding-inline: .2em;
+  box-shadow: inset 0 0 0 1px currentColor;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+a[href]:focus-visible {
+  outline: 3px solid var(--focus, #3170ee);
+  outline-offset: 3px;
+}
+.xtlas-example-jumps { display: flex; gap: .55rem; flex-wrap: wrap; margin-block-start: .85rem; }
+
+.xtlas-app-home :is(.purpose-opening, .xtlas-work) > .wrap {
+  max-inline-size: calc(55rem + 2 * var(--gutter, 20px));
+}
+.xtlas-app-home .atlas-action { padding-block-end: clamp(24px, 3vw, 40px); }
+.xtlas-app-home .assembly-panorama {
+  position: relative;
+  box-shadow: 0 2px 4px rgba(13, 12, 31, .48), 0 16px 34px rgba(13, 12, 31, .36);
+}
+.xtlas-app-home .assembly-panorama::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  box-shadow: inset 1px 1px 0 rgba(231, 233, 238, .28);
+}
+.xtlas-work {
+  padding-block: clamp(30px, 5vw, 60px);
+  color: var(--ink, #0d0c1f);
+  background: var(--fog, #e7e9ee);
+}
+.xtlas-work .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: clamp(20px, 4vw, 40px);
+}
+.xtlas-work h2 {
+  font-size: clamp(1.85rem, 4vw, 3.2rem);
+  line-height: 1.05;
+  letter-spacing: -.035em;
+}
+.xtlas-work p { max-inline-size: 52ch; margin-block-start: .8rem; line-height: 1.55; }
+.xtlas-work .xtlas-work-action { justify-self: start; }
+.xtlas-work a:focus-visible { outline-color: var(--deep-purple, #5b4b9e); }
+
+@media (max-width: 48rem) {
+  .masthead .xtlas-app-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    inline-size: 100%;
+    margin-block-end: 10px;
+  }
+  .xtlas-work .wrap { grid-template-columns: minmax(0, 1fr); align-items: start; }
+}
+@media (forced-colors: active) {
+  .masthead .xtlas-app-nav { background: Canvas; border-color: CanvasText; }
+  .masthead .xtlas-app-nav > a { color: LinkText; border-color: currentColor; background: Canvas; }
+  .masthead .xtlas-app-nav > a:is([aria-current="page"], .xtlas-nav-cta) {
+    color: HighlightText; background: Highlight; border-color: Highlight;
+  }
+  a[href]:focus-visible { outline-color: Highlight; }
+  .xtlas-app-home .assembly-panorama::after { display: none; }
+}
+@media print {
+  .xtlas-example-jumps, .xtlas-work-action { display: none !important; }
+  :where(main, footer) a[href] { box-shadow: none !important; }
+}
+
+/* Give the two lead statements the same scale on the homepage film. */
+@media (min-width: 961px) {
+  .xtlas-app-home .atlas-opening {
+    --atlas-lead-size: clamp(1.35rem, 2.45vw, 3.25rem);
+  }
+  .xtlas-app-home .atlas-script p:first-child,
+  .xtlas-app-home .atlas-closing p {
+    font-size: var(--atlas-lead-size);
+    font-weight: 810;
+    line-height: 1.06;
+    letter-spacing: -.05em;
+  }
+  .xtlas-app-home .atlas-closing p > * {
+    white-space: normal;
+    text-wrap: balance;
+  }
+}

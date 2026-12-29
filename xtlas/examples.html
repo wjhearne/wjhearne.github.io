@@ -14,6 +14,7 @@
   <script src="atlas-film-v2.js" defer></script>
   <script src="home.js" defer></script>
   <link rel="canonical" href="https://wjhearne.github.io/xtlas/examples.html">
+  <link rel="stylesheet" href="xtlas-interface.css">
 </head>
 <body>
   <a class="skip" href="#examples">Skip to examples</a>
@@ -23,12 +24,11 @@
         <img src="atlas-brand-studio/xtlas/mark-ink.svg" alt="" width="36" height="36">
         <span>Xtlas</span>
       </a>
-      <nav aria-label="Main navigation">
-        <a href="index.html">Xtlas Home</a>
+      <nav class="xtlas-app-nav" aria-label="Main navigation">
+        <a href="services-brief.html">Services</a>
+        <a href="examples.html" aria-current="page">Examples</a>
         <a href="index.html#assembly">The Assembly</a>
-        <a href="#helm-entry">Renewal Example</a>
-        <a href="#decisions">More Examples</a>
-        <a href="consultation.html">Consultation</a>
+        <a href="index.html#work-with-jason" class="xtlas-nav-cta">Work with Jason</a>
       </nav>
     </div>
   </header>
@@ -38,7 +38,11 @@
       <div class="wrap">
         <h1 id="examples-title">Xtlas Examples</h1>
         <p>Explore fictional examples of how purpose connects to evidence, decisions, tasks, and outcome measurement. The settings and results are illustrative.</p>
-        <a class="button button--primary" href="#helm-entry">Explore the fictional renewal example</a>
+        <nav class="xtlas-example-jumps" aria-label="Example shortcuts">
+          <a class="button button--primary" href="#helm-entry">Explore the fictional renewal example</a>
+          <a href="#decisions">More examples</a>
+          <a href="consultation.html">Consultation</a>
+        </nav>
       </div>
     </section>
     <section class="atlas-opening" aria-label="Atlas Opening" data-atlas-arrival="9.8">

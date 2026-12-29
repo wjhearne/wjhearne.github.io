@@ -15,8 +15,10 @@
   <script src="example-links.js" defer></script>
   <script src="atlas-film-v2.js" defer></script>
   <link rel="canonical" href="https://wjhearne.github.io/xtlas/">
+  <link rel="stylesheet" href="xtlas-interface.css?v=r39-atlas-type">
+  <link rel="stylesheet" href="assembly-explorer.css">
 </head>
-<body>
+<body class="xtlas-app-home">
   <a class="skip" href="#launch">Skip to professional services</a>
   <header class="masthead">
     <div class="wrap masthead-inner">
@@ -24,11 +26,11 @@
         <img src="atlas-brand-studio/xtlas/mark-ink.svg" alt="" width="36" height="36">
         <span>Xtlas</span>
       </a>
-      <nav aria-label="Main navigation">
+      <nav class="xtlas-app-nav" aria-label="Main navigation">
         <a href="services-brief.html">Services</a>
         <a href="examples.html">Examples</a>
         <a href="#assembly">The Assembly</a>
-        <a href="consultation.html">Consultation</a>
+        <a href="#work-with-jason" class="xtlas-nav-cta">Work with Jason</a>
       </nav>
     </div>
   </header>
@@ -88,6 +90,16 @@
         <a class="quiet-link" href="services-brief.html">Read the services brief <span aria-hidden="true">→</span></a>
       </div>
     </section>
+    <section class="xtlas-work" id="work-with-jason" aria-labelledby="work-title">
+      <div class="wrap">
+        <div>
+          <h2 id="work-title">Work with Jason Hearne</h2>
+          <p>Bring one objective you want to achieve. In a first conversation, Jason will help you identify the decisions and tasks that affect it and agree on what a useful next step would look like.</p>
+          <p>Jason’s background is in technology rollout, adoption, and measuring how work is used. He brings that experience to Xtlas’s work with organizations and individuals.</p>
+        </div>
+        <a class="button button--primary xtlas-work-action" href="consultation.html">Prepare for a conversation</a>
+      </div>
+    </section>
     <section class="assembly" id="assembly" aria-labelledby="assembly-title">
       <div class="wrap">
         <header class="assembly-intro">
@@ -100,21 +112,22 @@
         <figure class="assembly-panorama">
           <img src="atlas-brand-studio/xtlas/the-assembly.png" width="2172" height="724" loading="lazy" decoding="async" alt="The ten Assembly characters stand together on a dawn terrace beneath four constellations.">
         </figure>
-        <details class="assembly-details">
-          <summary>Meet the ten roles</summary>
-          <ol class="assembly-roster">
-            <li><strong>Argus</strong><span>Accounts for the sources.</span></li>
-            <li><strong>Asteria</strong><span>Defines the question and what a result would show.</span></li>
-            <li><strong>Atlas</strong><span>Connects work and evidence to purpose.</span></li>
-            <li><strong>Talos</strong><span>Sequences the work.</span></li>
-            <li><strong>Hermes</strong><span>Carries authorized handoffs and returns receipts.</span></li>
-            <li><strong>Arachne</strong><span>Designs how people use and experience the work.</span></li>
-            <li><strong>Calliope</strong><span>Communicates choices and decisions.</span></li>
-            <li><strong>Nemesis</strong><span>Challenges claims and checks their basis.</span></li>
-            <li><strong>Thoth</strong><span>Records the evidence and where it came from.</span></li>
-            <li><strong>Clio</strong><span>Checks what happened and captures lessons.</span></li>
-          </ol>
-        </details>
+        <div class="actions assembly-entry-action">
+          <a class="button button--primary" href="assembly.html">Meet The Assembly</a>
+          <a class="quiet-link" href="assembly.html#working-together">See how the roles work together</a>
+        </div>
+        <nav class="xtlas-example-jumps" aria-label="Assembly profiles">
+            <a href="assembly.html#argus"><span>A0</span> <strong>Argus</strong></a>
+            <a href="assembly.html#asteria"><span>A1</span> <strong>Asteria</strong></a>
+            <a href="assembly.html#atlas"><span>A2</span> <strong>Atlas</strong></a>
+            <a href="assembly.html#talos"><span>A3</span> <strong>Talos</strong></a>
+            <a href="assembly.html#hermes"><span>A4</span> <strong>Hermes</strong></a>
+            <a href="assembly.html#arachne"><span>A5</span> <strong>Arachne</strong></a>
+            <a href="assembly.html#calliope"><span>A6</span> <strong>Calliope</strong></a>
+            <a href="assembly.html#nemesis"><span>A7</span> <strong>Nemesis</strong></a>
+            <a href="assembly.html#thoth"><span>A8</span> <strong>Thoth</strong></a>
+            <a href="assembly.html#clio"><span>A9</span> <strong>Clio</strong></a>
+        </nav>
       </div>
     </section>
 
