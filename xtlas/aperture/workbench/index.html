@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#0d0c1f">
+  <title>Aperture · Decision Workbench</title>
+  <link rel="stylesheet" href="./tokens.css">
+  <link rel="stylesheet" href="./workbench.css">
+  <script src="./workbench.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#workbench">Skip to workspace</a>
+  <header class="mast">
+    <a class="identity" href="#patterns" aria-label="Aperture home"><span>.wjh</span><span>Aperture</span></a>
+    <p id="source-label"></p>
+  </header>
+  <main id="workbench" tabindex="-1" aria-busy="true">
+    <p role="status">Opening the decision workspace…</p>
+  </main>
+  <footer class="dock-bed">
+    <nav class="dock" aria-label="Aperture workspaces">
+      <a href="#patterns"><span class="glyph signal" aria-hidden="true"></span>Decision<br>Intelligence</a>
+      <a href="#analysis"><span class="glyph compare" aria-hidden="true"></span>Decision<br>Analytics</a>
+      <a href="#action-board"><span class="glyph board" aria-hidden="true"></span>Action<br>Board</a>
+      <a href="#outcomes"><span class="glyph outcome" aria-hidden="true"></span>Observed<br>Outcomes</a>
+    </nav>
+  </footer>
+  <noscript>Enable JavaScript to open the decision workspace.</noscript>
+</body>
+</html>
